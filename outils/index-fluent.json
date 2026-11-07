@@ -1,0 +1,6378 @@
+{
+ "2049": {
+  "nom": "Exclamation question mark",
+  "png": "assets/Exclamation question mark/3D/exclamation_question_mark_3d.png"
+ },
+ "2122": {
+  "nom": "Trade mark",
+  "png": "assets/Trade mark/3D/trade_mark_3d.png"
+ },
+ "2139": {
+  "nom": "Information",
+  "png": "assets/Information/3D/information_3d.png"
+ },
+ "2194": {
+  "nom": "Left-right arrow",
+  "png": "assets/Left-right arrow/3D/left-right_arrow_3d.png"
+ },
+ "2195": {
+  "nom": "Up-down arrow",
+  "png": "assets/Up-down arrow/3D/up-down_arrow_3d.png"
+ },
+ "2196": {
+  "nom": "Up-left arrow",
+  "png": "assets/Up-left arrow/3D/up-left_arrow_3d.png"
+ },
+ "2197": {
+  "nom": "Up-right arrow",
+  "png": "assets/Up-right arrow/3D/up-right_arrow_3d.png"
+ },
+ "2198": {
+  "nom": "Down-right arrow",
+  "png": "assets/Down-right arrow/3D/down-right_arrow_3d.png"
+ },
+ "2199": {
+  "nom": "Down-left arrow",
+  "png": "assets/Down-left arrow/3D/down-left_arrow_3d.png"
+ },
+ "2328": {
+  "nom": "Keyboard",
+  "png": "assets/Keyboard/3D/keyboard_3d.png"
+ },
+ "2600": {
+  "nom": "Sun",
+  "png": "assets/Sun/3D/sun_3d.png"
+ },
+ "2601": {
+  "nom": "Cloud",
+  "png": "assets/Cloud/3D/cloud_3d.png"
+ },
+ "2602": {
+  "nom": "Umbrella",
+  "png": "assets/Umbrella/3D/umbrella_3d.png"
+ },
+ "2603": {
+  "nom": "Snowman",
+  "png": "assets/Snowman/3D/snowman_3d.png"
+ },
+ "2604": {
+  "nom": "Comet",
+  "png": "assets/Comet/3D/comet_3d.png"
+ },
+ "2611": {
+  "nom": "Check box with check",
+  "png": "assets/Check box with check/3D/check_box_with_check_3d.png"
+ },
+ "2614": {
+  "nom": "Umbrella with rain drops",
+  "png": "assets/Umbrella with rain drops/3D/umbrella_with_rain_drops_3d.png"
+ },
+ "2615": {
+  "nom": "Hot beverage",
+  "png": "assets/Hot beverage/3D/hot_beverage_3d.png"
+ },
+ "2618": {
+  "nom": "Shamrock",
+  "png": "assets/Shamrock/3D/shamrock_3d.png"
+ },
+ "2620": {
+  "nom": "Skull and crossbones",
+  "png": "assets/Skull and crossbones/3D/skull_and_crossbones_3d.png"
+ },
+ "2622": {
+  "nom": "Radioactive",
+  "png": "assets/Radioactive/3D/radioactive_3d.png"
+ },
+ "2623": {
+  "nom": "Biohazard",
+  "png": "assets/Biohazard/3D/biohazard_3d.png"
+ },
+ "2626": {
+  "nom": "Orthodox cross",
+  "png": "assets/Orthodox cross/3D/orthodox_cross_3d.png"
+ },
+ "2638": {
+  "nom": "Wheel of dharma",
+  "png": "assets/Wheel of dharma/3D/wheel_of_dharma_3d.png"
+ },
+ "2639": {
+  "nom": "Frowning face",
+  "png": "assets/Frowning face/3D/frowning_face_3d.png"
+ },
+ "2640": {
+  "nom": "Female sign",
+  "png": "assets/Female sign/3D/female_sign_3d.png"
+ },
+ "2642": {
+  "nom": "Male sign",
+  "png": "assets/Male sign/3D/male_sign_3d.png"
+ },
+ "2648": {
+  "nom": "Aries",
+  "png": "assets/Aries/3D/aries_3d.png"
+ },
+ "2649": {
+  "nom": "Taurus",
+  "png": "assets/Taurus/3D/taurus_3d.png"
+ },
+ "2650": {
+  "nom": "Sagittarius",
+  "png": "assets/Sagittarius/3D/sagittarius_3d.png"
+ },
+ "2651": {
+  "nom": "Capricorn",
+  "png": "assets/Capricorn/3D/capricorn_3d.png"
+ },
+ "2652": {
+  "nom": "Aquarius",
+  "png": "assets/Aquarius/3D/aquarius_3d.png"
+ },
+ "2653": {
+  "nom": "Pisces",
+  "png": "assets/Pisces/3D/pisces_3d.png"
+ },
+ "2660": {
+  "nom": "Spade suit",
+  "png": "assets/Spade suit/3D/spade_suit_3d.png"
+ },
+ "2663": {
+  "nom": "Club suit",
+  "png": "assets/Club suit/3D/club_suit_3d.png"
+ },
+ "2665": {
+  "nom": "Heart suit",
+  "png": "assets/Heart suit/3D/heart_suit_3d.png"
+ },
+ "2666": {
+  "nom": "Diamond suit",
+  "png": "assets/Diamond suit/3D/diamond_suit_3d.png"
+ },
+ "2668": {
+  "nom": "Hot springs",
+  "png": "assets/Hot springs/3D/hot_springs_3d.png"
+ },
+ "2692": {
+  "nom": "Hammer and pick",
+  "png": "assets/Hammer and pick/3D/hammer_and_pick_3d.png"
+ },
+ "2693": {
+  "nom": "Anchor",
+  "png": "assets/Anchor/3D/anchor_3d.png"
+ },
+ "2694": {
+  "nom": "Crossed swords",
+  "png": "assets/Crossed swords/3D/crossed_swords_3d.png"
+ },
+ "2695": {
+  "nom": "Medical symbol",
+  "png": "assets/Medical symbol/3D/medical_symbol_3d.png"
+ },
+ "2696": {
+  "nom": "Balance scale",
+  "png": "assets/Balance scale/3D/balance_scale_3d.png"
+ },
+ "2697": {
+  "nom": "Alembic",
+  "png": "assets/Alembic/3D/alembic_3d.png"
+ },
+ "2699": {
+  "nom": "Gear",
+  "png": "assets/Gear/3D/gear_3d.png"
+ },
+ "2702": {
+  "nom": "Scissors",
+  "png": "assets/Scissors/3D/scissors_3d.png"
+ },
+ "2705": {
+  "nom": "Check mark button",
+  "png": "assets/Check mark button/3D/check_mark_button_3d.png"
+ },
+ "2708": {
+  "nom": "Airplane",
+  "png": "assets/Airplane/3D/airplane_3d.png"
+ },
+ "2709": {
+  "nom": "Envelope",
+  "png": "assets/Envelope/3D/envelope_3d.png"
+ },
+ "2712": {
+  "nom": "Black nib",
+  "png": "assets/Black nib/3D/black_nib_3d.png"
+ },
+ "2714": {
+  "nom": "Check mark",
+  "png": "assets/Check mark/3D/check_mark_3d.png"
+ },
+ "2716": {
+  "nom": "Multiply",
+  "png": "assets/Multiply/3D/multiply_3d.png"
+ },
+ "2721": {
+  "nom": "Star of david",
+  "png": "assets/Star of david/3D/star_of_david_3d.png"
+ },
+ "2728": {
+  "nom": "Sparkles",
+  "png": "assets/Sparkles/3D/sparkles_3d.png"
+ },
+ "2733": {
+  "nom": "Eight-spoked asterisk",
+  "png": "assets/Eight-spoked asterisk/3D/eight-spoked_asterisk_3d.png"
+ },
+ "2734": {
+  "nom": "Eight-pointed star",
+  "png": "assets/Eight-pointed star/3D/eight-pointed_star_3d.png"
+ },
+ "2744": {
+  "nom": "Snowflake",
+  "png": "assets/Snowflake/3D/snowflake_3d.png"
+ },
+ "2747": {
+  "nom": "Sparkle",
+  "png": "assets/Sparkle/3D/sparkle_3d.png"
+ },
+ "2753": {
+  "nom": "Red question mark",
+  "png": "assets/Red question mark/3D/red_question_mark_3d.png"
+ },
+ "2754": {
+  "nom": "White question mark",
+  "png": "assets/White question mark/3D/white_question_mark_3d.png"
+ },
+ "2755": {
+  "nom": "White exclamation mark",
+  "png": "assets/White exclamation mark/3D/white_exclamation_mark_3d.png"
+ },
+ "2757": {
+  "nom": "Red exclamation mark",
+  "png": "assets/Red exclamation mark/3D/red_exclamation_mark_3d.png"
+ },
+ "2763": {
+  "nom": "Heart exclamation",
+  "png": "assets/Heart exclamation/3D/heart_exclamation_3d.png"
+ },
+ "2764": {
+  "nom": "Red heart",
+  "png": "assets/Red heart/3D/red_heart_3d.png"
+ },
+ "2795": {
+  "nom": "Plus",
+  "png": "assets/Plus/3D/plus_3d.png"
+ },
+ "2796": {
+  "nom": "Minus",
+  "png": "assets/Minus/3D/minus_3d.png"
+ },
+ "2797": {
+  "nom": "Divide",
+  "png": "assets/Divide/3D/divide_3d.png"
+ },
+ "2934": {
+  "nom": "Right arrow curving up",
+  "png": "assets/Right arrow curving up/3D/right_arrow_curving_up_3d.png"
+ },
+ "2935": {
+  "nom": "Right arrow curving down",
+  "png": "assets/Right arrow curving down/3D/right_arrow_curving_down_3d.png"
+ },
+ "3030": {
+  "nom": "Wavy dash",
+  "png": "assets/Wavy dash/3D/wavy_dash_3d.png"
+ },
+ "3297": {
+  "nom": "Japanese congratulations button",
+  "png": "assets/Japanese congratulations button/3D/japanese_congratulations_button_3d.png"
+ },
+ "3299": {
+  "nom": "Japanese secret button",
+  "png": "assets/Japanese secret button/3D/japanese_secret_button_3d.png"
+ },
+ "1f004": {
+  "nom": "Mahjong red dragon",
+  "png": "assets/Mahjong red dragon/3D/mahjong_red_dragon_3d.png"
+ },
+ "1f0cf": {
+  "nom": "Joker",
+  "png": "assets/Joker/3D/joker_3d.png"
+ },
+ "1f170": {
+  "nom": "A button blood type",
+  "png": "assets/A button blood type/3D/a_button_blood_type_3d.png"
+ },
+ "1f171": {
+  "nom": "B button blood type",
+  "png": "assets/B button blood type/3D/b_button_blood_type_3d.png"
+ },
+ "1f17e": {
+  "nom": "O button blood type",
+  "png": "assets/O button blood type/3D/o_button_(blood_type)_3d.png"
+ },
+ "1f17f": {
+  "nom": "P button",
+  "png": "assets/P button/3D/p_button_3d.png"
+ },
+ "1f18e": {
+  "nom": "Ab button blood type",
+  "png": "assets/Ab button blood type/3D/ab_button_blood_type_3d.png"
+ },
+ "1f191": {
+  "nom": "Cl button",
+  "png": "assets/Cl button/3D/cl_button_3d.png"
+ },
+ "1f192": {
+  "nom": "Cool button",
+  "png": "assets/Cool button/3D/cool_button_3d.png"
+ },
+ "1f193": {
+  "nom": "Free button",
+  "png": "assets/Free button/3D/free_button_3d.png"
+ },
+ "1f194": {
+  "nom": "Id button",
+  "png": "assets/Id button/3D/id_button_3d.png"
+ },
+ "1f195": {
+  "nom": "New button",
+  "png": "assets/New button/3D/new_button_3d.png"
+ },
+ "1f196": {
+  "nom": "Ng button",
+  "png": "assets/Ng button/3D/ng_button_3d.png"
+ },
+ "1f197": {
+  "nom": "Ok button",
+  "png": "assets/Ok button/3D/ok_button_3d.png"
+ },
+ "1f198": {
+  "nom": "Sos button",
+  "png": "assets/Sos button/3D/sos_button_3d.png"
+ },
+ "1f199": {
+  "nom": "Up! button",
+  "png": "assets/Up! button/3D/up!_button_3d.png"
+ },
+ "1f19a": {
+  "nom": "Vs button",
+  "png": "assets/Vs button/3D/vs_button_3d.png"
+ },
+ "1f201": {
+  "nom": "Japanese here button",
+  "png": "assets/Japanese here button/3D/japanese_here_button_3d.png"
+ },
+ "1f202": {
+  "nom": "Japanese service charge button",
+  "png": "assets/Japanese service charge button/3D/japanese_service_charge_button_3d.png"
+ },
+ "1f21a": {
+  "nom": "Japanese free of charge button",
+  "png": "assets/Japanese free of charge button/3D/japanese_free_of_charge_button_3d.png"
+ },
+ "1f22f": {
+  "nom": "Japanese reserved button",
+  "png": "assets/Japanese reserved button/3D/japanese_reserved_button_3d.png"
+ },
+ "1f232": {
+  "nom": "Japanese prohibited button",
+  "png": "assets/Japanese prohibited button/3D/japanese_prohibited_button_3d.png"
+ },
+ "1f233": {
+  "nom": "Japanese vacancy button",
+  "png": "assets/Japanese vacancy button/3D/japanese_vacancy_button_3d.png"
+ },
+ "1f234": {
+  "nom": "Japanese passing grade button",
+  "png": "assets/Japanese passing grade button/3D/japanese_passing_grade_button_3d.png"
+ },
+ "1f235": {
+  "nom": "Japanese no vacancy button",
+  "png": "assets/Japanese no vacancy button/3D/japanese_no_vacancy_button_3d.png"
+ },
+ "1f236": {
+  "nom": "Japanese not free of charge button",
+  "png": "assets/Japanese not free of charge button/3D/japanese_not_free_of_charge_button_3d.png"
+ },
+ "1f237": {
+  "nom": "Japanese monthly amount button",
+  "png": "assets/Japanese monthly amount button/3D/japanese_monthly_amount_button_3d.png"
+ },
+ "1f238": {
+  "nom": "Japanese application button",
+  "png": "assets/Japanese application button/3D/japanese_application_button_3d.png"
+ },
+ "1f239": {
+  "nom": "Japanese discount button",
+  "png": "assets/Japanese discount button/3D/japanese_discount_button_3d.png"
+ },
+ "1f23a": {
+  "nom": "Japanese open for business button",
+  "png": "assets/Japanese open for business button/3D/japanese_open_for_business_button_3d.png"
+ },
+ "1f250": {
+  "nom": "Japanese bargain button",
+  "png": "assets/Japanese bargain button/3D/japanese_bargain_button_3d.png"
+ },
+ "1f251": {
+  "nom": "Japanese acceptable button",
+  "png": "assets/Japanese acceptable button/3D/japanese_acceptable_button_3d.png"
+ },
+ "1f300": {
+  "nom": "Cyclone",
+  "png": "assets/Cyclone/3D/cyclone_3d.png"
+ },
+ "1f301": {
+  "nom": "Foggy",
+  "png": "assets/Foggy/3D/foggy_3d.png"
+ },
+ "1f302": {
+  "nom": "Closed umbrella",
+  "png": "assets/Closed umbrella/3D/closed_umbrella_3d.png"
+ },
+ "1f303": {
+  "nom": "Night with stars",
+  "png": "assets/Night with stars/3D/night_with_stars_3d.png"
+ },
+ "1f304": {
+  "nom": "Sunrise over mountains",
+  "png": "assets/Sunrise over mountains/3D/sunrise_over_mountains_3d.png"
+ },
+ "1f305": {
+  "nom": "Sunrise",
+  "png": "assets/Sunrise/3D/sunrise_3d.png"
+ },
+ "1f306": {
+  "nom": "Cityscape at dusk",
+  "png": "assets/Cityscape at dusk/3D/cityscape_at_dusk_3d.png"
+ },
+ "1f307": {
+  "nom": "Sunset",
+  "png": "assets/Sunset/3D/sunset_3d.png"
+ },
+ "1f308": {
+  "nom": "Rainbow",
+  "png": "assets/Rainbow/3D/rainbow_3d.png"
+ },
+ "1f309": {
+  "nom": "Bridge at night",
+  "png": "assets/Bridge at night/3D/bridge_at_night_3d.png"
+ },
+ "1f30a": {
+  "nom": "Water wave",
+  "png": "assets/Water wave/3D/water_wave_3d.png"
+ },
+ "1f30b": {
+  "nom": "Volcano",
+  "png": "assets/Volcano/3D/volcano_3d.png"
+ },
+ "1f30c": {
+  "nom": "Milky way",
+  "png": "assets/Milky way/3D/milky_way_3d.png"
+ },
+ "1f30d": {
+  "nom": "Globe showing europe-africa",
+  "png": "assets/Globe showing europe-africa/3D/globe_showing_europe-africa_3d.png"
+ },
+ "1f30e": {
+  "nom": "Globe showing americas",
+  "png": "assets/Globe showing americas/3D/globe_showing_americas_3d.png"
+ },
+ "1f30f": {
+  "nom": "Globe showing asia-australia",
+  "png": "assets/Globe showing asia-australia/3D/globe_showing_asia-australia_3d.png"
+ },
+ "1f310": {
+  "nom": "Globe with meridians",
+  "png": "assets/Globe with meridians/3D/globe_with_meridians_3d.png"
+ },
+ "1f311": {
+  "nom": "New moon",
+  "png": "assets/New moon/3D/new_moon_3d.png"
+ },
+ "1f312": {
+  "nom": "Waxing crescent moon",
+  "png": "assets/Waxing crescent moon/3D/waxing_crescent_moon_3d.png"
+ },
+ "1f313": {
+  "nom": "First quarter moon",
+  "png": "assets/First quarter moon/3D/first_quarter_moon_3d.png"
+ },
+ "1f314": {
+  "nom": "Waxing gibbous moon",
+  "png": "assets/Waxing gibbous moon/3D/waxing_gibbous_moon_3d.png"
+ },
+ "1f315": {
+  "nom": "Full moon",
+  "png": "assets/Full moon/3D/full_moon_3d.png"
+ },
+ "1f316": {
+  "nom": "Waning gibbous moon",
+  "png": "assets/Waning gibbous moon/3D/waning_gibbous_moon_3d.png"
+ },
+ "1f317": {
+  "nom": "Last quarter moon",
+  "png": "assets/Last quarter moon/3D/last_quarter_moon_3d.png"
+ },
+ "1f318": {
+  "nom": "Waning crescent moon",
+  "png": "assets/Waning crescent moon/3D/waning_crescent_moon_3d.png"
+ },
+ "1f319": {
+  "nom": "Crescent moon",
+  "png": "assets/Crescent moon/3D/crescent_moon_3d.png"
+ },
+ "1f31a": {
+  "nom": "New moon face",
+  "png": "assets/New moon face/3D/new_moon_face_3d.png"
+ },
+ "1f31b": {
+  "nom": "First quarter moon face",
+  "png": "assets/First quarter moon face/3D/first_quarter_moon_face_3d.png"
+ },
+ "1f31c": {
+  "nom": "Last quarter moon face",
+  "png": "assets/Last quarter moon face/3D/last_quarter_moon_face_3d.png"
+ },
+ "1f31d": {
+  "nom": "Full moon face",
+  "png": "assets/Full moon face/3D/full_moon_face_3d.png"
+ },
+ "1f31e": {
+  "nom": "Sun with face",
+  "png": "assets/Sun with face/3D/sun_with_face_3d.png"
+ },
+ "1f31f": {
+  "nom": "Glowing star",
+  "png": "assets/Glowing star/3D/glowing_star_3d.png"
+ },
+ "1f320": {
+  "nom": "Shooting star",
+  "png": "assets/Shooting star/3D/shooting_star_3d.png"
+ },
+ "1f321": {
+  "nom": "Thermometer",
+  "png": "assets/Thermometer/3D/thermometer_3d.png"
+ },
+ "1f324": {
+  "nom": "Sun behind small cloud",
+  "png": "assets/Sun behind small cloud/3D/sun_behind_small_cloud_3d.png"
+ },
+ "1f325": {
+  "nom": "Sun behind large cloud",
+  "png": "assets/Sun behind large cloud/3D/sun_behind_large_cloud_3d.png"
+ },
+ "1f326": {
+  "nom": "Sun behind rain cloud",
+  "png": "assets/Sun behind rain cloud/3D/sun_behind_rain_cloud_3d.png"
+ },
+ "1f327": {
+  "nom": "Cloud with rain",
+  "png": "assets/Cloud with rain/3D/cloud_with_rain_3d.png"
+ },
+ "1f328": {
+  "nom": "Cloud with snow",
+  "png": "assets/Cloud with snow/3D/cloud_with_snow_3d.png"
+ },
+ "1f329": {
+  "nom": "Cloud with lightning",
+  "png": "assets/Cloud with lightning/3D/cloud_with_lightning_3d.png"
+ },
+ "1f32a": {
+  "nom": "Tornado",
+  "png": "assets/Tornado/3D/tornado_3d.png"
+ },
+ "1f32b": {
+  "nom": "Fog",
+  "png": "assets/Fog/3D/fog_3d.png"
+ },
+ "1f32c": {
+  "nom": "Wind face",
+  "png": "assets/Wind face/3D/wind_face_3d.png"
+ },
+ "1f32d": {
+  "nom": "Hot dog",
+  "png": "assets/Hot dog/3D/hot_dog_3d.png"
+ },
+ "1f32e": {
+  "nom": "Taco",
+  "png": "assets/Taco/3D/taco_3d.png"
+ },
+ "1f32f": {
+  "nom": "Burrito",
+  "png": "assets/Burrito/3D/burrito_3d.png"
+ },
+ "1f330": {
+  "nom": "Chestnut",
+  "png": "assets/Chestnut/3D/chestnut_3d.png"
+ },
+ "1f331": {
+  "nom": "Seedling",
+  "png": "assets/Seedling/3D/seedling_3d.png"
+ },
+ "1f332": {
+  "nom": "Evergreen tree",
+  "png": "assets/Evergreen tree/3D/evergreen_tree_3d.png"
+ },
+ "1f333": {
+  "nom": "Deciduous tree",
+  "png": "assets/Deciduous tree/3D/deciduous_tree_3d.png"
+ },
+ "1f334": {
+  "nom": "Palm tree",
+  "png": "assets/Palm tree/3D/palm_tree_3d.png"
+ },
+ "1f335": {
+  "nom": "Cactus",
+  "png": "assets/Cactus/3D/cactus_3d.png"
+ },
+ "1f336": {
+  "nom": "Hot pepper",
+  "png": "assets/Hot pepper/3D/hot_pepper_3d.png"
+ },
+ "1f337": {
+  "nom": "Tulip",
+  "png": "assets/Tulip/3D/tulip_3d.png"
+ },
+ "1f338": {
+  "nom": "Cherry blossom",
+  "png": "assets/Cherry blossom/3D/cherry_blossom_3d.png"
+ },
+ "1f339": {
+  "nom": "Rose",
+  "png": "assets/Rose/3D/rose_3d.png"
+ },
+ "1f33a": {
+  "nom": "Hibiscus",
+  "png": "assets/Hibiscus/3D/hibiscus_3d.png"
+ },
+ "1f33b": {
+  "nom": "Sunflower",
+  "png": "assets/Sunflower/3D/sunflower_3d.png"
+ },
+ "1f33c": {
+  "nom": "Blossom",
+  "png": "assets/Blossom/3D/blossom_3d.png"
+ },
+ "1f33d": {
+  "nom": "Ear of corn",
+  "png": "assets/Ear of corn/3D/ear_of_corn_3d.png"
+ },
+ "1f33e": {
+  "nom": "Sheaf of rice",
+  "png": "assets/Sheaf of rice/3D/sheaf_of_rice_3d.png"
+ },
+ "1f33f": {
+  "nom": "Herb",
+  "png": "assets/Herb/3D/herb_3d.png"
+ },
+ "1f340": {
+  "nom": "Four leaf clover",
+  "png": "assets/Four leaf clover/3D/four_leaf_clover_3d.png"
+ },
+ "1f341": {
+  "nom": "Maple leaf",
+  "png": "assets/Maple leaf/3D/maple_leaf_3d.png"
+ },
+ "1f342": {
+  "nom": "Fallen leaf",
+  "png": "assets/Fallen leaf/3D/fallen_leaf_3d.png"
+ },
+ "1f343": {
+  "nom": "Leaf fluttering in wind",
+  "png": "assets/Leaf fluttering in wind/3D/leaf_fluttering_in_wind_3d.png"
+ },
+ "1f344": {
+  "nom": "Mushroom",
+  "png": "assets/Mushroom/3D/mushroom_3d.png"
+ },
+ "1f344-200d-1f7eb": {
+  "nom": "Brown mushroom",
+  "png": "assets/Brown mushroom/3D/brown_mushroom_3d.png"
+ },
+ "1f345": {
+  "nom": "Tomato",
+  "png": "assets/Tomato/3D/tomato_3d.png"
+ },
+ "1f346": {
+  "nom": "Eggplant",
+  "png": "assets/Eggplant/3D/eggplant_3d.png"
+ },
+ "1f347": {
+  "nom": "Grapes",
+  "png": "assets/Grapes/3D/grapes_3d.png"
+ },
+ "1f348": {
+  "nom": "Melon",
+  "png": "assets/Melon/3D/melon_3d.png"
+ },
+ "1f349": {
+  "nom": "Watermelon",
+  "png": "assets/Watermelon/3D/watermelon_3d.png"
+ },
+ "1f34a": {
+  "nom": "Tangerine",
+  "png": "assets/Tangerine/3D/tangerine_3d.png"
+ },
+ "1f34b": {
+  "nom": "Lemon",
+  "png": "assets/Lemon/3D/lemon_3d.png"
+ },
+ "1f34b-200d-1f7e9": {
+  "nom": "Lime",
+  "png": "assets/Lime/3D/lime_3d.png"
+ },
+ "1f34c": {
+  "nom": "Banana",
+  "png": "assets/Banana/3D/banana_3d.png"
+ },
+ "1f34d": {
+  "nom": "Pineapple",
+  "png": "assets/Pineapple/3D/pineapple_3d.png"
+ },
+ "1f34e": {
+  "nom": "Red apple",
+  "png": "assets/Red apple/3D/red_apple_3d.png"
+ },
+ "1f34f": {
+  "nom": "Green apple",
+  "png": "assets/Green apple/3D/green_apple_3d.png"
+ },
+ "1f350": {
+  "nom": "Pear",
+  "png": "assets/Pear/3D/pear_3d.png"
+ },
+ "1f351": {
+  "nom": "Peach",
+  "png": "assets/Peach/3D/peach_3d.png"
+ },
+ "1f352": {
+  "nom": "Cherries",
+  "png": "assets/Cherries/3D/cherries_3d.png"
+ },
+ "1f353": {
+  "nom": "Strawberry",
+  "png": "assets/Strawberry/3D/strawberry_3d.png"
+ },
+ "1f354": {
+  "nom": "Hamburger",
+  "png": "assets/Hamburger/3D/hamburger_3d.png"
+ },
+ "1f355": {
+  "nom": "Pizza",
+  "png": "assets/Pizza/3D/pizza_3d.png"
+ },
+ "1f356": {
+  "nom": "Meat on bone",
+  "png": "assets/Meat on bone/3D/meat_on_bone_3d.png"
+ },
+ "1f357": {
+  "nom": "Poultry leg",
+  "png": "assets/Poultry leg/3D/poultry_leg_3d.png"
+ },
+ "1f358": {
+  "nom": "Rice cracker",
+  "png": "assets/Rice cracker/3D/rice_cracker_3d.png"
+ },
+ "1f359": {
+  "nom": "Rice ball",
+  "png": "assets/Rice ball/3D/rice_ball_3d.png"
+ },
+ "1f35a": {
+  "nom": "Cooked rice",
+  "png": "assets/Cooked rice/3D/cooked_rice_3d.png"
+ },
+ "1f35b": {
+  "nom": "Curry rice",
+  "png": "assets/Curry rice/3D/curry_rice_3d.png"
+ },
+ "1f35c": {
+  "nom": "Steaming bowl",
+  "png": "assets/Steaming bowl/3D/steaming_bowl_3d.png"
+ },
+ "1f35d": {
+  "nom": "Spaghetti",
+  "png": "assets/Spaghetti/3D/spaghetti_3d.png"
+ },
+ "1f35e": {
+  "nom": "Bread",
+  "png": "assets/Bread/3D/bread_3d.png"
+ },
+ "1f35f": {
+  "nom": "French fries",
+  "png": "assets/French fries/3D/french_fries_3d.png"
+ },
+ "1f360": {
+  "nom": "Roasted sweet potato",
+  "png": "assets/Roasted sweet potato/3D/roasted_sweet_potato_3d.png"
+ },
+ "1f361": {
+  "nom": "Dango",
+  "png": "assets/Dango/3D/dango_3d.png"
+ },
+ "1f362": {
+  "nom": "Oden",
+  "png": "assets/Oden/3D/oden_3d.png"
+ },
+ "1f363": {
+  "nom": "Sushi",
+  "png": "assets/Sushi/3D/sushi_3d.png"
+ },
+ "1f364": {
+  "nom": "Fried shrimp",
+  "png": "assets/Fried shrimp/3D/fried_shrimp_3d.png"
+ },
+ "1f365": {
+  "nom": "Fish cake with swirl",
+  "png": "assets/Fish cake with swirl/3D/fish_cake_with_swirl_3d.png"
+ },
+ "1f366": {
+  "nom": "Soft ice cream",
+  "png": "assets/Soft ice cream/3D/soft_ice_cream_3d.png"
+ },
+ "1f367": {
+  "nom": "Shaved ice",
+  "png": "assets/Shaved ice/3D/shaved_ice_3d.png"
+ },
+ "1f368": {
+  "nom": "Ice cream",
+  "png": "assets/Ice cream/3D/ice_cream_3d.png"
+ },
+ "1f369": {
+  "nom": "Doughnut",
+  "png": "assets/Doughnut/3D/doughnut_3d.png"
+ },
+ "1f36a": {
+  "nom": "Cookie",
+  "png": "assets/Cookie/3D/cookie_3d.png"
+ },
+ "1f36b": {
+  "nom": "Chocolate bar",
+  "png": "assets/Chocolate bar/3D/chocolate_bar_3d.png"
+ },
+ "1f36c": {
+  "nom": "Candy",
+  "png": "assets/Candy/3D/candy_3d.png"
+ },
+ "1f36d": {
+  "nom": "Lollipop",
+  "png": "assets/Lollipop/3D/lollipop_3d.png"
+ },
+ "1f36e": {
+  "nom": "Custard",
+  "png": "assets/Custard/3D/custard_3d.png"
+ },
+ "1f36f": {
+  "nom": "Honey pot",
+  "png": "assets/Honey pot/3D/honey_pot_3d.png"
+ },
+ "1f370": {
+  "nom": "Shortcake",
+  "png": "assets/Shortcake/3D/shortcake_3d.png"
+ },
+ "1f371": {
+  "nom": "Bento box",
+  "png": "assets/Bento box/3D/bento_box_3d.png"
+ },
+ "1f372": {
+  "nom": "Pot of food",
+  "png": "assets/Pot of food/3D/pot_of_food_3d.png"
+ },
+ "1f373": {
+  "nom": "Cooking",
+  "png": "assets/Cooking/3D/cooking_3d.png"
+ },
+ "1f374": {
+  "nom": "Fork and knife",
+  "png": "assets/Fork and knife/3D/fork_and_knife_3d.png"
+ },
+ "1f375": {
+  "nom": "Teacup without handle",
+  "png": "assets/Teacup without handle/3D/teacup_without_handle_3d.png"
+ },
+ "1f376": {
+  "nom": "Sake",
+  "png": "assets/Sake/3D/sake_3d.png"
+ },
+ "1f377": {
+  "nom": "Wine glass",
+  "png": "assets/Wine glass/3D/wine_glass_3d.png"
+ },
+ "1f378": {
+  "nom": "Cocktail glass",
+  "png": "assets/Cocktail glass/3D/cocktail_glass_3d.png"
+ },
+ "1f379": {
+  "nom": "Tropical drink",
+  "png": "assets/Tropical drink/3D/tropical_drink_3d.png"
+ },
+ "1f37a": {
+  "nom": "Beer mug",
+  "png": "assets/Beer mug/3D/beer_mug_3d.png"
+ },
+ "1f37b": {
+  "nom": "Clinking beer mugs",
+  "png": "assets/Clinking beer mugs/3D/clinking_beer_mugs_3d.png"
+ },
+ "1f37c": {
+  "nom": "Baby bottle",
+  "png": "assets/Baby bottle/3D/baby_bottle_3d.png"
+ },
+ "1f37d": {
+  "nom": "Fork and knife with plate",
+  "png": "assets/Fork and knife with plate/3D/fork_and_knife_with_plate_3d.png"
+ },
+ "1f37e": {
+  "nom": "Bottle with popping cork",
+  "png": "assets/Bottle with popping cork/3D/bottle_with_popping_cork_3d.png"
+ },
+ "1f37f": {
+  "nom": "Popcorn",
+  "png": "assets/Popcorn/3D/popcorn_3d.png"
+ },
+ "1f380": {
+  "nom": "Ribbon",
+  "png": "assets/Ribbon/3D/ribbon_3d.png"
+ },
+ "1f381": {
+  "nom": "Wrapped gift",
+  "png": "assets/Wrapped gift/3D/wrapped_gift_3d.png"
+ },
+ "1f382": {
+  "nom": "Birthday cake",
+  "png": "assets/Birthday cake/3D/birthday_cake_3d.png"
+ },
+ "1f383": {
+  "nom": "Jack-o-lantern",
+  "png": "assets/Jack-o-lantern/3D/jack-o-lantern_3d.png"
+ },
+ "1f384": {
+  "nom": "Christmas tree",
+  "png": "assets/Christmas tree/3D/christmas_tree_3d.png"
+ },
+ "1f385": {
+  "nom": "Santa claus",
+  "png": "assets/Santa claus/Default/3D/santa_claus_3d_default.png"
+ },
+ "1f386": {
+  "nom": "Fireworks",
+  "png": "assets/Fireworks/3D/fireworks_3d.png"
+ },
+ "1f387": {
+  "nom": "Sparkler",
+  "png": "assets/Sparkler/3D/sparkler_3d.png"
+ },
+ "1f388": {
+  "nom": "Balloon",
+  "png": "assets/Balloon/3D/balloon_3d.png"
+ },
+ "1f389": {
+  "nom": "Party popper",
+  "png": "assets/Party popper/3D/party_popper_3d.png"
+ },
+ "1f38a": {
+  "nom": "Confetti ball",
+  "png": "assets/Confetti ball/3D/confetti_ball_3d.png"
+ },
+ "1f38b": {
+  "nom": "Tanabata tree",
+  "png": "assets/Tanabata tree/3D/tanabata_tree_3d.png"
+ },
+ "1f38c": {
+  "nom": "Crossed flags",
+  "png": "assets/Crossed flags/3D/crossed_flags_3d.png"
+ },
+ "1f38d": {
+  "nom": "Pine decoration",
+  "png": "assets/Pine decoration/3D/pine_decoration_3d.png"
+ },
+ "1f38e": {
+  "nom": "Japanese dolls",
+  "png": "assets/Japanese dolls/3D/japanese_dolls_3d.png"
+ },
+ "1f38f": {
+  "nom": "Carp streamer",
+  "png": "assets/Carp streamer/3D/carp_streamer_3d.png"
+ },
+ "1f390": {
+  "nom": "Wind chime",
+  "png": "assets/Wind chime/3D/wind_chime_3d.png"
+ },
+ "1f391": {
+  "nom": "Moon viewing ceremony",
+  "png": "assets/Moon viewing ceremony/3D/moon_viewing_ceremony_3d.png"
+ },
+ "1f392": {
+  "nom": "Backpack",
+  "png": "assets/Backpack/3D/backpack_3d.png"
+ },
+ "1f393": {
+  "nom": "Graduation cap",
+  "png": "assets/Graduation cap/3D/graduation_cap_3d.png"
+ },
+ "1f396": {
+  "nom": "Military medal",
+  "png": "assets/Military medal/3D/military_medal_3d.png"
+ },
+ "1f397": {
+  "nom": "Reminder ribbon",
+  "png": "assets/Reminder ribbon/3D/reminder_ribbon_3d.png"
+ },
+ "1f399": {
+  "nom": "Studio microphone",
+  "png": "assets/Studio microphone/3D/studio_microphone_3d.png"
+ },
+ "1f39a": {
+  "nom": "Level slider",
+  "png": "assets/Level slider/3D/level_slider_3d.png"
+ },
+ "1f39b": {
+  "nom": "Control knobs",
+  "png": "assets/Control knobs/3D/control_knobs_3d.png"
+ },
+ "1f39e": {
+  "nom": "Film frames",
+  "png": "assets/Film frames/3D/film_frames_3d.png"
+ },
+ "1f39f": {
+  "nom": "Admission tickets",
+  "png": "assets/Admission tickets/3D/admission_tickets_3d.png"
+ },
+ "1f3a0": {
+  "nom": "Carousel horse",
+  "png": "assets/Carousel horse/3D/carousel_horse_3d.png"
+ },
+ "1f3a1": {
+  "nom": "Ferris wheel",
+  "png": "assets/Ferris wheel/3D/ferris_wheel_3d.png"
+ },
+ "1f3a2": {
+  "nom": "Roller coaster",
+  "png": "assets/Roller coaster/3D/roller_coaster_3d.png"
+ },
+ "1f3a3": {
+  "nom": "Fishing pole",
+  "png": "assets/Fishing pole/3D/fishing_pole_3d.png"
+ },
+ "1f3a4": {
+  "nom": "Microphone",
+  "png": "assets/Microphone/3D/microphone_3d.png"
+ },
+ "1f3a5": {
+  "nom": "Movie camera",
+  "png": "assets/Movie camera/3D/movie_camera_3d.png"
+ },
+ "1f3a6": {
+  "nom": "Cinema",
+  "png": "assets/Cinema/3D/cinema_3d.png"
+ },
+ "1f3a7": {
+  "nom": "Headphone",
+  "png": "assets/Headphone/3D/headphone_3d.png"
+ },
+ "1f3a8": {
+  "nom": "Artist palette",
+  "png": "assets/Artist palette/3D/artist_palette_3d.png"
+ },
+ "1f3a9": {
+  "nom": "Top hat",
+  "png": "assets/Top hat/3D/top_hat_3d.png"
+ },
+ "1f3aa": {
+  "nom": "Circus tent",
+  "png": "assets/Circus tent/3D/circus_tent_3d.png"
+ },
+ "1f3ab": {
+  "nom": "Ticket",
+  "png": "assets/Ticket/3D/ticket_3d.png"
+ },
+ "1f3ac": {
+  "nom": "Clapper board",
+  "png": "assets/Clapper board/3D/clapper_board_3d.png"
+ },
+ "1f3ad": {
+  "nom": "Performing arts",
+  "png": "assets/Performing arts/3D/performing_arts_3d.png"
+ },
+ "1f3ae": {
+  "nom": "Video game",
+  "png": "assets/Video game/3D/video_game_3d.png"
+ },
+ "1f3af": {
+  "nom": "Bullseye",
+  "png": "assets/Bullseye/3D/bullseye_3d.png"
+ },
+ "1f3b0": {
+  "nom": "Slot machine",
+  "png": "assets/Slot machine/3D/slot_machine_3d.png"
+ },
+ "1f3b1": {
+  "nom": "Pool 8 ball",
+  "png": "assets/Pool 8 ball/3D/pool_8_ball_3d.png"
+ },
+ "1f3b2": {
+  "nom": "Game die",
+  "png": "assets/Game die/3D/game_die_3d.png"
+ },
+ "1f3b3": {
+  "nom": "Bowling",
+  "png": "assets/Bowling/3D/bowling_3d.png"
+ },
+ "1f3b4": {
+  "nom": "Flower playing cards",
+  "png": "assets/Flower playing cards/3D/flower_playing_cards_3d.png"
+ },
+ "1f3b5": {
+  "nom": "Musical note",
+  "png": "assets/Musical note/3D/musical_note_3d.png"
+ },
+ "1f3b6": {
+  "nom": "Musical notes",
+  "png": "assets/Musical notes/3D/musical_notes_3d.png"
+ },
+ "1f3b7": {
+  "nom": "Saxophone",
+  "png": "assets/Saxophone/3D/saxophone_3d.png"
+ },
+ "1f3b8": {
+  "nom": "Guitar",
+  "png": "assets/Guitar/3D/guitar_3d.png"
+ },
+ "1f3b9": {
+  "nom": "Musical keyboard",
+  "png": "assets/Musical keyboard/3D/musical_keyboard_3d.png"
+ },
+ "1f3ba": {
+  "nom": "Trumpet",
+  "png": "assets/Trumpet/3D/trumpet_3d.png"
+ },
+ "1f3bb": {
+  "nom": "Violin",
+  "png": "assets/Violin/3D/violin_3d.png"
+ },
+ "1f3bc": {
+  "nom": "Musical score",
+  "png": "assets/Musical score/3D/musical_score_3d.png"
+ },
+ "1f3bd": {
+  "nom": "Running shirt",
+  "png": "assets/Running shirt/3D/running_shirt_3d.png"
+ },
+ "1f3be": {
+  "nom": "Tennis",
+  "png": "assets/Tennis/3D/tennis_3d.png"
+ },
+ "1f3bf": {
+  "nom": "Skis",
+  "png": "assets/Skis/3D/skis_3d.png"
+ },
+ "1f3c0": {
+  "nom": "Basketball",
+  "png": "assets/Basketball/3D/basketball_3d.png"
+ },
+ "1f3c1": {
+  "nom": "Chequered flag",
+  "png": "assets/Chequered flag/3D/chequered_flag_3d.png"
+ },
+ "1f3c2": {
+  "nom": "Snowboarder",
+  "png": "assets/Snowboarder/Default/3D/snowboarder_3d_default.png"
+ },
+ "1f3c3": {
+  "nom": "Person running",
+  "png": "assets/Person running/Default/3D/person_running_3d_default.png"
+ },
+ "1f3c3-200d-2640": {
+  "nom": "Woman running",
+  "png": "assets/Woman running/Default/3D/woman_running_3d_default.png"
+ },
+ "1f3c3-200d-2640-200d-27a1": {
+  "nom": "Woman running facing right",
+  "png": "assets/Woman running facing right/Default/3D/woman_running_facing_right_3d_default.png"
+ },
+ "1f3c3-200d-2642": {
+  "nom": "Man running",
+  "png": "assets/Man running/Default/3D/man_running_3d_default.png"
+ },
+ "1f3c3-200d-2642-200d-27a1": {
+  "nom": "Man running facing right",
+  "png": "assets/Man running facing right/Default/3D/man_running_facing_right_3d_default.png"
+ },
+ "1f3c3-200d-27a1": {
+  "nom": "Person running facing right",
+  "png": "assets/Person running facing right/Default/3D/person_running_facing_right_3d_default.png"
+ },
+ "1f3c4": {
+  "nom": "Person surfing",
+  "png": "assets/Person surfing/Default/3D/person_surfing_3d_default.png"
+ },
+ "1f3c4-200d-2640": {
+  "nom": "Woman surfing",
+  "png": "assets/Woman surfing/Default/3D/woman_surfing_3d_default.png"
+ },
+ "1f3c4-200d-2642": {
+  "nom": "Man surfing",
+  "png": "assets/Man surfing/Default/3D/man_surfing_3d_default.png"
+ },
+ "1f3c5": {
+  "nom": "Sports medal",
+  "png": "assets/Sports medal/3D/sports_medal_3d.png"
+ },
+ "1f3c6": {
+  "nom": "Trophy",
+  "png": "assets/Trophy/3D/trophy_3d.png"
+ },
+ "1f3c7": {
+  "nom": "Horse racing",
+  "png": "assets/Horse racing/Default/3D/horse_racing_3d_default.png"
+ },
+ "1f3c8": {
+  "nom": "American football",
+  "png": "assets/American football/3D/american_football_3d.png"
+ },
+ "1f3c9": {
+  "nom": "Rugby football",
+  "png": "assets/Rugby football/3D/rugby_football_3d.png"
+ },
+ "1f3ca": {
+  "nom": "Person swimming",
+  "png": "assets/Person swimming/Default/3D/person_swimming_3d_default.png"
+ },
+ "1f3ca-200d-2640": {
+  "nom": "Woman swimming",
+  "png": "assets/Woman swimming/Default/3D/woman_swimming_3d_default.png"
+ },
+ "1f3ca-200d-2642": {
+  "nom": "Man swimming",
+  "png": "assets/Man swimming/Default/3D/man_swimming_3d_default.png"
+ },
+ "1f3cb": {
+  "nom": "Person lifting weights",
+  "png": "assets/Person lifting weights/Default/3D/person_lifting_weights_3d_default.png"
+ },
+ "1f3cb-200d-2640": {
+  "nom": "Woman lifting weights",
+  "png": "assets/Woman lifting weights/Default/3D/woman_lifting_weights_3d_default.png"
+ },
+ "1f3cb-200d-2642": {
+  "nom": "Man lifting weights",
+  "png": "assets/Man lifting weights/Default/3D/man_lifting_weights_3d_default.png"
+ },
+ "1f3cc": {
+  "nom": "Person golfing",
+  "png": "assets/Person golfing/Default/3D/person_golfing_3d_default.png"
+ },
+ "1f3cc-200d-2640": {
+  "nom": "Woman golfing",
+  "png": "assets/Woman golfing/Default/3D/woman_golfing_3d_default.png"
+ },
+ "1f3cc-200d-2642": {
+  "nom": "Man golfing",
+  "png": "assets/Man golfing/Default/3D/man_golfing_3d_default.png"
+ },
+ "1f3cd": {
+  "nom": "Motorcycle",
+  "png": "assets/Motorcycle/3D/motorcycle_3d.png"
+ },
+ "1f3ce": {
+  "nom": "Racing car",
+  "png": "assets/Racing car/3D/racing_car_3d.png"
+ },
+ "1f3cf": {
+  "nom": "Cricket game",
+  "png": "assets/Cricket game/3D/cricket_game_3d.png"
+ },
+ "1f3d0": {
+  "nom": "Volleyball",
+  "png": "assets/Volleyball/3D/volleyball_3d.png"
+ },
+ "1f3d1": {
+  "nom": "Field hockey",
+  "png": "assets/Field hockey/3D/field_hockey_3d.png"
+ },
+ "1f3d2": {
+  "nom": "Ice hockey",
+  "png": "assets/Ice hockey/3D/ice_hockey_3d.png"
+ },
+ "1f3d3": {
+  "nom": "Ping pong",
+  "png": "assets/Ping pong/3D/ping_pong_3d.png"
+ },
+ "1f3d4": {
+  "nom": "Snow-capped mountain",
+  "png": "assets/Snow-capped mountain/3D/snow-capped_mountain_3d.png"
+ },
+ "1f3d5": {
+  "nom": "Camping",
+  "png": "assets/Camping/3D/camping_3d.png"
+ },
+ "1f3d6": {
+  "nom": "Beach with umbrella",
+  "png": "assets/Beach with umbrella/3D/beach_with_umbrella_3d.png"
+ },
+ "1f3d7": {
+  "nom": "Building construction",
+  "png": "assets/Building construction/3D/building_construction_3d.png"
+ },
+ "1f3d8": {
+  "nom": "Houses",
+  "png": "assets/Houses/3D/houses_3d.png"
+ },
+ "1f3d9": {
+  "nom": "Cityscape",
+  "png": "assets/Cityscape/3D/cityscape_3d.png"
+ },
+ "1f3da": {
+  "nom": "Derelict house",
+  "png": "assets/Derelict house/3D/derelict_house_3d.png"
+ },
+ "1f3db": {
+  "nom": "Classical building",
+  "png": "assets/Classical building/3D/classical_building_3d.png"
+ },
+ "1f3dc": {
+  "nom": "Desert",
+  "png": "assets/Desert/3D/desert_3d.png"
+ },
+ "1f3dd": {
+  "nom": "Desert island",
+  "png": "assets/Desert island/3D/desert_island_3d.png"
+ },
+ "1f3de": {
+  "nom": "National park",
+  "png": "assets/National park/3D/national_park_3d.png"
+ },
+ "1f3df": {
+  "nom": "Stadium",
+  "png": "assets/Stadium/3D/stadium_3d.png"
+ },
+ "1f3e0": {
+  "nom": "House",
+  "png": "assets/House/3D/house_3d.png"
+ },
+ "1f3e1": {
+  "nom": "House with garden",
+  "png": "assets/House with garden/3D/house_with_garden_3d.png"
+ },
+ "1f3e2": {
+  "nom": "Office building",
+  "png": "assets/Office building/3D/office_building_3d.png"
+ },
+ "1f3e3": {
+  "nom": "Japanese post office",
+  "png": "assets/Japanese post office/3D/japanese_post_office_3d.png"
+ },
+ "1f3e4": {
+  "nom": "Post office",
+  "png": "assets/Post office/3D/post_office_3d.png"
+ },
+ "1f3e5": {
+  "nom": "Hospital",
+  "png": "assets/Hospital/3D/hospital_3d.png"
+ },
+ "1f3e6": {
+  "nom": "Bank",
+  "png": "assets/Bank/3D/bank_3d.png"
+ },
+ "1f3e7": {
+  "nom": "Atm sign",
+  "png": "assets/Atm sign/3D/atm_sign_3d.png"
+ },
+ "1f3e8": {
+  "nom": "Hotel",
+  "png": "assets/Hotel/3D/hotel_3d.png"
+ },
+ "1f3e9": {
+  "nom": "Love hotel",
+  "png": "assets/Love hotel/3D/love_hotel_3d.png"
+ },
+ "1f3ea": {
+  "nom": "Convenience store",
+  "png": "assets/Convenience store/3D/convenience_store_3d.png"
+ },
+ "1f3eb": {
+  "nom": "School",
+  "png": "assets/School/3D/school_3d.png"
+ },
+ "1f3ec": {
+  "nom": "Department store",
+  "png": "assets/Department store/3D/department_store_3d.png"
+ },
+ "1f3ed": {
+  "nom": "Factory",
+  "png": "assets/Factory/3D/factory_3d.png"
+ },
+ "1f3ee": {
+  "nom": "Red paper lantern",
+  "png": "assets/Red paper lantern/3D/red_paper_lantern_3d.png"
+ },
+ "1f3ef": {
+  "nom": "Japanese castle",
+  "png": "assets/Japanese castle/3D/japanese_castle_3d.png"
+ },
+ "1f3f0": {
+  "nom": "Castle",
+  "png": "assets/Castle/3D/castle_3d.png"
+ },
+ "1f3f3": {
+  "nom": "White flag",
+  "png": "assets/White flag/3D/white_flag_3d.png"
+ },
+ "1f3f3-200d-1f308": {
+  "nom": "Rainbow flag",
+  "png": "assets/Rainbow flag/3D/rainbow_flag_3d.png"
+ },
+ "1f3f3-200d-26a7": {
+  "nom": "Transgender flag",
+  "png": "assets/Transgender flag/3D/transgender_flag_3d.png"
+ },
+ "1f3f4": {
+  "nom": "Black flag",
+  "png": "assets/Black flag/3D/black_flag_3d.png"
+ },
+ "1f3f4-200d-2620": {
+  "nom": "Pirate flag",
+  "png": "assets/Pirate flag/3D/pirate_flag_3d.png"
+ },
+ "1f3f5": {
+  "nom": "Rosette",
+  "png": "assets/Rosette/3D/rosette_3d.png"
+ },
+ "1f3f7": {
+  "nom": "Label",
+  "png": "assets/Label/3D/label_3d.png"
+ },
+ "1f3f8": {
+  "nom": "Badminton",
+  "png": "assets/Badminton/3D/badminton_3d.png"
+ },
+ "1f3f9": {
+  "nom": "Bow and arrow",
+  "png": "assets/Bow and arrow/3D/bow_and_arrow_3d.png"
+ },
+ "1f3fa": {
+  "nom": "Amphora",
+  "png": "assets/Amphora/3D/amphora_3d.png"
+ },
+ "1f400": {
+  "nom": "Rat",
+  "png": "assets/Rat/3D/rat_3d.png"
+ },
+ "1f401": {
+  "nom": "Mouse",
+  "png": "assets/Mouse/3D/mouse_3d.png"
+ },
+ "1f402": {
+  "nom": "Ox",
+  "png": "assets/Ox/3D/ox_3d.png"
+ },
+ "1f403": {
+  "nom": "Water buffalo",
+  "png": "assets/Water buffalo/3D/water_buffalo_3d.png"
+ },
+ "1f404": {
+  "nom": "Cow",
+  "png": "assets/Cow/3D/cow_3d.png"
+ },
+ "1f405": {
+  "nom": "Tiger",
+  "png": "assets/Tiger/3D/tiger_3d.png"
+ },
+ "1f406": {
+  "nom": "Leopard",
+  "png": "assets/Leopard/3D/leopard_3d.png"
+ },
+ "1f407": {
+  "nom": "Rabbit",
+  "png": "assets/Rabbit/3D/rabbit_3d.png"
+ },
+ "1f408": {
+  "nom": "Cat",
+  "png": "assets/Cat/3D/cat_3d.png"
+ },
+ "1f408-200d-2b1b": {
+  "nom": "Black cat",
+  "png": "assets/Black cat/3D/black_cat_3d.png"
+ },
+ "1f409": {
+  "nom": "Dragon",
+  "png": "assets/Dragon/3D/dragon_3d.png"
+ },
+ "1f40a": {
+  "nom": "Crocodile",
+  "png": "assets/Crocodile/3D/crocodile_3d.png"
+ },
+ "1f40b": {
+  "nom": "Whale",
+  "png": "assets/Whale/3D/whale_3d.png"
+ },
+ "1f40c": {
+  "nom": "Snail",
+  "png": "assets/Snail/3D/snail_3d.png"
+ },
+ "1f40d": {
+  "nom": "Snake",
+  "png": "assets/Snake/3D/snake_3d.png"
+ },
+ "1f40e": {
+  "nom": "Horse",
+  "png": "assets/Horse/3D/horse_3d.png"
+ },
+ "1f40f": {
+  "nom": "Ram",
+  "png": "assets/Ram/3D/ram_3d.png"
+ },
+ "1f410": {
+  "nom": "Goat",
+  "png": "assets/Goat/3D/goat_3d.png"
+ },
+ "1f411": {
+  "nom": "Ewe",
+  "png": "assets/Ewe/3D/ewe_3d.png"
+ },
+ "1f412": {
+  "nom": "Monkey",
+  "png": "assets/Monkey/3D/monkey_3d.png"
+ },
+ "1f413": {
+  "nom": "Rooster",
+  "png": "assets/Rooster/3D/rooster_3d.png"
+ },
+ "1f414": {
+  "nom": "Chicken",
+  "png": "assets/Chicken/3D/chicken_3d.png"
+ },
+ "1f415": {
+  "nom": "Dog",
+  "png": "assets/Dog/3D/dog_3d.png"
+ },
+ "1f415-200d-1f9ba": {
+  "nom": "Service dog",
+  "png": "assets/Service dog/3D/service_dog_3d.png"
+ },
+ "1f416": {
+  "nom": "Pig",
+  "png": "assets/Pig/3D/pig_3d.png"
+ },
+ "1f417": {
+  "nom": "Boar",
+  "png": "assets/Boar/3D/boar_3d.png"
+ },
+ "1f418": {
+  "nom": "Elephant",
+  "png": "assets/Elephant/3D/elephant_3d.png"
+ },
+ "1f419": {
+  "nom": "Octopus",
+  "png": "assets/Octopus/3D/octopus_3d.png"
+ },
+ "1f41a": {
+  "nom": "Spiral shell",
+  "png": "assets/Spiral shell/3D/spiral_shell_3d.png"
+ },
+ "1f41b": {
+  "nom": "Bug",
+  "png": "assets/Bug/3D/bug_3d.png"
+ },
+ "1f41c": {
+  "nom": "Ant",
+  "png": "assets/Ant/3D/ant_3d.png"
+ },
+ "1f41d": {
+  "nom": "Honeybee",
+  "png": "assets/Honeybee/3D/honeybee_3d.png"
+ },
+ "1f41e": {
+  "nom": "Lady beetle",
+  "png": "assets/Lady beetle/3D/lady_beetle_3d.png"
+ },
+ "1f41f": {
+  "nom": "Fish",
+  "png": "assets/Fish/3D/fish_3d.png"
+ },
+ "1f420": {
+  "nom": "Tropical fish",
+  "png": "assets/Tropical fish/3D/tropical_fish_3d.png"
+ },
+ "1f421": {
+  "nom": "Blowfish",
+  "png": "assets/Blowfish/3D/blowfish_3d.png"
+ },
+ "1f422": {
+  "nom": "Turtle",
+  "png": "assets/Turtle/3D/turtle_3d.png"
+ },
+ "1f423": {
+  "nom": "Hatching chick",
+  "png": "assets/Hatching chick/3D/hatching_chick_3d.png"
+ },
+ "1f424": {
+  "nom": "Baby chick",
+  "png": "assets/Baby chick/3D/baby_chick_3d.png"
+ },
+ "1f425": {
+  "nom": "Front-facing baby chick",
+  "png": "assets/Front-facing baby chick/3D/front-facing_baby_chick_3d.png"
+ },
+ "1f426": {
+  "nom": "Bird",
+  "png": "assets/Bird/3D/bird_3d.png"
+ },
+ "1f426-200d-1f525": {
+  "nom": "Phoenix bird",
+  "png": "assets/Phoenix bird/3D/phoenix_bird_3d.png"
+ },
+ "1f426-200d-2b1b": {
+  "nom": "Blackbird",
+  "png": "assets/Blackbird/3D/blackbird_3d.png"
+ },
+ "1f427": {
+  "nom": "Penguin",
+  "png": "assets/Penguin/3D/penguin_3d.png"
+ },
+ "1f428": {
+  "nom": "Koala",
+  "png": "assets/Koala/3D/koala_3d.png"
+ },
+ "1f429": {
+  "nom": "Poodle",
+  "png": "assets/Poodle/3D/poodle_3d.png"
+ },
+ "1f42a": {
+  "nom": "Camel",
+  "png": "assets/Camel/3D/camel_3d.png"
+ },
+ "1f42b": {
+  "nom": "Two-hump camel",
+  "png": "assets/Two-hump camel/3D/two-hump_camel_3d.png"
+ },
+ "1f42c": {
+  "nom": "Dolphin",
+  "png": "assets/Dolphin/3D/dolphin_3d.png"
+ },
+ "1f42d": {
+  "nom": "Mouse face",
+  "png": "assets/Mouse face/3D/mouse_face_3d.png"
+ },
+ "1f42e": {
+  "nom": "Cow face",
+  "png": "assets/Cow face/3D/cow_face_3d.png"
+ },
+ "1f42f": {
+  "nom": "Tiger face",
+  "png": "assets/Tiger face/3D/tiger_face_3d.png"
+ },
+ "1f430": {
+  "nom": "Rabbit face",
+  "png": "assets/Rabbit face/3D/rabbit_face_3d.png"
+ },
+ "1f431": {
+  "nom": "Cat face",
+  "png": "assets/Cat face/3D/cat_face_3d.png"
+ },
+ "1f432": {
+  "nom": "Dragon face",
+  "png": "assets/Dragon face/3D/dragon_face_3d.png"
+ },
+ "1f433": {
+  "nom": "Spouting whale",
+  "png": "assets/Spouting whale/3D/spouting_whale_3d.png"
+ },
+ "1f434": {
+  "nom": "Horse face",
+  "png": "assets/Horse face/3D/horse_face_3d.png"
+ },
+ "1f435": {
+  "nom": "Monkey face",
+  "png": "assets/Monkey face/3D/monkey_face_3d.png"
+ },
+ "1f436": {
+  "nom": "Dog face",
+  "png": "assets/Dog face/3D/dog_face_3d.png"
+ },
+ "1f437": {
+  "nom": "Pig face",
+  "png": "assets/Pig face/3D/pig_face_3d.png"
+ },
+ "1f438": {
+  "nom": "Frog",
+  "png": "assets/Frog/3D/frog_3d.png"
+ },
+ "1f439": {
+  "nom": "Hamster",
+  "png": "assets/Hamster/3D/hamster_3d.png"
+ },
+ "1f43a": {
+  "nom": "Wolf",
+  "png": "assets/Wolf/3D/wolf_3d.png"
+ },
+ "1f43b": {
+  "nom": "Bear",
+  "png": "assets/Bear/3D/bear_3d.png"
+ },
+ "1f43b-200d-2744": {
+  "nom": "Polar bear",
+  "png": "assets/Polar bear/3D/polar_bear_3d.png"
+ },
+ "1f43c": {
+  "nom": "Panda",
+  "png": "assets/Panda/3D/panda_3d.png"
+ },
+ "1f43d": {
+  "nom": "Pig nose",
+  "png": "assets/Pig nose/3D/pig_nose_3d.png"
+ },
+ "1f43e": {
+  "nom": "Paw prints",
+  "png": "assets/Paw prints/3D/paw_prints_3d.png"
+ },
+ "1f43f": {
+  "nom": "Chipmunk",
+  "png": "assets/Chipmunk/3D/chipmunk_3d.png"
+ },
+ "1f440": {
+  "nom": "Eyes",
+  "png": "assets/Eyes/3D/eyes_3d.png"
+ },
+ "1f441": {
+  "nom": "Eye",
+  "png": "assets/Eye/3D/eye_3d.png"
+ },
+ "1f441-200d-1f5e8": {
+  "nom": "Eye in speech bubble",
+  "png": "assets/Eye in speech bubble/3D/eye_in_speech_bubble_3d.png"
+ },
+ "1f442": {
+  "nom": "Ear",
+  "png": "assets/Ear/Default/3D/ear_3d_default.png"
+ },
+ "1f443": {
+  "nom": "Nose",
+  "png": "assets/Nose/Default/3D/nose_3d_default.png"
+ },
+ "1f444": {
+  "nom": "Mouth",
+  "png": "assets/Mouth/3D/mouth_3d.png"
+ },
+ "1f445": {
+  "nom": "Tongue",
+  "png": "assets/Tongue/3D/tongue_3d.png"
+ },
+ "1f446": {
+  "nom": "Backhand index pointing up",
+  "png": "assets/Backhand index pointing up/Default/3D/backhand_index_pointing_up_3d_default.png"
+ },
+ "1f447": {
+  "nom": "Backhand index pointing down",
+  "png": "assets/Backhand index pointing down/Default/3D/backhand_index_pointing_down_3d_default.png"
+ },
+ "1f448": {
+  "nom": "Backhand index pointing left",
+  "png": "assets/Backhand index pointing left/Default/3D/backhand_index_pointing_left_3d_default.png"
+ },
+ "1f449": {
+  "nom": "Backhand index pointing right",
+  "png": "assets/Backhand index pointing right/Default/3D/backhand_index_pointing_right_3d_default.png"
+ },
+ "1f44a": {
+  "nom": "Oncoming fist",
+  "png": "assets/Oncoming fist/Default/3D/oncoming_fist_3d_default.png"
+ },
+ "1f44b": {
+  "nom": "Waving hand",
+  "png": "assets/Waving hand/Default/3D/waving_hand_3d_default.png"
+ },
+ "1f44c": {
+  "nom": "Ok hand",
+  "png": "assets/Ok hand/Default/3D/ok_hand_3d_default.png"
+ },
+ "1f44d": {
+  "nom": "Thumbs up",
+  "png": "assets/Thumbs up/Default/3D/thumbs_up_3d_default.png"
+ },
+ "1f44e": {
+  "nom": "Thumbs down",
+  "png": "assets/Thumbs down/Default/3D/thumbs_down_3d_default.png"
+ },
+ "1f44f": {
+  "nom": "Clapping hands",
+  "png": "assets/Clapping hands/Default/3D/clapping_hands_3d_default.png"
+ },
+ "1f450": {
+  "nom": "Open hands",
+  "png": "assets/Open hands/Default/3D/open_hands_3d_default.png"
+ },
+ "1f451": {
+  "nom": "Crown",
+  "png": "assets/Crown/3D/crown_3d.png"
+ },
+ "1f452": {
+  "nom": "Womans hat",
+  "png": "assets/Womans hat/3D/womans_hat_3d.png"
+ },
+ "1f453": {
+  "nom": "Glasses",
+  "png": "assets/Glasses/3D/glasses_3d.png"
+ },
+ "1f454": {
+  "nom": "Necktie",
+  "png": "assets/Necktie/3D/necktie_3d.png"
+ },
+ "1f455": {
+  "nom": "T-shirt",
+  "png": "assets/T-shirt/3D/t-shirt_3d.png"
+ },
+ "1f456": {
+  "nom": "Jeans",
+  "png": "assets/Jeans/3D/jeans_3d.png"
+ },
+ "1f457": {
+  "nom": "Dress",
+  "png": "assets/Dress/3D/dress_3d.png"
+ },
+ "1f458": {
+  "nom": "Kimono",
+  "png": "assets/Kimono/3D/kimono_3d.png"
+ },
+ "1f459": {
+  "nom": "Bikini",
+  "png": "assets/Bikini/3D/bikini_3d.png"
+ },
+ "1f45a": {
+  "nom": "Womans clothes",
+  "png": "assets/Womans clothes/3D/womans_clothes_3d.png"
+ },
+ "1f45b": {
+  "nom": "Purse",
+  "png": "assets/Purse/3D/purse_3d.png"
+ },
+ "1f45c": {
+  "nom": "Handbag",
+  "png": "assets/Handbag/3D/handbag_3d.png"
+ },
+ "1f45d": {
+  "nom": "Clutch bag",
+  "png": "assets/Clutch bag/3D/clutch_bag_3d.png"
+ },
+ "1f45e": {
+  "nom": "Mans shoe",
+  "png": "assets/Mans shoe/3D/mans_shoe_3d.png"
+ },
+ "1f45f": {
+  "nom": "Running shoe",
+  "png": "assets/Running shoe/3D/running_shoe_3d.png"
+ },
+ "1f460": {
+  "nom": "High-heeled shoe",
+  "png": "assets/High-heeled shoe/3D/high-heeled_shoe_3d.png"
+ },
+ "1f461": {
+  "nom": "Womans sandal",
+  "png": "assets/Womans sandal/3D/womans_sandal_3d.png"
+ },
+ "1f462": {
+  "nom": "Womans boot",
+  "png": "assets/Womans boot/3D/womans_boot_3d.png"
+ },
+ "1f463": {
+  "nom": "Footprints",
+  "png": "assets/Footprints/3D/footprints_3d.png"
+ },
+ "1f464": {
+  "nom": "Bust in silhouette",
+  "png": "assets/Bust in silhouette/3D/bust_in_silhouette_3d.png"
+ },
+ "1f465": {
+  "nom": "Busts in silhouette",
+  "png": "assets/Busts in silhouette/3D/busts_in_silhouette_3d.png"
+ },
+ "1f466": {
+  "nom": "Boy",
+  "png": "assets/Boy/Default/3D/boy_3d_default.png"
+ },
+ "1f467": {
+  "nom": "Girl",
+  "png": "assets/Girl/Default/3D/girl_3d_default.png"
+ },
+ "1f468": {
+  "nom": "Man",
+  "png": "assets/Man/Default/3D/man_3d_default.png"
+ },
+ "1f468-200d-1f33e": {
+  "nom": "Man farmer",
+  "png": "assets/Man farmer/Default/3D/man_farmer_3d_default.png"
+ },
+ "1f468-200d-1f373": {
+  "nom": "Man cook",
+  "png": "assets/Man cook/Default/3D/man_cook_3d_default.png"
+ },
+ "1f468-200d-1f37c": {
+  "nom": "Man feeding baby",
+  "png": "assets/Man feeding baby/Default/3D/man_feeding_baby_3d_default.png"
+ },
+ "1f468-200d-1f393": {
+  "nom": "Man student",
+  "png": "assets/Man student/Default/3D/man_student_3d_default.png"
+ },
+ "1f468-200d-1f3a4": {
+  "nom": "Man singer",
+  "png": "assets/Man singer/Default/3D/man_singer_3d_default.png"
+ },
+ "1f468-200d-1f3a8": {
+  "nom": "Man artist",
+  "png": "assets/Man artist/Default/3D/man_artist_3d_default.png"
+ },
+ "1f468-200d-1f3eb": {
+  "nom": "Man teacher",
+  "png": "assets/Man teacher/Default/3D/man_teacher_3d_default.png"
+ },
+ "1f468-200d-1f3ed": {
+  "nom": "Man factory worker",
+  "png": "assets/Man factory worker/Default/3D/man_factory_worker_3d_default.png"
+ },
+ "1f468-200d-1f4bb": {
+  "nom": "Man technologist",
+  "png": "assets/Man technologist/Default/3D/man_technologist_3d_default.png"
+ },
+ "1f468-200d-1f4bc": {
+  "nom": "Man office worker",
+  "png": "assets/Man office worker/Default/3D/man_office_worker_3d_default.png"
+ },
+ "1f468-200d-1f527": {
+  "nom": "Man mechanic",
+  "png": "assets/Man mechanic/Default/3D/man_mechanic_3d_default.png"
+ },
+ "1f468-200d-1f52c": {
+  "nom": "Man scientist",
+  "png": "assets/Man scientist/Default/3D/man_scientist_3d_default.png"
+ },
+ "1f468-200d-1f680": {
+  "nom": "Man astronaut",
+  "png": "assets/Man astronaut/Default/3D/man_astronaut_3d_default.png"
+ },
+ "1f468-200d-1f692": {
+  "nom": "Man firefighter",
+  "png": "assets/Man firefighter/Default/3D/man_firefighter_3d_default.png"
+ },
+ "1f468-200d-1f9af": {
+  "nom": "Man with white cane",
+  "png": "assets/Man with white cane/Default/3D/man_with_white_cane_3d_default.png"
+ },
+ "1f468-200d-1f9af-200d-27a1": {
+  "nom": "Man with white cane facing right",
+  "png": "assets/Man with white cane facing right/Default/3D/man_with_white_cane_facing_right_3d_default.png"
+ },
+ "1f468-200d-1f9b0": {
+  "nom": "Man red hair",
+  "png": "assets/Man red hair/Default/3D/man_red_hair_3d_default.png"
+ },
+ "1f468-200d-1f9b1": {
+  "nom": "Man curly hair",
+  "png": "assets/Man curly hair/Default/3D/man_curly_hair_3d_default.png"
+ },
+ "1f468-200d-1f9b2": {
+  "nom": "Man bald",
+  "png": "assets/Man bald/Default/3D/man_bald_3d_default.png"
+ },
+ "1f468-200d-1f9b3": {
+  "nom": "Man white hair",
+  "png": "assets/Man white hair/Default/3D/man_white_hair_3d_default.png"
+ },
+ "1f468-200d-1f9bc": {
+  "nom": "Man in motorized wheelchair",
+  "png": "assets/Man in motorized wheelchair/Default/3D/man_in_motorized_wheelchair_3d_default.png"
+ },
+ "1f468-200d-1f9bc-200d-27a1": {
+  "nom": "Man in motorized wheelchair facing right",
+  "png": "assets/Man in motorized wheelchair facing right/Default/3D/man_in_motorized_wheelchair_facing_right_3d_default.png"
+ },
+ "1f468-200d-1f9bd": {
+  "nom": "Man in manual wheelchair",
+  "png": "assets/Man in manual wheelchair/Default/3D/man_in_manual_wheelchair_3d_default.png"
+ },
+ "1f468-200d-1f9bd-200d-27a1": {
+  "nom": "Man in manual wheelchair facing right",
+  "png": "assets/Man in manual wheelchair facing right/Default/3D/man_in_manual_wheelchair_facing_right_3d_default.png"
+ },
+ "1f468-200d-2695": {
+  "nom": "Man health worker",
+  "png": "assets/Man health worker/Default/3D/man_health_worker_3d_default.png"
+ },
+ "1f468-200d-2696": {
+  "nom": "Man judge",
+  "png": "assets/Man judge/Default/3D/man_judge_3d_default.png"
+ },
+ "1f468-200d-2708": {
+  "nom": "Man pilot",
+  "png": "assets/Man pilot/Default/3D/man_pilot_3d_default.png"
+ },
+ "1f469": {
+  "nom": "Woman",
+  "png": "assets/Woman/Default/3D/woman_3d_default.png"
+ },
+ "1f469-200d-1f33e": {
+  "nom": "Woman farmer",
+  "png": "assets/Woman farmer/Default/3D/woman_farmer_3d_default.png"
+ },
+ "1f469-200d-1f373": {
+  "nom": "Woman cook",
+  "png": "assets/Woman cook/Default/3D/woman_cook_3d_default.png"
+ },
+ "1f469-200d-1f37c": {
+  "nom": "Woman feeding baby",
+  "png": "assets/Woman feeding baby/Default/3D/woman_feeding_baby_3d_default.png"
+ },
+ "1f469-200d-1f393": {
+  "nom": "Woman student",
+  "png": "assets/Woman student/Default/3D/woman_student_3d_default.png"
+ },
+ "1f469-200d-1f3a4": {
+  "nom": "Woman singer",
+  "png": "assets/Woman singer/Default/3D/woman_singer_3d_default.png"
+ },
+ "1f469-200d-1f3a8": {
+  "nom": "Woman artist",
+  "png": "assets/Woman artist/Default/3D/woman_artist_3d_default.png"
+ },
+ "1f469-200d-1f3eb": {
+  "nom": "Woman teacher",
+  "png": "assets/Woman teacher/Default/3D/woman_teacher_3d_default.png"
+ },
+ "1f469-200d-1f3ed": {
+  "nom": "Woman factory worker",
+  "png": "assets/Woman factory worker/Default/3D/woman_factory_worker_3d_default.png"
+ },
+ "1f469-200d-1f4bb": {
+  "nom": "Woman technologist",
+  "png": "assets/Woman technologist/Default/3D/woman_technologist_3d_default.png"
+ },
+ "1f469-200d-1f4bc": {
+  "nom": "Woman office worker",
+  "png": "assets/Woman office worker/Default/3D/woman_office_worker_3d_default.png"
+ },
+ "1f469-200d-1f527": {
+  "nom": "Woman mechanic",
+  "png": "assets/Woman mechanic/Default/3D/woman_mechanic_3d_default.png"
+ },
+ "1f469-200d-1f52c": {
+  "nom": "Woman scientist",
+  "png": "assets/Woman scientist/Default/3D/woman_scientist_3d_default.png"
+ },
+ "1f469-200d-1f680": {
+  "nom": "Woman astronaut",
+  "png": "assets/Woman astronaut/Default/3D/woman_astronaut_3d_default.png"
+ },
+ "1f469-200d-1f692": {
+  "nom": "Woman firefighter",
+  "png": "assets/Woman firefighter/Default/3D/woman_firefighter_3d_default.png"
+ },
+ "1f469-200d-1f9af": {
+  "nom": "Woman with white cane",
+  "png": "assets/Woman with white cane/Default/3D/woman_with_white_cane_3d_default.png"
+ },
+ "1f469-200d-1f9af-200d-27a1": {
+  "nom": "Woman with white cane facing right",
+  "png": "assets/Woman with white cane facing right/Default/3D/woman_with_white_cane_facing_right_3d_default.png"
+ },
+ "1f469-200d-1f9b0": {
+  "nom": "Woman red hair",
+  "png": "assets/Woman red hair/Default/3D/woman_red_hair_3d_default.png"
+ },
+ "1f469-200d-1f9b1": {
+  "nom": "Woman curly hair",
+  "png": "assets/Woman curly hair/Default/3D/woman_curly_hair_3d_default.png"
+ },
+ "1f469-200d-1f9b2": {
+  "nom": "Woman bald",
+  "png": "assets/Woman bald/Default/3D/woman_bald_3d_default.png"
+ },
+ "1f469-200d-1f9b3": {
+  "nom": "Woman white hair",
+  "png": "assets/Woman white hair/Default/3D/woman_white_hair_3d_default.png"
+ },
+ "1f469-200d-1f9bc": {
+  "nom": "Woman in motorized wheelchair",
+  "png": "assets/Woman in motorized wheelchair/Default/3D/woman_in_motorized_wheelchair_3d_default.png"
+ },
+ "1f469-200d-1f9bd": {
+  "nom": "Woman in manual wheelchair",
+  "png": "assets/Woman in manual wheelchair/Default/3D/woman_in_manual_wheelchair_3d_default.png"
+ },
+ "1f469-200d-1f9bd-200d-27a1": {
+  "nom": "Woman in manual wheelchair facing right",
+  "png": "assets/Woman in manual wheelchair facing right/Default/3D/woman_in_manual_wheelchair_facing_right_3d_default.png"
+ },
+ "1f469-200d-2695": {
+  "nom": "Woman health worker",
+  "png": "assets/Woman health worker/Default/3D/woman_health_worker_3d_default.png"
+ },
+ "1f469-200d-2696": {
+  "nom": "Woman judge",
+  "png": "assets/Woman judge/Default/3D/woman_judge_3d_default.png"
+ },
+ "1f469-200d-2708": {
+  "nom": "Woman pilot",
+  "png": "assets/Woman pilot/Default/3D/woman_pilot_3d_default.png"
+ },
+ "1f46e": {
+  "nom": "Police officer",
+  "png": "assets/Police officer/Default/3D/police_officer_3d_default.png"
+ },
+ "1f46e-200d-2640": {
+  "nom": "Woman police officer",
+  "png": "assets/Woman police officer/Default/3D/woman_police_officer_3d_default.png"
+ },
+ "1f46e-200d-2642": {
+  "nom": "Man police officer",
+  "png": "assets/Man police officer/Default/3D/man_police_officer_3d_default.png"
+ },
+ "1f46f": {
+  "nom": "Person with bunny ears",
+  "png": "assets/Person with bunny ears/3D/person_with_bunny_ears_3d.png"
+ },
+ "1f46f-200d-2640": {
+  "nom": "Woman with bunny ears",
+  "png": "assets/Woman with bunny ears/3D/woman_with_bunny_ears_3d.png"
+ },
+ "1f46f-200d-2642": {
+  "nom": "Man with bunny ears",
+  "png": "assets/Man with bunny ears/3D/man_with_bunny_ears_3d.png"
+ },
+ "1f470": {
+  "nom": "Person with veil",
+  "png": "assets/Person with veil/Default/3D/person_with_veil_3d_default.png"
+ },
+ "1f470-200d-2640": {
+  "nom": "Woman with veil",
+  "png": "assets/Woman with veil/Default/3D/woman_with_veil_3d_default.png"
+ },
+ "1f470-200d-2642": {
+  "nom": "Man with veil",
+  "png": "assets/Man with veil/Default/3D/man_with_veil_3d_default.png"
+ },
+ "1f471": {
+  "nom": "Person blonde hair",
+  "png": "assets/Person blonde hair/Default/3D/person_blonde_hair_3d_default.png"
+ },
+ "1f471-200d-2640": {
+  "nom": "Woman blonde hair",
+  "png": "assets/Woman blonde hair/Default/3D/woman_blonde_hair_3d_default.png"
+ },
+ "1f471-200d-2642": {
+  "nom": "Man blonde hair",
+  "png": "assets/Man blonde hair/Default/3D/man_blonde_hair_3d_default.png"
+ },
+ "1f472": {
+  "nom": "Person with skullcap",
+  "png": "assets/Person with skullcap/Default/3D/person_with_skullcap_3d_default.png"
+ },
+ "1f473": {
+  "nom": "Person wearing turban",
+  "png": "assets/Person wearing turban/Default/3D/person_wearing_turban_3d_default.png"
+ },
+ "1f473-200d-2640": {
+  "nom": "Woman wearing turban",
+  "png": "assets/Woman wearing turban/Default/3D/woman_wearing_turban_3d_default.png"
+ },
+ "1f473-200d-2642": {
+  "nom": "Man wearing turban",
+  "png": "assets/Man wearing turban/Default/3D/man_wearing_turban_3d_default.png"
+ },
+ "1f474": {
+  "nom": "Old man",
+  "png": "assets/Old man/Default/3D/old_man_3d_default.png"
+ },
+ "1f475": {
+  "nom": "Old woman",
+  "png": "assets/Old woman/Default/3D/old_woman_3d_default.png"
+ },
+ "1f476": {
+  "nom": "Baby",
+  "png": "assets/Baby/Default/3D/baby_3d_default.png"
+ },
+ "1f477": {
+  "nom": "Construction worker",
+  "png": "assets/Construction worker/Default/3D/construction_worker_3d_default.png"
+ },
+ "1f477-200d-2640": {
+  "nom": "Woman construction worker",
+  "png": "assets/Woman construction worker/Default/3D/woman_construction_worker_3d_default.png"
+ },
+ "1f477-200d-2642": {
+  "nom": "Man construction worker",
+  "png": "assets/Man construction worker/Default/3D/man_construction_worker_3d_default.png"
+ },
+ "1f478": {
+  "nom": "Princess",
+  "png": "assets/Princess/Default/3D/princess_3d_default.png"
+ },
+ "1f479": {
+  "nom": "Ogre",
+  "png": "assets/Ogre/3D/ogre_3d.png"
+ },
+ "1f47a": {
+  "nom": "Goblin",
+  "png": "assets/Goblin/3D/goblin_3d.png"
+ },
+ "1f47b": {
+  "nom": "Ghost",
+  "png": "assets/Ghost/3D/ghost_3d.png"
+ },
+ "1f47c": {
+  "nom": "Baby angel",
+  "png": "assets/Baby angel/Default/3D/baby_angel_3d_default.png"
+ },
+ "1f47d": {
+  "nom": "Alien",
+  "png": "assets/Alien/3D/alien_3d.png"
+ },
+ "1f47e": {
+  "nom": "Alien monster",
+  "png": "assets/Alien monster/3D/alien_monster_3d.png"
+ },
+ "1f47f": {
+  "nom": "Angry face with horns",
+  "png": "assets/Angry face with horns/3D/angry_face_with_horns_3d.png"
+ },
+ "1f480": {
+  "nom": "Skull",
+  "png": "assets/Skull/3D/skull_3d.png"
+ },
+ "1f481": {
+  "nom": "Person tipping hand",
+  "png": "assets/Person tipping hand/Default/3D/person_tipping_hand_3d_default.png"
+ },
+ "1f481-200d-2640": {
+  "nom": "Woman tipping hand",
+  "png": "assets/Woman tipping hand/Default/3D/woman_tipping_hand_3d_default.png"
+ },
+ "1f481-200d-2642": {
+  "nom": "Man tipping hand",
+  "png": "assets/Man tipping hand/Default/3D/man_tipping_hand_3d_default.png"
+ },
+ "1f482": {
+  "nom": "Guard",
+  "png": "assets/Guard/Default/3D/guard_3d_default.png"
+ },
+ "1f482-200d-2640": {
+  "nom": "Woman guard",
+  "png": "assets/Woman guard/Default/3D/woman_guard_3d_default.png"
+ },
+ "1f482-200d-2642": {
+  "nom": "Man guard",
+  "png": "assets/Man guard/Default/3D/man_guard_3d_default.png"
+ },
+ "1f483": {
+  "nom": "Woman dancing",
+  "png": "assets/Woman dancing/Default/3D/woman_dancing_3d_default.png"
+ },
+ "1f484": {
+  "nom": "Lipstick",
+  "png": "assets/Lipstick/3D/lipstick_3d.png"
+ },
+ "1f485": {
+  "nom": "Nail polish",
+  "png": "assets/Nail polish/Default/3D/nail_polish_3d_default.png"
+ },
+ "1f486": {
+  "nom": "Person getting massage",
+  "png": "assets/Person getting massage/Default/3D/person_getting_massage_3d_default.png"
+ },
+ "1f486-200d-2640": {
+  "nom": "Woman getting massage",
+  "png": "assets/Woman getting massage/Default/3D/woman_getting_massage_3d_default.png"
+ },
+ "1f486-200d-2642": {
+  "nom": "Man getting massage",
+  "png": "assets/Man getting massage/Default/3D/man_getting_massage_3d_default.png"
+ },
+ "1f487": {
+  "nom": "Person getting haircut",
+  "png": "assets/Person getting haircut/Default/3D/person_getting_haircut_3d_default.png"
+ },
+ "1f487-200d-2640": {
+  "nom": "Woman getting haircut",
+  "png": "assets/Woman getting haircut/Default/3D/woman_getting_haircut_3d_default.png"
+ },
+ "1f487-200d-2642": {
+  "nom": "Man getting haircut",
+  "png": "assets/Man getting haircut/Default/3D/man_getting_haircut_3d_default.png"
+ },
+ "1f488": {
+  "nom": "Barber pole",
+  "png": "assets/Barber pole/3D/barber_pole_3d.png"
+ },
+ "1f489": {
+  "nom": "Syringe",
+  "png": "assets/Syringe/3D/syringe_3d.png"
+ },
+ "1f48a": {
+  "nom": "Pill",
+  "png": "assets/Pill/3D/pill_3d.png"
+ },
+ "1f48b": {
+  "nom": "Kiss mark",
+  "png": "assets/Kiss mark/3D/kiss_mark_3d.png"
+ },
+ "1f48c": {
+  "nom": "Love letter",
+  "png": "assets/Love letter/3D/love_letter_3d.png"
+ },
+ "1f48d": {
+  "nom": "Ring",
+  "png": "assets/Ring/3D/ring_3d.png"
+ },
+ "1f48e": {
+  "nom": "Gem stone",
+  "png": "assets/Gem stone/3D/gem_stone_3d.png"
+ },
+ "1f490": {
+  "nom": "Bouquet",
+  "png": "assets/Bouquet/3D/bouquet_3d.png"
+ },
+ "1f492": {
+  "nom": "Wedding",
+  "png": "assets/Wedding/3D/wedding_3d.png"
+ },
+ "1f493": {
+  "nom": "Beating heart",
+  "png": "assets/Beating heart/3D/beating_heart_3d.png"
+ },
+ "1f494": {
+  "nom": "Broken heart",
+  "png": "assets/Broken heart/3D/broken_heart_3d.png"
+ },
+ "1f495": {
+  "nom": "Two hearts",
+  "png": "assets/Two hearts/3D/two_hearts_3d.png"
+ },
+ "1f496": {
+  "nom": "Sparkling heart",
+  "png": "assets/Sparkling heart/3D/sparkling_heart_3d.png"
+ },
+ "1f497": {
+  "nom": "Growing heart",
+  "png": "assets/Growing heart/3D/growing_heart_3d.png"
+ },
+ "1f498": {
+  "nom": "Heart with arrow",
+  "png": "assets/Heart with arrow/3D/heart_with_arrow_3d.png"
+ },
+ "1f499": {
+  "nom": "Blue heart",
+  "png": "assets/Blue heart/3D/blue_heart_3d.png"
+ },
+ "1f49a": {
+  "nom": "Green heart",
+  "png": "assets/Green heart/3D/green_heart_3d.png"
+ },
+ "1f49b": {
+  "nom": "Yellow heart",
+  "png": "assets/Yellow heart/3D/yellow_heart_3d.png"
+ },
+ "1f49c": {
+  "nom": "Purple heart",
+  "png": "assets/Purple heart/3D/purple_heart_3d.png"
+ },
+ "1f49d": {
+  "nom": "Heart with ribbon",
+  "png": "assets/Heart with ribbon/3D/heart_with_ribbon_3d.png"
+ },
+ "1f49e": {
+  "nom": "Revolving hearts",
+  "png": "assets/Revolving hearts/3D/revolving_hearts_3d.png"
+ },
+ "1f49f": {
+  "nom": "Heart decoration",
+  "png": "assets/Heart decoration/3D/heart_decoration_3d.png"
+ },
+ "1f4a0": {
+  "nom": "Diamond with a dot",
+  "png": "assets/Diamond with a dot/3D/diamond_with_a_dot_3d.png"
+ },
+ "1f4a1": {
+  "nom": "Light bulb",
+  "png": "assets/Light bulb/3D/light_bulb_3d.png"
+ },
+ "1f4a2": {
+  "nom": "Anger symbol",
+  "png": "assets/Anger symbol/3D/anger_symbol_3d.png"
+ },
+ "1f4a3": {
+  "nom": "Bomb",
+  "png": "assets/Bomb/3D/bomb_3d.png"
+ },
+ "1f4a4": {
+  "nom": "Zzz",
+  "png": "assets/Zzz/3D/zzz_3d.png"
+ },
+ "1f4a5": {
+  "nom": "Collision",
+  "png": "assets/Collision/3D/collision_3d.png"
+ },
+ "1f4a6": {
+  "nom": "Sweat droplets",
+  "png": "assets/Sweat droplets/3D/sweat_droplets_3d.png"
+ },
+ "1f4a7": {
+  "nom": "Droplet",
+  "png": "assets/Droplet/3D/droplet_3d.png"
+ },
+ "1f4a8": {
+  "nom": "Dashing away",
+  "png": "assets/Dashing away/3D/dashing_away_3d.png"
+ },
+ "1f4a9": {
+  "nom": "Pile of poo",
+  "png": "assets/Pile of poo/3D/pile_of_poo_3d.png"
+ },
+ "1f4aa": {
+  "nom": "Flexed biceps",
+  "png": "assets/Flexed biceps/Default/3D/flexed_biceps_3d_default.png"
+ },
+ "1f4ab": {
+  "nom": "Dizzy",
+  "png": "assets/Dizzy/3D/dizzy_3d.png"
+ },
+ "1f4ac": {
+  "nom": "Speech balloon",
+  "png": "assets/Speech balloon/3D/speech_balloon_3d.png"
+ },
+ "1f4ad": {
+  "nom": "Thought balloon",
+  "png": "assets/Thought balloon/3D/thought_balloon_3d.png"
+ },
+ "1f4ae": {
+  "nom": "White flower",
+  "png": "assets/White flower/3D/white_flower_3d.png"
+ },
+ "1f4af": {
+  "nom": "Hundred points",
+  "png": "assets/Hundred points/3D/hundred_points_3d.png"
+ },
+ "1f4b0": {
+  "nom": "Money bag",
+  "png": "assets/Money bag/3D/money_bag_3d.png"
+ },
+ "1f4b1": {
+  "nom": "Currency exchange",
+  "png": "assets/Currency exchange/3D/currency_exchange_3d.png"
+ },
+ "1f4b2": {
+  "nom": "Heavy dollar sign",
+  "png": "assets/Heavy dollar sign/3D/heavy_dollar_sign_3d.png"
+ },
+ "1f4b3": {
+  "nom": "Credit card",
+  "png": "assets/Credit card/3D/credit_card_3d.png"
+ },
+ "1f4b4": {
+  "nom": "Yen banknote",
+  "png": "assets/Yen banknote/3D/yen_banknote_3d.png"
+ },
+ "1f4b5": {
+  "nom": "Dollar banknote",
+  "png": "assets/Dollar banknote/3D/dollar_banknote_3d.png"
+ },
+ "1f4b6": {
+  "nom": "Euro banknote",
+  "png": "assets/Euro banknote/3D/euro_banknote_3d.png"
+ },
+ "1f4b7": {
+  "nom": "Pound banknote",
+  "png": "assets/Pound banknote/3D/pound_banknote_3d.png"
+ },
+ "1f4b8": {
+  "nom": "Money with wings",
+  "png": "assets/Money with wings/3D/money_with_wings_3d.png"
+ },
+ "1f4b9": {
+  "nom": "Chart increasing with yen",
+  "png": "assets/Chart increasing with yen/3D/chart_increasing_with_yen_3d.png"
+ },
+ "1f4ba": {
+  "nom": "Seat",
+  "png": "assets/Seat/3D/seat_3d.png"
+ },
+ "1f4bb": {
+  "nom": "Laptop",
+  "png": "assets/Laptop/3D/laptop_3d.png"
+ },
+ "1f4bc": {
+  "nom": "Briefcase",
+  "png": "assets/Briefcase/3D/briefcase_3d.png"
+ },
+ "1f4bd": {
+  "nom": "Computer disk",
+  "png": "assets/Computer disk/3D/computer_disk_3d.png"
+ },
+ "1f4be": {
+  "nom": "Floppy disk",
+  "png": "assets/Floppy disk/3D/floppy_disk_3d.png"
+ },
+ "1f4bf": {
+  "nom": "Optical disk",
+  "png": "assets/Optical disk/3D/optical_disk_3d.png"
+ },
+ "1f4c0": {
+  "nom": "Dvd",
+  "png": "assets/Dvd/3D/dvd_3d.png"
+ },
+ "1f4c1": {
+  "nom": "File folder",
+  "png": "assets/File folder/3D/file_folder_3d.png"
+ },
+ "1f4c2": {
+  "nom": "Open file folder",
+  "png": "assets/Open file folder/3D/open_file_folder_3d.png"
+ },
+ "1f4c3": {
+  "nom": "Page with curl",
+  "png": "assets/Page with curl/3D/page_with_curl_3d.png"
+ },
+ "1f4c4": {
+  "nom": "Page facing up",
+  "png": "assets/Page facing up/3D/page_facing_up_3d.png"
+ },
+ "1f4c5": {
+  "nom": "Calendar",
+  "png": "assets/Calendar/3D/calendar_3d.png"
+ },
+ "1f4c6": {
+  "nom": "Tear-off calendar",
+  "png": "assets/Tear-off calendar/3D/tear-off_calendar_3d.png"
+ },
+ "1f4c7": {
+  "nom": "Card index",
+  "png": "assets/Card index/3D/card_index_3d.png"
+ },
+ "1f4c8": {
+  "nom": "Chart increasing",
+  "png": "assets/Chart increasing/3D/chart_increasing_3d.png"
+ },
+ "1f4c9": {
+  "nom": "Chart decreasing",
+  "png": "assets/Chart decreasing/3D/chart_decreasing_3d.png"
+ },
+ "1f4ca": {
+  "nom": "Bar chart",
+  "png": "assets/Bar chart/3D/bar_chart_3d.png"
+ },
+ "1f4cb": {
+  "nom": "Clipboard",
+  "png": "assets/Clipboard/3D/clipboard_3d.png"
+ },
+ "1f4cc": {
+  "nom": "Pushpin",
+  "png": "assets/Pushpin/3D/pushpin_3d.png"
+ },
+ "1f4cd": {
+  "nom": "Round pushpin",
+  "png": "assets/Round pushpin/3D/round_pushpin_3d.png"
+ },
+ "1f4ce": {
+  "nom": "Paperclip",
+  "png": "assets/Paperclip/3D/paperclip_3d.png"
+ },
+ "1f4cf": {
+  "nom": "Straight ruler",
+  "png": "assets/Straight ruler/3D/straight_ruler_3d.png"
+ },
+ "1f4d0": {
+  "nom": "Triangular ruler",
+  "png": "assets/Triangular ruler/3D/triangular_ruler_3d.png"
+ },
+ "1f4d1": {
+  "nom": "Bookmark tabs",
+  "png": "assets/Bookmark tabs/3D/bookmark_tabs_3d.png"
+ },
+ "1f4d2": {
+  "nom": "Ledger",
+  "png": "assets/Ledger/3D/ledger_3d.png"
+ },
+ "1f4d3": {
+  "nom": "Notebook",
+  "png": "assets/Notebook/3D/notebook_3d.png"
+ },
+ "1f4d4": {
+  "nom": "Notebook with decorative cover",
+  "png": "assets/Notebook with decorative cover/3D/notebook_with_decorative_cover_3d.png"
+ },
+ "1f4d5": {
+  "nom": "Closed book",
+  "png": "assets/Closed book/3D/closed_book_3d.png"
+ },
+ "1f4d6": {
+  "nom": "Open book",
+  "png": "assets/Open book/3D/open_book_3d.png"
+ },
+ "1f4d7": {
+  "nom": "Green book",
+  "png": "assets/Green book/3D/green_book_3d.png"
+ },
+ "1f4d8": {
+  "nom": "Blue book",
+  "png": "assets/Blue book/3D/blue_book_3d.png"
+ },
+ "1f4d9": {
+  "nom": "Orange book",
+  "png": "assets/Orange book/3D/orange_book_3d.png"
+ },
+ "1f4da": {
+  "nom": "Books",
+  "png": "assets/Books/3D/books_3d.png"
+ },
+ "1f4db": {
+  "nom": "Name badge",
+  "png": "assets/Name badge/3D/name_badge_3d.png"
+ },
+ "1f4dc": {
+  "nom": "Scroll",
+  "png": "assets/Scroll/3D/scroll_3d.png"
+ },
+ "1f4dd": {
+  "nom": "Memo",
+  "png": "assets/Memo/3D/memo_3d.png"
+ },
+ "1f4de": {
+  "nom": "Telephone receiver",
+  "png": "assets/Telephone receiver/3D/telephone_receiver_3d.png"
+ },
+ "1f4df": {
+  "nom": "Pager",
+  "png": "assets/Pager/3D/pager_3d.png"
+ },
+ "1f4e0": {
+  "nom": "Fax machine",
+  "png": "assets/Fax machine/3D/fax_machine_3d.png"
+ },
+ "1f4e1": {
+  "nom": "Satellite antenna",
+  "png": "assets/Satellite antenna/3D/satellite_antenna_3d.png"
+ },
+ "1f4e2": {
+  "nom": "Loudspeaker",
+  "png": "assets/Loudspeaker/3D/loudspeaker_3d.png"
+ },
+ "1f4e3": {
+  "nom": "Megaphone",
+  "png": "assets/Megaphone/3D/megaphone_3d.png"
+ },
+ "1f4e4": {
+  "nom": "Outbox tray",
+  "png": "assets/Outbox tray/3D/outbox_tray_3d.png"
+ },
+ "1f4e5": {
+  "nom": "Inbox tray",
+  "png": "assets/Inbox tray/3D/inbox_tray_3d.png"
+ },
+ "1f4e6": {
+  "nom": "Package",
+  "png": "assets/Package/3D/package_3d.png"
+ },
+ "1f4e7": {
+  "nom": "E-mail",
+  "png": "assets/E-mail/3D/e-mail_3d.png"
+ },
+ "1f4e8": {
+  "nom": "Incoming envelope",
+  "png": "assets/Incoming envelope/3D/incoming_envelope_3d.png"
+ },
+ "1f4e9": {
+  "nom": "Envelope with arrow",
+  "png": "assets/Envelope with arrow/3D/envelope_with_arrow_3d.png"
+ },
+ "1f4ea": {
+  "nom": "Closed mailbox with lowered flag",
+  "png": "assets/Closed mailbox with lowered flag/3D/closed_mailbox_with_lowered_flag_3d.png"
+ },
+ "1f4eb": {
+  "nom": "Closed mailbox with raised flag",
+  "png": "assets/Closed mailbox with raised flag/3D/closed_mailbox_with_raised_flag_3d.png"
+ },
+ "1f4ec": {
+  "nom": "Open mailbox with raised flag",
+  "png": "assets/Open mailbox with raised flag/3D/open_mailbox_with_raised_flag_3d.png"
+ },
+ "1f4ed": {
+  "nom": "Open mailbox with lowered flag",
+  "png": "assets/Open mailbox with lowered flag/3D/open_mailbox_with_lowered_flag_3d.png"
+ },
+ "1f4ee": {
+  "nom": "Postbox",
+  "png": "assets/Postbox/3D/postbox_3d.png"
+ },
+ "1f4ef": {
+  "nom": "Postal horn",
+  "png": "assets/Postal horn/3D/postal_horn_3d.png"
+ },
+ "1f4f0": {
+  "nom": "Newspaper",
+  "png": "assets/Newspaper/3D/newspaper_3d.png"
+ },
+ "1f4f1": {
+  "nom": "Mobile phone",
+  "png": "assets/Mobile phone/3D/mobile_phone_3d.png"
+ },
+ "1f4f2": {
+  "nom": "Mobile phone with arrow",
+  "png": "assets/Mobile phone with arrow/3D/mobile_phone_with_arrow_3d.png"
+ },
+ "1f4f3": {
+  "nom": "Vibration mode",
+  "png": "assets/Vibration mode/3D/vibration_mode_3d.png"
+ },
+ "1f4f4": {
+  "nom": "Mobile phone off",
+  "png": "assets/Mobile phone off/3D/mobile_phone_off_3d.png"
+ },
+ "1f4f5": {
+  "nom": "No mobile phones",
+  "png": "assets/No mobile phones/3D/no_mobile_phones_3d.png"
+ },
+ "1f4f6": {
+  "nom": "Antenna bars",
+  "png": "assets/Antenna bars/3D/antenna_bars_3d.png"
+ },
+ "1f4f7": {
+  "nom": "Camera",
+  "png": "assets/Camera/3D/camera_3d.png"
+ },
+ "1f4f8": {
+  "nom": "Camera with flash",
+  "png": "assets/Camera with flash/3D/camera_with_flash_3d.png"
+ },
+ "1f4f9": {
+  "nom": "Video camera",
+  "png": "assets/Video camera/3D/video_camera_3d.png"
+ },
+ "1f4fa": {
+  "nom": "Television",
+  "png": "assets/Television/3D/television_3d.png"
+ },
+ "1f4fb": {
+  "nom": "Radio",
+  "png": "assets/Radio/3D/radio_3d.png"
+ },
+ "1f4fc": {
+  "nom": "Videocassette",
+  "png": "assets/Videocassette/3D/videocassette_3d.png"
+ },
+ "1f4fd": {
+  "nom": "Film projector",
+  "png": "assets/Film projector/3D/film_projector_3d.png"
+ },
+ "1f4ff": {
+  "nom": "Prayer beads",
+  "png": "assets/Prayer beads/3D/prayer_beads_3d.png"
+ },
+ "1f500": {
+  "nom": "Shuffle tracks button",
+  "png": "assets/Shuffle tracks button/3D/shuffle_tracks_button_3d.png"
+ },
+ "1f501": {
+  "nom": "Repeat button",
+  "png": "assets/Repeat button/3D/repeat_button_3d.png"
+ },
+ "1f502": {
+  "nom": "Repeat single button",
+  "png": "assets/Repeat single button/3D/repeat_single_button_3d.png"
+ },
+ "1f503": {
+  "nom": "Clockwise vertical arrows",
+  "png": "assets/Clockwise vertical arrows/3D/clockwise_vertical_arrows_3d.png"
+ },
+ "1f504": {
+  "nom": "Counterclockwise arrows button",
+  "png": "assets/Counterclockwise arrows button/3D/counterclockwise_arrows_button_3d.png"
+ },
+ "1f505": {
+  "nom": "Dim button",
+  "png": "assets/Dim button/3D/dim_button_3d.png"
+ },
+ "1f506": {
+  "nom": "Bright button",
+  "png": "assets/Bright button/3D/bright_button_3d.png"
+ },
+ "1f507": {
+  "nom": "Muted speaker",
+  "png": "assets/Muted speaker/3D/muted_speaker_3d.png"
+ },
+ "1f508": {
+  "nom": "Speaker low volume",
+  "png": "assets/Speaker low volume/3D/speaker_low_volume_3d.png"
+ },
+ "1f509": {
+  "nom": "Speaker medium volume",
+  "png": "assets/Speaker medium volume/3D/speaker_medium_volume_3d.png"
+ },
+ "1f50a": {
+  "nom": "Speaker high volume",
+  "png": "assets/Speaker high volume/3D/speaker_high_volume_3d.png"
+ },
+ "1f50b": {
+  "nom": "Battery",
+  "png": "assets/Battery/3D/battery_3d.png"
+ },
+ "1f50c": {
+  "nom": "Electric plug",
+  "png": "assets/Electric plug/3D/electric_plug_3d.png"
+ },
+ "1f50d": {
+  "nom": "Magnifying glass tilted left",
+  "png": "assets/Magnifying glass tilted left/3D/magnifying_glass_tilted_left_3d.png"
+ },
+ "1f50e": {
+  "nom": "Magnifying glass tilted right",
+  "png": "assets/Magnifying glass tilted right/3D/magnifying_glass_tilted_right_3d.png"
+ },
+ "1f50f": {
+  "nom": "Locked with pen",
+  "png": "assets/Locked with pen/3D/locked_with_pen_3d.png"
+ },
+ "1f510": {
+  "nom": "Locked with key",
+  "png": "assets/Locked with key/3D/locked_with_key_3d.png"
+ },
+ "1f511": {
+  "nom": "Key",
+  "png": "assets/Key/3D/key_3d.png"
+ },
+ "1f512": {
+  "nom": "Locked",
+  "png": "assets/Locked/3D/locked_3d.png"
+ },
+ "1f513": {
+  "nom": "Unlocked",
+  "png": "assets/Unlocked/3D/unlocked_3d.png"
+ },
+ "1f514": {
+  "nom": "Bell",
+  "png": "assets/Bell/3D/bell_3d.png"
+ },
+ "1f515": {
+  "nom": "Bell with slash",
+  "png": "assets/Bell with slash/3D/bell_with_slash_3d.png"
+ },
+ "1f516": {
+  "nom": "Bookmark",
+  "png": "assets/Bookmark/3D/bookmark_3d.png"
+ },
+ "1f517": {
+  "nom": "Link",
+  "png": "assets/Link/3D/link_3d.png"
+ },
+ "1f518": {
+  "nom": "Radio button",
+  "png": "assets/Radio button/3D/radio_button_3d.png"
+ },
+ "1f519": {
+  "nom": "Back arrow",
+  "png": "assets/Back arrow/3D/back_arrow_3d.png"
+ },
+ "1f51a": {
+  "nom": "End arrow",
+  "png": "assets/End arrow/3D/end_arrow_3d.png"
+ },
+ "1f51b": {
+  "nom": "On! arrow",
+  "png": "assets/On! arrow/3D/on!_arrow_3d.png"
+ },
+ "1f51c": {
+  "nom": "Soon arrow",
+  "png": "assets/Soon arrow/3D/soon_arrow_3d.png"
+ },
+ "1f51d": {
+  "nom": "Top arrow",
+  "png": "assets/Top arrow/3D/top_arrow_3d.png"
+ },
+ "1f51e": {
+  "nom": "No one under eighteen",
+  "png": "assets/No one under eighteen/3D/no_one_under_eighteen_3d.png"
+ },
+ "1f51f": {
+  "nom": "Keycap 10",
+  "png": "assets/Keycap 10/3D/keycap_10_3d.png"
+ },
+ "1f520": {
+  "nom": "Input latin uppercase",
+  "png": "assets/Input latin uppercase/3D/input_latin_uppercase_3d.png"
+ },
+ "1f521": {
+  "nom": "Input latin lowercase",
+  "png": "assets/Input latin lowercase/3D/input_latin_lowercase_3d.png"
+ },
+ "1f522": {
+  "nom": "Input numbers",
+  "png": "assets/Input numbers/3D/input_numbers_3d.png"
+ },
+ "1f523": {
+  "nom": "Input symbols",
+  "png": "assets/Input symbols/3D/input_symbols_3d.png"
+ },
+ "1f524": {
+  "nom": "Input latin letters",
+  "png": "assets/Input latin letters/3D/input_latin_letters_3d.png"
+ },
+ "1f525": {
+  "nom": "Fire",
+  "png": "assets/Fire/3D/fire_3d.png"
+ },
+ "1f526": {
+  "nom": "Flashlight",
+  "png": "assets/Flashlight/3D/flashlight_3d.png"
+ },
+ "1f527": {
+  "nom": "Wrench",
+  "png": "assets/Wrench/3D/wrench_3d.png"
+ },
+ "1f528": {
+  "nom": "Hammer",
+  "png": "assets/Hammer/3D/hammer_3d.png"
+ },
+ "1f529": {
+  "nom": "Nut and bolt",
+  "png": "assets/Nut and bolt/3D/nut_and_bolt_3d.png"
+ },
+ "1f52a": {
+  "nom": "Kitchen knife",
+  "png": "assets/Kitchen knife/3D/kitchen_knife_3d.png"
+ },
+ "1f52b": {
+  "nom": "Water pistol",
+  "png": "assets/Water pistol/3D/water_pistol_3d.png"
+ },
+ "1f52c": {
+  "nom": "Microscope",
+  "png": "assets/Microscope/3D/microscope_3d.png"
+ },
+ "1f52d": {
+  "nom": "Telescope",
+  "png": "assets/Telescope/3D/telescope_3d.png"
+ },
+ "1f52e": {
+  "nom": "Crystal ball",
+  "png": "assets/Crystal ball/3D/crystal_ball_3d.png"
+ },
+ "1f52f": {
+  "nom": "Dotted six-pointed star",
+  "png": "assets/Dotted six-pointed star/3D/dotted_six-pointed_star_3d.png"
+ },
+ "1f530": {
+  "nom": "Japanese symbol for beginner",
+  "png": "assets/Japanese symbol for beginner/3D/japanese_symbol_for_beginner_3d.png"
+ },
+ "1f531": {
+  "nom": "Trident emblem",
+  "png": "assets/Trident emblem/3D/trident_emblem_3d.png"
+ },
+ "1f532": {
+  "nom": "Black square button",
+  "png": "assets/Black square button/3D/black_square_button_3d.png"
+ },
+ "1f533": {
+  "nom": "White square button",
+  "png": "assets/White square button/3D/white_square_button_3d.png"
+ },
+ "1f534": {
+  "nom": "Red circle",
+  "png": "assets/Red circle/3D/red_circle_3d.png"
+ },
+ "1f535": {
+  "nom": "Blue circle",
+  "png": "assets/Blue circle/3D/blue_circle_3d.png"
+ },
+ "1f536": {
+  "nom": "Large orange diamond",
+  "png": "assets/Large orange diamond/3D/large_orange_diamond_3d.png"
+ },
+ "1f537": {
+  "nom": "Large blue diamond",
+  "png": "assets/Large blue diamond/3D/large_blue_diamond_3d.png"
+ },
+ "1f538": {
+  "nom": "Small orange diamond",
+  "png": "assets/Small orange diamond/3D/small_orange_diamond_3d.png"
+ },
+ "1f539": {
+  "nom": "Small blue diamond",
+  "png": "assets/Small blue diamond/3D/small_blue_diamond_3d.png"
+ },
+ "1f53a": {
+  "nom": "Red triangle",
+  "png": "assets/Red triangle/3D/red_triangle_3d.png"
+ },
+ "1f53b": {
+  "nom": "Red triangle pointed down",
+  "png": "assets/Red triangle pointed down/3D/red_triangle_pointed_down_3d.png"
+ },
+ "1f53c": {
+  "nom": "Upwards button",
+  "png": "assets/Upwards button/3D/upwards_button_3d.png"
+ },
+ "1f53d": {
+  "nom": "Downwards button",
+  "png": "assets/Downwards button/3D/downwards_button_3d.png"
+ },
+ "1f549": {
+  "nom": "Om",
+  "png": "assets/Om/3D/om_3d.png"
+ },
+ "1f54a": {
+  "nom": "Dove",
+  "png": "assets/Dove/3D/dove_3d.png"
+ },
+ "1f54b": {
+  "nom": "Kaaba",
+  "png": "assets/Kaaba/3D/kaaba_3d.png"
+ },
+ "1f54c": {
+  "nom": "Mosque",
+  "png": "assets/Mosque/3D/mosque_3d.png"
+ },
+ "1f54d": {
+  "nom": "Synagogue",
+  "png": "assets/Synagogue/3D/synagogue_3d.png"
+ },
+ "1f54e": {
+  "nom": "Menorah",
+  "png": "assets/Menorah/3D/menorah_3d.png"
+ },
+ "1f550": {
+  "nom": "One oclock",
+  "png": "assets/One oclock/3D/one_oclock_3d.png"
+ },
+ "1f551": {
+  "nom": "Two oclock",
+  "png": "assets/Two oclock/3D/two_oclock_3d.png"
+ },
+ "1f552": {
+  "nom": "Three oclock",
+  "png": "assets/Three oclock/3D/three_oclock_3d.png"
+ },
+ "1f553": {
+  "nom": "Four oclock",
+  "png": "assets/Four oclock/3D/four_oclock_3d.png"
+ },
+ "1f554": {
+  "nom": "Five oclock",
+  "png": "assets/Five oclock/3D/five_oclock_3d.png"
+ },
+ "1f555": {
+  "nom": "Six oclock",
+  "png": "assets/Six oclock/3D/six_oclock_3d.png"
+ },
+ "1f556": {
+  "nom": "Seven oclock",
+  "png": "assets/Seven oclock/3D/seven_oclock_3d.png"
+ },
+ "1f557": {
+  "nom": "Eight oclock",
+  "png": "assets/Eight oclock/3D/eight_oclock_3d.png"
+ },
+ "1f558": {
+  "nom": "Nine oclock",
+  "png": "assets/Nine oclock/3D/nine_oclock_3d.png"
+ },
+ "1f559": {
+  "nom": "Ten oclock",
+  "png": "assets/Ten oclock/3D/ten_oclock_3d.png"
+ },
+ "1f55a": {
+  "nom": "Eleven oclock",
+  "png": "assets/Eleven oclock/3D/eleven_oclock_3d.png"
+ },
+ "1f55b": {
+  "nom": "Twelve oclock",
+  "png": "assets/Twelve oclock/3D/twelve_oclock_3d.png"
+ },
+ "1f55c": {
+  "nom": "One-thirty",
+  "png": "assets/One-thirty/3D/one-thirty_3d.png"
+ },
+ "1f55d": {
+  "nom": "Two-thirty",
+  "png": "assets/Two-thirty/3D/two-thirty_3d.png"
+ },
+ "1f55e": {
+  "nom": "Three-thirty",
+  "png": "assets/Three-thirty/3D/three-thirty_3d.png"
+ },
+ "1f55f": {
+  "nom": "Four-thirty",
+  "png": "assets/Four-thirty/3D/four-thirty_3d.png"
+ },
+ "1f560": {
+  "nom": "Five-thirty",
+  "png": "assets/Five-thirty/3D/five-thirty_3d.png"
+ },
+ "1f561": {
+  "nom": "Six-thirty",
+  "png": "assets/Six-thirty/3D/six-thirty_3d.png"
+ },
+ "1f562": {
+  "nom": "Seven-thirty",
+  "png": "assets/Seven-thirty/3D/seven-thirty_3d.png"
+ },
+ "1f563": {
+  "nom": "Eight-thirty",
+  "png": "assets/Eight-thirty/3D/eight-thirty_3d.png"
+ },
+ "1f564": {
+  "nom": "Nine-thirty",
+  "png": "assets/Nine-thirty/3D/nine-thirty_3d.png"
+ },
+ "1f565": {
+  "nom": "Ten-thirty",
+  "png": "assets/Ten-thirty/3D/ten-thirty_3d.png"
+ },
+ "1f566": {
+  "nom": "Eleven-thirty",
+  "png": "assets/Eleven-thirty/3D/eleven-thirty_3d.png"
+ },
+ "1f567": {
+  "nom": "Twelve-thirty",
+  "png": "assets/Twelve-thirty/3D/twelve-thirty_3d.png"
+ },
+ "1f56f": {
+  "nom": "Candle",
+  "png": "assets/Candle/3D/candle_3d.png"
+ },
+ "1f570": {
+  "nom": "Mantelpiece clock",
+  "png": "assets/Mantelpiece clock/3D/mantelpiece_clock_3d.png"
+ },
+ "1f573": {
+  "nom": "Hole",
+  "png": "assets/Hole/3D/hole_3d.png"
+ },
+ "1f574": {
+  "nom": "Person in suit levitating",
+  "png": "assets/Person in suit levitating/Default/3D/person_in_suit_levitating_3d_default.png"
+ },
+ "1f575": {
+  "nom": "Detective",
+  "png": "assets/Detective/Default/3D/detective_3d_default.png"
+ },
+ "1f575-200d-2640": {
+  "nom": "Woman detective",
+  "png": "assets/Woman detective/Default/3D/woman_detective_3d_default.png"
+ },
+ "1f575-200d-2642": {
+  "nom": "Man detective",
+  "png": "assets/Man detective/Default/3D/man_detective_3d_default.png"
+ },
+ "1f576": {
+  "nom": "Sunglasses",
+  "png": "assets/Sunglasses/3D/sunglasses_3d.png"
+ },
+ "1f577": {
+  "nom": "Spider",
+  "png": "assets/Spider/3D/spider_3d.png"
+ },
+ "1f578": {
+  "nom": "Spider web",
+  "png": "assets/Spider web/3D/spider_web_3d.png"
+ },
+ "1f579": {
+  "nom": "Joystick",
+  "png": "assets/Joystick/3D/joystick_3d.png"
+ },
+ "1f57a": {
+  "nom": "Man dancing",
+  "png": "assets/Man dancing/Default/3D/man_dancing_3d_default.png"
+ },
+ "1f587": {
+  "nom": "Linked paperclips",
+  "png": "assets/Linked paperclips/3D/linked_paperclips_3d.png"
+ },
+ "1f58a": {
+  "nom": "Pen",
+  "png": "assets/Pen/3D/pen_3d.png"
+ },
+ "1f58b": {
+  "nom": "Fountain pen",
+  "png": "assets/Fountain pen/3D/fountain_pen_3d.png"
+ },
+ "1f58c": {
+  "nom": "Paintbrush",
+  "png": "assets/Paintbrush/3D/paintbrush_3d.png"
+ },
+ "1f58d": {
+  "nom": "Crayon",
+  "png": "assets/Crayon/3D/crayon_3d.png"
+ },
+ "1f590": {
+  "nom": "Hand with fingers splayed",
+  "png": "assets/Hand with fingers splayed/Default/3D/hand_with_fingers_splayed_3d_default.png"
+ },
+ "1f595": {
+  "nom": "Middle finger",
+  "png": "assets/Middle finger/Default/3D/middle_finger_3d_default.png"
+ },
+ "1f596": {
+  "nom": "Vulcan salute",
+  "png": "assets/Vulcan salute/Default/3D/vulcan_salute_3d_default.png"
+ },
+ "1f5a4": {
+  "nom": "Black heart",
+  "png": "assets/Black heart/3D/black_heart_3d.png"
+ },
+ "1f5a5": {
+  "nom": "Desktop computer",
+  "png": "assets/Desktop computer/3D/desktop_computer_3d.png"
+ },
+ "1f5a8": {
+  "nom": "Printer",
+  "png": "assets/Printer/3D/printer_3d.png"
+ },
+ "1f5b1": {
+  "nom": "Computer mouse",
+  "png": "assets/Computer mouse/3D/computer_mouse_3d.png"
+ },
+ "1f5b2": {
+  "nom": "Trackball",
+  "png": "assets/Trackball/3D/trackball_3d.png"
+ },
+ "1f5bc": {
+  "nom": "Framed picture",
+  "png": "assets/Framed picture/3D/framed_picture_3d.png"
+ },
+ "1f5c2": {
+  "nom": "Card index dividers",
+  "png": "assets/Card index dividers/3D/card_index_dividers_3d.png"
+ },
+ "1f5c3": {
+  "nom": "Card file box",
+  "png": "assets/Card file box/3D/card_file_box_3d.png"
+ },
+ "1f5c4": {
+  "nom": "File cabinet",
+  "png": "assets/File cabinet/3D/file_cabinet_3d.png"
+ },
+ "1f5d1": {
+  "nom": "Wastebasket",
+  "png": "assets/Wastebasket/3D/wastebasket_3d.png"
+ },
+ "1f5d2": {
+  "nom": "Spiral notepad",
+  "png": "assets/Spiral notepad/3D/spiral_notepad_3d.png"
+ },
+ "1f5d3": {
+  "nom": "Spiral calendar",
+  "png": "assets/Spiral calendar/3D/spiral_calendar_3d.png"
+ },
+ "1f5dc": {
+  "nom": "Clamp",
+  "png": "assets/Clamp/3D/clamp_3d.png"
+ },
+ "1f5dd": {
+  "nom": "Old key",
+  "png": "assets/Old key/3D/old_key_3d.png"
+ },
+ "1f5de": {
+  "nom": "Rolled-up newspaper",
+  "png": "assets/Rolled-up newspaper/3D/rolled-up_newspaper_3d.png"
+ },
+ "1f5e1": {
+  "nom": "Dagger",
+  "png": "assets/Dagger/3D/dagger_3d.png"
+ },
+ "1f5e3": {
+  "nom": "Speaking head",
+  "png": "assets/Speaking head/3D/speaking_head_3d.png"
+ },
+ "1f5e8": {
+  "nom": "Left speech bubble",
+  "png": "assets/Left speech bubble/3D/left_speech_bubble_3d.png"
+ },
+ "1f5ef": {
+  "nom": "Right anger bubble",
+  "png": "assets/Right anger bubble/3D/right_anger_bubble_3d.png"
+ },
+ "1f5f3": {
+  "nom": "Ballot box with ballot",
+  "png": "assets/Ballot box with ballot/3D/ballot_box_with_ballot_3d.png"
+ },
+ "1f5fa": {
+  "nom": "World map",
+  "png": "assets/World map/3D/world_map_3d.png"
+ },
+ "1f5fb": {
+  "nom": "Mount fuji",
+  "png": "assets/Mount fuji/3D/mount_fuji_3d.png"
+ },
+ "1f5fc": {
+  "nom": "Tokyo tower",
+  "png": "assets/Tokyo tower/3D/tokyo_tower_3d.png"
+ },
+ "1f5fd": {
+  "nom": "Statue of liberty",
+  "png": "assets/Statue of liberty/3D/statue_of_liberty_3d.png"
+ },
+ "1f5fe": {
+  "nom": "Map of japan",
+  "png": "assets/Map of japan/3D/map_of_japan_3d.png"
+ },
+ "1f5ff": {
+  "nom": "Moai",
+  "png": "assets/Moai/3D/moai_3d.png"
+ },
+ "1f600": {
+  "nom": "Grinning face",
+  "png": "assets/Grinning face/3D/grinning_face_3d.png"
+ },
+ "1f601": {
+  "nom": "Beaming face with smiling eyes",
+  "png": "assets/Beaming face with smiling eyes/3D/beaming_face_with_smiling_eyes_3d.png"
+ },
+ "1f602": {
+  "nom": "Face with tears of joy",
+  "png": "assets/Face with tears of joy/3D/face_with_tears_of_joy_3d.png"
+ },
+ "1f603": {
+  "nom": "Grinning face with big eyes",
+  "png": "assets/Grinning face with big eyes/3D/grinning_face_with_big_eyes_3d.png"
+ },
+ "1f604": {
+  "nom": "Grinning face with smiling eyes",
+  "png": "assets/Grinning face with smiling eyes/3D/grinning_face_with_smiling_eyes_3d.png"
+ },
+ "1f605": {
+  "nom": "Grinning face with sweat",
+  "png": "assets/Grinning face with sweat/3D/grinning_face_with_sweat_3d.png"
+ },
+ "1f606": {
+  "nom": "Grinning squinting face",
+  "png": "assets/Grinning squinting face/3D/grinning_squinting_face_3d.png"
+ },
+ "1f607": {
+  "nom": "Smiling face with halo",
+  "png": "assets/Smiling face with halo/3D/smiling_face_with_halo_3d.png"
+ },
+ "1f608": {
+  "nom": "Smiling face with horns",
+  "png": "assets/Smiling face with horns/3D/smiling_face_with_horns_3d.png"
+ },
+ "1f609": {
+  "nom": "Winking face",
+  "png": "assets/Winking face/3D/winking_face_3d.png"
+ },
+ "1f60a": {
+  "nom": "Smiling face with smiling eyes",
+  "png": "assets/Smiling face with smiling eyes/3D/smiling_face_with_smiling_eyes_3d.png"
+ },
+ "1f60b": {
+  "nom": "Face savoring food",
+  "png": "assets/Face savoring food/3D/face_savoring_food_3d.png"
+ },
+ "1f60c": {
+  "nom": "Relieved face",
+  "png": "assets/Relieved face/3D/relieved_face_3d.png"
+ },
+ "1f60d": {
+  "nom": "Smiling face with heart-eyes",
+  "png": "assets/Smiling face with heart-eyes/3D/smiling_face_with_heart-eyes_3d.png"
+ },
+ "1f60e": {
+  "nom": "Smiling face with sunglasses",
+  "png": "assets/Smiling face with sunglasses/3D/smiling_face_with_sunglasses_3d.png"
+ },
+ "1f60f": {
+  "nom": "Smirking face",
+  "png": "assets/Smirking face/3D/smirking_face_3d.png"
+ },
+ "1f610": {
+  "nom": "Neutral face",
+  "png": "assets/Neutral face/3D/neutral_face_3d.png"
+ },
+ "1f611": {
+  "nom": "Expressionless face",
+  "png": "assets/Expressionless face/3D/expressionless_face_3d.png"
+ },
+ "1f612": {
+  "nom": "Unamused face",
+  "png": "assets/Unamused face/3D/unamused_face_3d.png"
+ },
+ "1f613": {
+  "nom": "Downcast face with sweat",
+  "png": "assets/Downcast face with sweat/3D/downcast_face_with_sweat_3d.png"
+ },
+ "1f614": {
+  "nom": "Pensive face",
+  "png": "assets/Pensive face/3D/pensive_face_3d.png"
+ },
+ "1f615": {
+  "nom": "Confused face",
+  "png": "assets/Confused face/3D/confused_face_3d.png"
+ },
+ "1f616": {
+  "nom": "Confounded face",
+  "png": "assets/Confounded face/3D/confounded_face_3d.png"
+ },
+ "1f617": {
+  "nom": "Kissing face",
+  "png": "assets/Kissing face/3D/kissing_face_3d.png"
+ },
+ "1f618": {
+  "nom": "Face blowing a kiss",
+  "png": "assets/Face blowing a kiss/3D/face_blowing_a_kiss_3d.png"
+ },
+ "1f619": {
+  "nom": "Kissing face with smiling eyes",
+  "png": "assets/Kissing face with smiling eyes/3D/kissing_face_with_smiling_eyes_3d.png"
+ },
+ "1f61a": {
+  "nom": "Kissing face with closed eyes",
+  "png": "assets/Kissing face with closed eyes/3D/kissing_face_with_closed_eyes_3d.png"
+ },
+ "1f61b": {
+  "nom": "Face with tongue",
+  "png": "assets/Face with tongue/3D/face_with_tongue_3d.png"
+ },
+ "1f61c": {
+  "nom": "Winking face with tongue",
+  "png": "assets/Winking face with tongue/3D/winking_face_with_tongue_3d.png"
+ },
+ "1f61d": {
+  "nom": "Squinting face with tongue",
+  "png": "assets/Squinting face with tongue/3D/squinting_face_with_tongue_3d.png"
+ },
+ "1f61e": {
+  "nom": "Disappointed face",
+  "png": "assets/Disappointed face/3D/disappointed_face_3d.png"
+ },
+ "1f61f": {
+  "nom": "Worried face",
+  "png": "assets/Worried face/3D/worried_face_3d.png"
+ },
+ "1f620": {
+  "nom": "Angry face",
+  "png": "assets/Angry face/3D/angry_face_3d.png"
+ },
+ "1f621": {
+  "nom": "Pouting face",
+  "png": "assets/Pouting face/3D/pouting_face_3d.png"
+ },
+ "1f622": {
+  "nom": "Crying face",
+  "png": "assets/Crying face/3D/crying_face_3d.png"
+ },
+ "1f623": {
+  "nom": "Persevering face",
+  "png": "assets/Persevering face/3D/persevering_face_3d.png"
+ },
+ "1f624": {
+  "nom": "Face with steam from nose",
+  "png": "assets/Face with steam from nose/3D/face_with_steam_from_nose_3d.png"
+ },
+ "1f625": {
+  "nom": "Sad but relieved face",
+  "png": "assets/Sad but relieved face/3D/sad_but_relieved_face_3d.png"
+ },
+ "1f626": {
+  "nom": "Frowning face with open mouth",
+  "png": "assets/Frowning face with open mouth/3D/frowning_face_with_open_mouth_3d.png"
+ },
+ "1f627": {
+  "nom": "Anguished face",
+  "png": "assets/Anguished face/3D/anguished_face_3d.png"
+ },
+ "1f628": {
+  "nom": "Fearful face",
+  "png": "assets/Fearful face/3D/fearful_face_3d.png"
+ },
+ "1f629": {
+  "nom": "Weary face",
+  "png": "assets/Weary face/3D/weary_face_3d.png"
+ },
+ "1f62a": {
+  "nom": "Sleepy face",
+  "png": "assets/Sleepy face/3D/sleepy_face_3d.png"
+ },
+ "1f62b": {
+  "nom": "Tired face",
+  "png": "assets/Tired face/3D/tired_face_3d.png"
+ },
+ "1f62c": {
+  "nom": "Grimacing face",
+  "png": "assets/Grimacing face/3D/grimacing_face_3d.png"
+ },
+ "1f62d": {
+  "nom": "Loudly crying face",
+  "png": "assets/Loudly crying face/3D/loudly_crying_face_3d.png"
+ },
+ "1f62e": {
+  "nom": "Face with open mouth",
+  "png": "assets/Face with open mouth/3D/face_with_open_mouth_3d.png"
+ },
+ "1f62e-200d-1f4a8": {
+  "nom": "Face exhaling",
+  "png": "assets/Face exhaling/3D/face_exhaling_3d.png"
+ },
+ "1f62f": {
+  "nom": "Hushed face",
+  "png": "assets/Hushed face/3D/hushed_face_3d.png"
+ },
+ "1f630": {
+  "nom": "Anxious face with sweat",
+  "png": "assets/Anxious face with sweat/3D/anxious_face_with_sweat_3d.png"
+ },
+ "1f631": {
+  "nom": "Face screaming in fear",
+  "png": "assets/Face screaming in fear/3D/face_screaming_in_fear_3d.png"
+ },
+ "1f632": {
+  "nom": "Astonished face",
+  "png": "assets/Astonished face/3D/astonished_face_3d.png"
+ },
+ "1f633": {
+  "nom": "Flushed face",
+  "png": "assets/Flushed face/3D/flushed_face_3d.png"
+ },
+ "1f634": {
+  "nom": "Sleeping face",
+  "png": "assets/Sleeping face/3D/sleeping_face_3d.png"
+ },
+ "1f635": {
+  "nom": "Knocked-out face",
+  "png": "assets/Knocked-out face/3D/knocked-out_face_3d.png"
+ },
+ "1f635-200d-1f4ab": {
+  "nom": "Face with spiral eyes",
+  "png": "assets/Face with spiral eyes/3D/face_with_spiral_eyes_3d.png"
+ },
+ "1f636": {
+  "nom": "Face without mouth",
+  "png": "assets/Face without mouth/3D/face_without_mouth_3d.png"
+ },
+ "1f636-200d-1f32b": {
+  "nom": "Face in clouds",
+  "png": "assets/Face in clouds/3D/face_in_clouds_3d.png"
+ },
+ "1f637": {
+  "nom": "Face with medical mask",
+  "png": "assets/Face with medical mask/3D/face_with_medical_mask_3d.png"
+ },
+ "1f638": {
+  "nom": "Grinning cat with smiling eyes",
+  "png": "assets/Grinning cat with smiling eyes/3D/grinning_cat_with_smiling_eyes_3d.png"
+ },
+ "1f639": {
+  "nom": "Cat with tears of joy",
+  "png": "assets/Cat with tears of joy/3D/cat_with_tears_of_joy_3d.png"
+ },
+ "1f63a": {
+  "nom": "Grinning cat",
+  "png": "assets/Grinning cat/3D/grinning_cat_3d.png"
+ },
+ "1f63b": {
+  "nom": "Smiling cat with heart-eyes",
+  "png": "assets/Smiling cat with heart-eyes/3D/smiling_cat_with_heart-eyes_3d.png"
+ },
+ "1f63c": {
+  "nom": "Cat with wry smile",
+  "png": "assets/Cat with wry smile/3D/cat_with_wry_smile_3d.png"
+ },
+ "1f63d": {
+  "nom": "Kissing cat",
+  "png": "assets/Kissing cat/3D/kissing_cat_3d.png"
+ },
+ "1f63e": {
+  "nom": "Pouting cat",
+  "png": "assets/Pouting cat/3D/pouting_cat_3d.png"
+ },
+ "1f63f": {
+  "nom": "Crying cat",
+  "png": "assets/Crying cat/3D/crying_cat_3d.png"
+ },
+ "1f640": {
+  "nom": "Weary cat",
+  "png": "assets/Weary cat/3D/weary_cat_3d.png"
+ },
+ "1f641": {
+  "nom": "Slightly frowning face",
+  "png": "assets/Slightly frowning face/3D/slightly_frowning_face_3d.png"
+ },
+ "1f642": {
+  "nom": "Slightly smiling face",
+  "png": "assets/Slightly smiling face/3D/slightly_smiling_face_3d.png"
+ },
+ "1f642-200d-2194": {
+  "nom": "Head shaking horizontally",
+  "png": "assets/Head shaking horizontally/3D/head_shaking_horizontally_3d.png"
+ },
+ "1f642-200d-2195": {
+  "nom": "Head shaking vertically",
+  "png": "assets/Head shaking vertically/3D/head_shaking_vertically_3d.png"
+ },
+ "1f643": {
+  "nom": "Upside-down face",
+  "png": "assets/Upside-down face/3D/upside-down_face_3d.png"
+ },
+ "1f644": {
+  "nom": "Face with rolling eyes",
+  "png": "assets/Face with rolling eyes/3D/face_with_rolling_eyes_3d.png"
+ },
+ "1f645": {
+  "nom": "Person gesturing no",
+  "png": "assets/Person gesturing no/Default/3D/person_gesturing_no_3d_default.png"
+ },
+ "1f645-200d-2640": {
+  "nom": "Woman gesturing no",
+  "png": "assets/Woman gesturing no/Default/3D/woman_gesturing_no_3d_default.png"
+ },
+ "1f645-200d-2642": {
+  "nom": "Man gesturing no",
+  "png": "assets/Man gesturing no/Default/3D/man_gesturing_no_3d_default.png"
+ },
+ "1f646": {
+  "nom": "Person gesturing ok",
+  "png": "assets/Person gesturing ok/Default/3D/person_gesturing_ok_3d_default.png"
+ },
+ "1f646-200d-2640": {
+  "nom": "Woman gesturing ok",
+  "png": "assets/Woman gesturing ok/Default/3D/woman_gesturing_ok_3d_default.png"
+ },
+ "1f646-200d-2642": {
+  "nom": "Man gesturing ok",
+  "png": "assets/Man gesturing ok/Default/3D/man_gesturing_ok_3d_default.png"
+ },
+ "1f647": {
+  "nom": "Person bowing",
+  "png": "assets/Person bowing/Default/3D/person_bowing_3d_default.png"
+ },
+ "1f647-200d-2640": {
+  "nom": "Woman bowing",
+  "png": "assets/Woman bowing/Default/3D/woman_bowing_3d_default.png"
+ },
+ "1f647-200d-2642": {
+  "nom": "Man bowing",
+  "png": "assets/Man bowing/Default/3D/man_bowing_3d_default.png"
+ },
+ "1f648": {
+  "nom": "See-no-evil monkey",
+  "png": "assets/See-no-evil monkey/3D/see-no-evil_monkey_3d.png"
+ },
+ "1f649": {
+  "nom": "Hear-no-evil monkey",
+  "png": "assets/Hear-no-evil monkey/3D/hear-no-evil_monkey_3d.png"
+ },
+ "1f64a": {
+  "nom": "Speak-no-evil monkey",
+  "png": "assets/Speak-no-evil monkey/3D/speak-no-evil_monkey_3d.png"
+ },
+ "1f64b": {
+  "nom": "Person raising hand",
+  "png": "assets/Person raising hand/Default/3D/person_raising_hand_3d_default.png"
+ },
+ "1f64b-200d-2640": {
+  "nom": "Woman raising hand",
+  "png": "assets/Woman raising hand/Default/3D/woman_raising_hand_3d_default.png"
+ },
+ "1f64b-200d-2642": {
+  "nom": "Man raising hand",
+  "png": "assets/Man raising hand/Default/3D/man_raising_hand_3d_default.png"
+ },
+ "1f64c": {
+  "nom": "Raising hands",
+  "png": "assets/Raising hands/Default/3D/raising_hands_3d_default.png"
+ },
+ "1f64d": {
+  "nom": "Person frowning",
+  "png": "assets/Person frowning/Default/3D/person_frowning_3d_default.png"
+ },
+ "1f64d-200d-2640": {
+  "nom": "Woman frowning",
+  "png": "assets/Woman frowning/Default/3D/woman_frowning_3d_default.png"
+ },
+ "1f64d-200d-2642": {
+  "nom": "Man frowning",
+  "png": "assets/Man frowning/Default/3D/man_frowning_3d_default.png"
+ },
+ "1f64e": {
+  "nom": "Person pouting",
+  "png": "assets/Person pouting/Default/3D/person_pouting_3d_default.png"
+ },
+ "1f64e-200d-2640": {
+  "nom": "Woman pouting",
+  "png": "assets/Woman pouting/Default/3D/woman_pouting_3d_default.png"
+ },
+ "1f64e-200d-2642": {
+  "nom": "Man pouting",
+  "png": "assets/Man pouting/Default/3D/man_pouting_3d_default.png"
+ },
+ "1f64f": {
+  "nom": "Folded hands",
+  "png": "assets/Folded hands/Default/3D/folded_hands_3d_default.png"
+ },
+ "1f680": {
+  "nom": "Rocket",
+  "png": "assets/Rocket/3D/rocket_3d.png"
+ },
+ "1f681": {
+  "nom": "Helicopter",
+  "png": "assets/Helicopter/3D/helicopter_3d.png"
+ },
+ "1f682": {
+  "nom": "Locomotive",
+  "png": "assets/Locomotive/3D/locomotive_3d.png"
+ },
+ "1f683": {
+  "nom": "Railway car",
+  "png": "assets/Railway car/3D/railway_car_3d.png"
+ },
+ "1f684": {
+  "nom": "High-speed train",
+  "png": "assets/High-speed train/3D/high-speed_train_3d.png"
+ },
+ "1f685": {
+  "nom": "Bullet train",
+  "png": "assets/Bullet train/3D/bullet_train_3d.png"
+ },
+ "1f686": {
+  "nom": "Train",
+  "png": "assets/Train/3D/train_3d.png"
+ },
+ "1f687": {
+  "nom": "Metro",
+  "png": "assets/Metro/3D/metro_3d.png"
+ },
+ "1f688": {
+  "nom": "Light rail",
+  "png": "assets/Light rail/3D/light_rail_3d.png"
+ },
+ "1f689": {
+  "nom": "Station",
+  "png": "assets/Station/3D/station_3d.png"
+ },
+ "1f68a": {
+  "nom": "Tram",
+  "png": "assets/Tram/3D/tram_3d.png"
+ },
+ "1f68b": {
+  "nom": "Tram car",
+  "png": "assets/Tram car/3D/tram_car_3d.png"
+ },
+ "1f68c": {
+  "nom": "Bus",
+  "png": "assets/Bus/3D/bus_3d.png"
+ },
+ "1f68d": {
+  "nom": "Oncoming bus",
+  "png": "assets/Oncoming bus/3D/oncoming_bus_3d.png"
+ },
+ "1f68e": {
+  "nom": "Trolleybus",
+  "png": "assets/Trolleybus/3D/trolleybus_3d.png"
+ },
+ "1f68f": {
+  "nom": "Bus stop",
+  "png": "assets/Bus stop/3D/bus_stop_3d.png"
+ },
+ "1f690": {
+  "nom": "Minibus",
+  "png": "assets/Minibus/3D/minibus_3d.png"
+ },
+ "1f691": {
+  "nom": "Ambulance",
+  "png": "assets/Ambulance/3D/ambulance_3d.png"
+ },
+ "1f692": {
+  "nom": "Fire engine",
+  "png": "assets/Fire engine/3D/fire_engine_3d.png"
+ },
+ "1f693": {
+  "nom": "Police car",
+  "png": "assets/Police car/3D/police_car_3d.png"
+ },
+ "1f694": {
+  "nom": "Oncoming police car",
+  "png": "assets/Oncoming police car/3D/oncoming_police_car_3d.png"
+ },
+ "1f695": {
+  "nom": "Taxi",
+  "png": "assets/Taxi/3D/taxi_3d.png"
+ },
+ "1f696": {
+  "nom": "Oncoming taxi",
+  "png": "assets/Oncoming taxi/3D/oncoming_taxi_3d.png"
+ },
+ "1f697": {
+  "nom": "Automobile",
+  "png": "assets/Automobile/3D/automobile_3d.png"
+ },
+ "1f698": {
+  "nom": "Oncoming automobile",
+  "png": "assets/Oncoming automobile/3D/oncoming_automobile_3d.png"
+ },
+ "1f699": {
+  "nom": "Sport utility vehicle",
+  "png": "assets/Sport utility vehicle/3D/sport_utility_vehicle_3d.png"
+ },
+ "1f69a": {
+  "nom": "Delivery truck",
+  "png": "assets/Delivery truck/3D/delivery_truck_3d.png"
+ },
+ "1f69b": {
+  "nom": "Articulated lorry",
+  "png": "assets/Articulated lorry/3D/articulated_lorry_3d.png"
+ },
+ "1f69c": {
+  "nom": "Tractor",
+  "png": "assets/Tractor/3D/tractor_3d.png"
+ },
+ "1f69d": {
+  "nom": "Monorail",
+  "png": "assets/Monorail/3D/monorail_3d.png"
+ },
+ "1f69e": {
+  "nom": "Mountain railway",
+  "png": "assets/Mountain railway/3D/mountain_railway_3d.png"
+ },
+ "1f69f": {
+  "nom": "Suspension railway",
+  "png": "assets/Suspension railway/3D/suspension_railway_3d.png"
+ },
+ "1f6a0": {
+  "nom": "Mountain cableway",
+  "png": "assets/Mountain cableway/3D/mountain_cableway_3d.png"
+ },
+ "1f6a1": {
+  "nom": "Aerial tramway",
+  "png": "assets/Aerial tramway/3D/aerial_tramway_3d.png"
+ },
+ "1f6a2": {
+  "nom": "Ship",
+  "png": "assets/Ship/3D/ship_3d.png"
+ },
+ "1f6a3": {
+  "nom": "Person rowing boat",
+  "png": "assets/Person rowing boat/Default/3D/person_rowing_boat_3d_default.png"
+ },
+ "1f6a3-200d-2640": {
+  "nom": "Woman rowing boat",
+  "png": "assets/Woman rowing boat/Default/3D/woman_rowing_boat_3d_default.png"
+ },
+ "1f6a3-200d-2642": {
+  "nom": "Man rowing boat",
+  "png": "assets/Man rowing boat/Default/3D/man_rowing_boat_3d_default.png"
+ },
+ "1f6a4": {
+  "nom": "Speedboat",
+  "png": "assets/Speedboat/3D/speedboat_3d.png"
+ },
+ "1f6a5": {
+  "nom": "Horizontal traffic light",
+  "png": "assets/Horizontal traffic light/3D/horizontal_traffic_light_3d.png"
+ },
+ "1f6a6": {
+  "nom": "Vertical traffic light",
+  "png": "assets/Vertical traffic light/3D/vertical_traffic_light_3d.png"
+ },
+ "1f6a7": {
+  "nom": "Construction",
+  "png": "assets/Construction/3D/construction_3d.png"
+ },
+ "1f6a8": {
+  "nom": "Police car light",
+  "png": "assets/Police car light/3D/police_car_light_3d.png"
+ },
+ "1f6a9": {
+  "nom": "Triangular flag",
+  "png": "assets/Triangular flag/3D/triangular_flag_3d.png"
+ },
+ "1f6aa": {
+  "nom": "Door",
+  "png": "assets/Door/3D/door_3d.png"
+ },
+ "1f6ab": {
+  "nom": "Prohibited",
+  "png": "assets/Prohibited/3D/prohibited_3d.png"
+ },
+ "1f6ac": {
+  "nom": "Cigarette",
+  "png": "assets/Cigarette/3D/cigarette_3d.png"
+ },
+ "1f6ad": {
+  "nom": "No smoking",
+  "png": "assets/No smoking/3D/no_smoking_3d.png"
+ },
+ "1f6ae": {
+  "nom": "Litter in bin sign",
+  "png": "assets/Litter in bin sign/3D/litter_in_bin_sign_3d.png"
+ },
+ "1f6af": {
+  "nom": "No littering",
+  "png": "assets/No littering/3D/no_littering_3d.png"
+ },
+ "1f6b0": {
+  "nom": "Potable water",
+  "png": "assets/Potable water/3D/potable_water_3d.png"
+ },
+ "1f6b1": {
+  "nom": "Non-potable water",
+  "png": "assets/Non-potable water/3D/non-potable_water_3d.png"
+ },
+ "1f6b2": {
+  "nom": "Bicycle",
+  "png": "assets/Bicycle/3D/bicycle_3d.png"
+ },
+ "1f6b3": {
+  "nom": "No bicycles",
+  "png": "assets/No bicycles/3D/no_bicycles_3d.png"
+ },
+ "1f6b4": {
+  "nom": "Person biking",
+  "png": "assets/Person biking/Default/3D/person_biking_3d_default.png"
+ },
+ "1f6b4-200d-2640": {
+  "nom": "Woman biking",
+  "png": "assets/Woman biking/Default/3D/woman_biking_3d_default.png"
+ },
+ "1f6b4-200d-2642": {
+  "nom": "Man biking",
+  "png": "assets/Man biking/Default/3D/man_biking_3d_default.png"
+ },
+ "1f6b5": {
+  "nom": "Person mountain biking",
+  "png": "assets/Person mountain biking/Default/3D/person_mountain_biking_3d_default.png"
+ },
+ "1f6b5-200d-2640": {
+  "nom": "Woman mountain biking",
+  "png": "assets/Woman mountain biking/Default/3D/woman_mountain_biking_3d_default.png"
+ },
+ "1f6b5-200d-2642": {
+  "nom": "Man mountain biking",
+  "png": "assets/Man mountain biking/Default/3D/man_mountain_biking_3d_default.png"
+ },
+ "1f6b6": {
+  "nom": "Person walking",
+  "png": "assets/Person walking/Default/3D/person_walking_3d_default.png"
+ },
+ "1f6b6-200d-2640": {
+  "nom": "Woman walking",
+  "png": "assets/Woman walking/Default/3D/woman_walking_3d_default.png"
+ },
+ "1f6b6-200d-2640-200d-27a1": {
+  "nom": "Woman walking facing right",
+  "png": "assets/Woman walking facing right/Default/3D/woman_walking_facing_right_3d_default.png"
+ },
+ "1f6b6-200d-2642": {
+  "nom": "Man walking",
+  "png": "assets/Man walking/Default/3D/man_walking_3d_default.png"
+ },
+ "1f6b6-200d-2642-200d-27a1": {
+  "nom": "Man walking facing right",
+  "png": "assets/Man walking facing right/Default/3D/man_walking_facing_right_3d_default.png"
+ },
+ "1f6b6-200d-27a1": {
+  "nom": "Person walking facing right",
+  "png": "assets/Person walking facing right/Default/3D/person_walking_facing_right_3d_default.png"
+ },
+ "1f6b7": {
+  "nom": "No pedestrians",
+  "png": "assets/No pedestrians/3D/no_pedestrians_3d.png"
+ },
+ "1f6b8": {
+  "nom": "Children crossing",
+  "png": "assets/Children crossing/3D/children_crossing_3d.png"
+ },
+ "1f6b9": {
+  "nom": "Mens room",
+  "png": "assets/Mens room/3D/mens_room_3d.png"
+ },
+ "1f6ba": {
+  "nom": "Womens room",
+  "png": "assets/Womens room/3D/womens_room_3d.png"
+ },
+ "1f6bb": {
+  "nom": "Restroom",
+  "png": "assets/Restroom/3D/restroom_3d.png"
+ },
+ "1f6bc": {
+  "nom": "Baby symbol",
+  "png": "assets/Baby symbol/3D/baby_symbol_3d.png"
+ },
+ "1f6bd": {
+  "nom": "Toilet",
+  "png": "assets/Toilet/3D/toilet_3d.png"
+ },
+ "1f6be": {
+  "nom": "Water closet",
+  "png": "assets/Water closet/3D/water_closet_3d.png"
+ },
+ "1f6bf": {
+  "nom": "Shower",
+  "png": "assets/Shower/3D/shower_3d.png"
+ },
+ "1f6c0": {
+  "nom": "Person taking bath",
+  "png": "assets/Person taking bath/Default/3D/person_taking_bath_3d_default.png"
+ },
+ "1f6c1": {
+  "nom": "Bathtub",
+  "png": "assets/Bathtub/3D/bathtub_3d.png"
+ },
+ "1f6c2": {
+  "nom": "Passport control",
+  "png": "assets/Passport control/3D/passport_control_3d.png"
+ },
+ "1f6c3": {
+  "nom": "Customs",
+  "png": "assets/Customs/3D/customs_3d.png"
+ },
+ "1f6c4": {
+  "nom": "Baggage claim",
+  "png": "assets/Baggage claim/3D/baggage_claim_3d.png"
+ },
+ "1f6c5": {
+  "nom": "Left luggage",
+  "png": "assets/Left luggage/3D/left_luggage_3d.png"
+ },
+ "1f6cb": {
+  "nom": "Couch and lamp",
+  "png": "assets/Couch and lamp/3D/couch_and_lamp_3d.png"
+ },
+ "1f6cc": {
+  "nom": "Person in bed",
+  "png": "assets/Person in bed/Default/3D/person_in_bed_3d_default.png"
+ },
+ "1f6cd": {
+  "nom": "Shopping bags",
+  "png": "assets/Shopping bags/3D/shopping_bags_3d.png"
+ },
+ "1f6ce": {
+  "nom": "Bellhop bell",
+  "png": "assets/Bellhop bell/3D/bellhop_bell_3d.png"
+ },
+ "1f6cf": {
+  "nom": "Bed",
+  "png": "assets/Bed/3D/bed_3d.png"
+ },
+ "1f6d0": {
+  "nom": "Place of worship",
+  "png": "assets/Place of worship/3D/place_of_worship_3d.png"
+ },
+ "1f6d1": {
+  "nom": "Stop sign",
+  "png": "assets/Stop sign/3D/stop_sign_3d.png"
+ },
+ "1f6d2": {
+  "nom": "Shopping cart",
+  "png": "assets/Shopping cart/3D/shopping_cart_3d.png"
+ },
+ "1f6d5": {
+  "nom": "Hindu temple",
+  "png": "assets/Hindu temple/3D/hindu_temple_3d.png"
+ },
+ "1f6d6": {
+  "nom": "Hut",
+  "png": "assets/Hut/3D/hut_3d.png"
+ },
+ "1f6d7": {
+  "nom": "Elevator",
+  "png": "assets/Elevator/3D/elevator_3d.png"
+ },
+ "1f6dc": {
+  "nom": "Wireless",
+  "png": "assets/Wireless/3D/wireless_3d.png"
+ },
+ "1f6dd": {
+  "nom": "Playground slide",
+  "png": "assets/Playground slide/3D/playground_slide_3d.png"
+ },
+ "1f6de": {
+  "nom": "Wheel",
+  "png": "assets/Wheel/3D/wheel_3d.png"
+ },
+ "1f6df": {
+  "nom": "Ring buoy",
+  "png": "assets/Ring buoy/3D/ring_buoy_3d.png"
+ },
+ "1f6e0": {
+  "nom": "Hammer and wrench",
+  "png": "assets/Hammer and wrench/3D/hammer_and_wrench_3d.png"
+ },
+ "1f6e1": {
+  "nom": "Shield",
+  "png": "assets/Shield/3D/shield_3d.png"
+ },
+ "1f6e2": {
+  "nom": "Oil drum",
+  "png": "assets/Oil drum/3D/oil_drum_3d.png"
+ },
+ "1f6e3": {
+  "nom": "Motorway",
+  "png": "assets/Motorway/3D/motorway_3d.png"
+ },
+ "1f6e4": {
+  "nom": "Railway track",
+  "png": "assets/Railway track/3D/railway_track_3d.png"
+ },
+ "1f6e5": {
+  "nom": "Motor boat",
+  "png": "assets/Motor boat/3D/motor_boat_3d.png"
+ },
+ "1f6e9": {
+  "nom": "Small airplane",
+  "png": "assets/Small airplane/3D/small_airplane_3d.png"
+ },
+ "1f6eb": {
+  "nom": "Airplane departure",
+  "png": "assets/Airplane departure/3D/airplane_departure_3d.png"
+ },
+ "1f6ec": {
+  "nom": "Airplane arrival",
+  "png": "assets/Airplane arrival/3D/airplane_arrival_3d.png"
+ },
+ "1f6f0": {
+  "nom": "Satellite",
+  "png": "assets/Satellite/3D/satellite_3d.png"
+ },
+ "1f6f3": {
+  "nom": "Passenger ship",
+  "png": "assets/Passenger ship/3D/passenger_ship_3d.png"
+ },
+ "1f6f4": {
+  "nom": "Kick scooter",
+  "png": "assets/Kick scooter/3D/kick_scooter_3d.png"
+ },
+ "1f6f5": {
+  "nom": "Motor scooter",
+  "png": "assets/Motor scooter/3D/motor_scooter_3d.png"
+ },
+ "1f6f6": {
+  "nom": "Canoe",
+  "png": "assets/Canoe/3D/canoe_3d.png"
+ },
+ "1f6f7": {
+  "nom": "Sled",
+  "png": "assets/Sled/3D/sled_3d.png"
+ },
+ "1f6f8": {
+  "nom": "Flying saucer",
+  "png": "assets/Flying saucer/3D/flying_saucer_3d.png"
+ },
+ "1f6f9": {
+  "nom": "Skateboard",
+  "png": "assets/Skateboard/3D/skateboard_3d.png"
+ },
+ "1f6fa": {
+  "nom": "Auto rickshaw",
+  "png": "assets/Auto rickshaw/3D/auto_rickshaw_3d.png"
+ },
+ "1f6fb": {
+  "nom": "Pickup truck",
+  "png": "assets/Pickup truck/3D/pickup_truck_3d.png"
+ },
+ "1f6fc": {
+  "nom": "Roller skate",
+  "png": "assets/Roller skate/3D/roller_skate_3d.png"
+ },
+ "1f7e0": {
+  "nom": "Orange circle",
+  "png": "assets/Orange circle/3D/orange_circle_3d.png"
+ },
+ "1f7e1": {
+  "nom": "Yellow circle",
+  "png": "assets/Yellow circle/3D/yellow_circle_3d.png"
+ },
+ "1f7e2": {
+  "nom": "Green circle",
+  "png": "assets/Green circle/3D/green_circle_3d.png"
+ },
+ "1f7e3": {
+  "nom": "Purple circle",
+  "png": "assets/Purple circle/3D/purple_circle_3d.png"
+ },
+ "1f7e4": {
+  "nom": "Brown circle",
+  "png": "assets/Brown circle/3D/brown_circle_3d.png"
+ },
+ "1f7e5": {
+  "nom": "Red square",
+  "png": "assets/Red square/3D/red_square_3d.png"
+ },
+ "1f7e6": {
+  "nom": "Blue square",
+  "png": "assets/Blue square/3D/blue_square_3d.png"
+ },
+ "1f7e7": {
+  "nom": "Orange square",
+  "png": "assets/Orange square/3D/orange_square_3d.png"
+ },
+ "1f7e8": {
+  "nom": "Yellow square",
+  "png": "assets/Yellow square/3D/yellow_square_3d.png"
+ },
+ "1f7e9": {
+  "nom": "Green square",
+  "png": "assets/Green square/3D/green_square_3d.png"
+ },
+ "1f7ea": {
+  "nom": "Purple square",
+  "png": "assets/Purple square/3D/purple_square_3d.png"
+ },
+ "1f7eb": {
+  "nom": "Brown square",
+  "png": "assets/Brown square/3D/brown_square_3d.png"
+ },
+ "1f7f0": {
+  "nom": "Heavy equals sign",
+  "png": "assets/Heavy equals sign/3D/heavy_equals_sign_3d.png"
+ },
+ "1f90c": {
+  "nom": "Pinched fingers",
+  "png": "assets/Pinched fingers/Default/3D/pinched_fingers_3d_default.png"
+ },
+ "1f90d": {
+  "nom": "White heart",
+  "png": "assets/White heart/3D/white_heart_3d.png"
+ },
+ "1f90e": {
+  "nom": "Brown heart",
+  "png": "assets/Brown heart/3D/brown_heart_3d.png"
+ },
+ "1f90f": {
+  "nom": "Pinching hand",
+  "png": "assets/Pinching hand/Default/3D/pinching_hand_3d_default.png"
+ },
+ "1f910": {
+  "nom": "Zipper-mouth face",
+  "png": "assets/Zipper-mouth face/3D/zipper-mouth_face_3d.png"
+ },
+ "1f911": {
+  "nom": "Money-mouth face",
+  "png": "assets/Money-mouth face/3D/money-mouth_face_3d.png"
+ },
+ "1f912": {
+  "nom": "Face with thermometer",
+  "png": "assets/Face with thermometer/3D/face_with_thermometer_3d.png"
+ },
+ "1f913": {
+  "nom": "Nerd face",
+  "png": "assets/Nerd face/3D/nerd_face_3d.png"
+ },
+ "1f914": {
+  "nom": "Thinking face",
+  "png": "assets/Thinking face/3D/thinking_face_3d.png"
+ },
+ "1f915": {
+  "nom": "Face with head-bandage",
+  "png": "assets/Face with head-bandage/3D/face_with_head-bandage_3d.png"
+ },
+ "1f916": {
+  "nom": "Robot",
+  "png": "assets/Robot/3D/robot_3d.png"
+ },
+ "1f917": {
+  "nom": "Hugging face",
+  "png": "assets/Hugging face/3D/hugging_face_3d.png"
+ },
+ "1f918": {
+  "nom": "Sign of the horns",
+  "png": "assets/Sign of the horns/Default/3D/sign_of_the_horns_3d_default.png"
+ },
+ "1f919": {
+  "nom": "Call me hand",
+  "png": "assets/Call me hand/Default/3D/call_me_hand_3d_default.png"
+ },
+ "1f91a": {
+  "nom": "Raised back of hand",
+  "png": "assets/Raised back of hand/Default/3D/raised_back_of_hand_3d_default.png"
+ },
+ "1f91b": {
+  "nom": "Left-facing fist",
+  "png": "assets/Left-facing fist/Default/3D/left-facing_fist_3d_default.png"
+ },
+ "1f91c": {
+  "nom": "Right-facing fist",
+  "png": "assets/Right-facing fist/Default/3D/right-facing_fist_3d_default.png"
+ },
+ "1f91d": {
+  "nom": "Handshake",
+  "png": "assets/Handshake/3D/handshake_3d.png"
+ },
+ "1f91e": {
+  "nom": "Crossed fingers",
+  "png": "assets/Crossed fingers/Default/3D/crossed_fingers_3d_default.png"
+ },
+ "1f91f": {
+  "nom": "Love-you gesture",
+  "png": "assets/Love-you gesture/Default/3D/love-you_gesture_3d_default.png"
+ },
+ "1f920": {
+  "nom": "Cowboy hat face",
+  "png": "assets/Cowboy hat face/3D/cowboy_hat_face_3d.png"
+ },
+ "1f921": {
+  "nom": "Clown face",
+  "png": "assets/Clown face/3D/clown_face_3d.png"
+ },
+ "1f922": {
+  "nom": "Nauseated face",
+  "png": "assets/Nauseated face/3D/nauseated_face_3d.png"
+ },
+ "1f923": {
+  "nom": "Rolling on the floor laughing",
+  "png": "assets/Rolling on the floor laughing/3D/rolling_on_the_floor_laughing_3d.png"
+ },
+ "1f924": {
+  "nom": "Drooling face",
+  "png": "assets/Drooling face/3D/drooling_face_3d.png"
+ },
+ "1f925": {
+  "nom": "Lying face",
+  "png": "assets/Lying face/3D/lying_face_3d.png"
+ },
+ "1f926": {
+  "nom": "Person facepalming",
+  "png": "assets/Person facepalming/Default/3D/person_facepalming_3d_default.png"
+ },
+ "1f926-200d-2640": {
+  "nom": "Woman facepalming",
+  "png": "assets/Woman facepalming/Default/3D/woman_facepalming_3d_default.png"
+ },
+ "1f926-200d-2642": {
+  "nom": "Man facepalming",
+  "png": "assets/Man facepalming/Default/3D/man_facepalming_3d_default.png"
+ },
+ "1f927": {
+  "nom": "Sneezing face",
+  "png": "assets/Sneezing face/3D/sneezing_face_3d.png"
+ },
+ "1f928": {
+  "nom": "Face with raised eyebrow",
+  "png": "assets/Face with raised eyebrow/3D/face_with_raised_eyebrow_3d.png"
+ },
+ "1f929": {
+  "nom": "Star-struck",
+  "png": "assets/Star-struck/3D/star-struck_3d.png"
+ },
+ "1f92a": {
+  "nom": "Zany face",
+  "png": "assets/Zany face/3D/zany_face_3d.png"
+ },
+ "1f92b": {
+  "nom": "Shushing face",
+  "png": "assets/Shushing face/3D/shushing_face_3d.png"
+ },
+ "1f92c": {
+  "nom": "Face with symbols on mouth",
+  "png": "assets/Face with symbols on mouth/3D/face_with_symbols_on_mouth_3d.png"
+ },
+ "1f92d": {
+  "nom": "Face with hand over mouth",
+  "png": "assets/Face with hand over mouth/3D/face_with_hand_over_mouth_3d.png"
+ },
+ "1f92e": {
+  "nom": "Face vomiting",
+  "png": "assets/Face vomiting/3D/face_vomiting_3d.png"
+ },
+ "1f92f": {
+  "nom": "Exploding head",
+  "png": "assets/Exploding head/3D/exploding_head_3d.png"
+ },
+ "1f930": {
+  "nom": "Pregnant woman",
+  "png": "assets/Pregnant woman/Default/3D/pregnant_woman_3d_default.png"
+ },
+ "1f931": {
+  "nom": "Breast feeding",
+  "png": "assets/Breast feeding/Default/3D/breast_feeding_3d_default.png"
+ },
+ "1f932": {
+  "nom": "Palms up together",
+  "png": "assets/Palms up together/Default/3D/palms_up_together_3d_default.png"
+ },
+ "1f933": {
+  "nom": "Selfie",
+  "png": "assets/Selfie/Default/3D/selfie_3d_default.png"
+ },
+ "1f934": {
+  "nom": "Prince",
+  "png": "assets/Prince/Default/3D/prince_3d_default.png"
+ },
+ "1f935": {
+  "nom": "Person in tuxedo",
+  "png": "assets/Person in tuxedo/Default/3D/person_in_tuxedo_3d_default.png"
+ },
+ "1f935-200d-2640": {
+  "nom": "Woman in tuxedo",
+  "png": "assets/Woman in tuxedo/Default/3D/woman_in_tuxedo_3d_default.png"
+ },
+ "1f935-200d-2642": {
+  "nom": "Man in tuxedo",
+  "png": "assets/Man in tuxedo/Default/3D/man_in_tuxedo_3d_default.png"
+ },
+ "1f936": {
+  "nom": "Mrs claus",
+  "png": "assets/Mrs claus/Default/3D/mrs_claus_3d_default.png"
+ },
+ "1f937": {
+  "nom": "Person shrugging",
+  "png": "assets/Person shrugging/Default/3D/person_shrugging_3d_default.png"
+ },
+ "1f937-200d-2640": {
+  "nom": "Woman shrugging",
+  "png": "assets/Woman shrugging/Default/3D/woman_shrugging_3d_default.png"
+ },
+ "1f937-200d-2642": {
+  "nom": "Man shrugging",
+  "png": "assets/Man shrugging/Default/3D/man_shrugging_3d_default.png"
+ },
+ "1f938": {
+  "nom": "Person cartwheeling",
+  "png": "assets/Person cartwheeling/Default/3D/person_cartwheeling_3d_default.png"
+ },
+ "1f938-200d-2640": {
+  "nom": "Woman cartwheeling",
+  "png": "assets/Woman cartwheeling/Default/3D/woman_cartwheeling_3d_default.png"
+ },
+ "1f938-200d-2642": {
+  "nom": "Man cartwheeling",
+  "png": "assets/Man cartwheeling/Default/3D/man_cartwheeling_3d_default.png"
+ },
+ "1f939": {
+  "nom": "Person juggling",
+  "png": "assets/Person juggling/Default/3D/person_juggling_3d_default.png"
+ },
+ "1f939-200d-2640": {
+  "nom": "Woman juggling",
+  "png": "assets/Woman juggling/Default/3D/woman_juggling_3d_default.png"
+ },
+ "1f939-200d-2642": {
+  "nom": "Man juggling",
+  "png": "assets/Man juggling/Default/3D/man_juggling_3d_default.png"
+ },
+ "1f93a": {
+  "nom": "Person fencing",
+  "png": "assets/Person fencing/3D/person_fencing_3d.png"
+ },
+ "1f93c": {
+  "nom": "Person wrestling",
+  "png": "assets/Person wrestling/3D/person_wrestling_3d.png"
+ },
+ "1f93c-200d-2640": {
+  "nom": "Woman wrestling",
+  "png": "assets/Woman wrestling/3D/woman_wrestling_3d.png"
+ },
+ "1f93c-200d-2642": {
+  "nom": "Man wrestling",
+  "png": "assets/Man wrestling/3D/man_wrestling_3d.png"
+ },
+ "1f93d": {
+  "nom": "Person playing water polo",
+  "png": "assets/Person playing water polo/Default/3D/person_playing_water_polo_3d_default.png"
+ },
+ "1f93d-200d-2640": {
+  "nom": "Woman playing water polo",
+  "png": "assets/Woman playing water polo/Default/3D/woman_playing_water_polo_3d_default.png"
+ },
+ "1f93d-200d-2642": {
+  "nom": "Man playing water polo",
+  "png": "assets/Man playing water polo/Default/3D/man_playing_water_polo_3d_default.png"
+ },
+ "1f93e": {
+  "nom": "Person playing handball",
+  "png": "assets/Person playing handball/Default/3D/person_playing_handball_3d_default.png"
+ },
+ "1f93e-200d-2640": {
+  "nom": "Woman playing handball",
+  "png": "assets/Woman playing handball/Default/3D/woman_playing_handball_3d_default.png"
+ },
+ "1f93e-200d-2642": {
+  "nom": "Man playing handball",
+  "png": "assets/Man playing handball/Default/3D/man_playing_handball_3d_default.png"
+ },
+ "1f93f": {
+  "nom": "Diving mask",
+  "png": "assets/Diving mask/3D/diving_mask_3d.png"
+ },
+ "1f940": {
+  "nom": "Wilted flower",
+  "png": "assets/Wilted flower/3D/wilted_flower_3d.png"
+ },
+ "1f941": {
+  "nom": "Drum",
+  "png": "assets/Drum/3D/drum_3d.png"
+ },
+ "1f942": {
+  "nom": "Clinking glasses",
+  "png": "assets/Clinking glasses/3D/clinking_glasses_3d.png"
+ },
+ "1f943": {
+  "nom": "Tumbler glass",
+  "png": "assets/Tumbler glass/3D/tumbler_glass_3d.png"
+ },
+ "1f944": {
+  "nom": "Spoon",
+  "png": "assets/Spoon/3D/spoon_3d.png"
+ },
+ "1f945": {
+  "nom": "Goal net",
+  "png": "assets/Goal net/3D/goal_net_3d.png"
+ },
+ "1f947": {
+  "nom": "1st place medal",
+  "png": "assets/1st place medal/3D/1st_place_medal_3d.png"
+ },
+ "1f948": {
+  "nom": "2nd place medal",
+  "png": "assets/2nd place medal/3D/2nd_place_medal_3d.png"
+ },
+ "1f949": {
+  "nom": "3rd place medal",
+  "png": "assets/3rd place medal/3D/3rd_place_medal_3d.png"
+ },
+ "1f94a": {
+  "nom": "Boxing glove",
+  "png": "assets/Boxing glove/3D/boxing_glove_3d.png"
+ },
+ "1f94b": {
+  "nom": "Martial arts uniform",
+  "png": "assets/Martial arts uniform/3D/martial_arts_uniform_3d.png"
+ },
+ "1f94c": {
+  "nom": "Curling stone",
+  "png": "assets/Curling stone/3D/curling_stone_3d.png"
+ },
+ "1f94d": {
+  "nom": "Lacrosse",
+  "png": "assets/Lacrosse/3D/lacrosse_3d.png"
+ },
+ "1f94e": {
+  "nom": "Softball",
+  "png": "assets/Softball/3D/softball_3d.png"
+ },
+ "1f94f": {
+  "nom": "Flying disc",
+  "png": "assets/Flying disc/3D/flying_disc_3d.png"
+ },
+ "1f950": {
+  "nom": "Croissant",
+  "png": "assets/Croissant/3D/croissant_3d.png"
+ },
+ "1f951": {
+  "nom": "Avocado",
+  "png": "assets/Avocado/3D/avocado_3d.png"
+ },
+ "1f952": {
+  "nom": "Cucumber",
+  "png": "assets/Cucumber/3D/cucumber_3d.png"
+ },
+ "1f953": {
+  "nom": "Bacon",
+  "png": "assets/Bacon/3D/bacon_3d.png"
+ },
+ "1f954": {
+  "nom": "Potato",
+  "png": "assets/Potato/3D/potato_3d.png"
+ },
+ "1f955": {
+  "nom": "Carrot",
+  "png": "assets/Carrot/3D/carrot_3d.png"
+ },
+ "1f956": {
+  "nom": "Baguette bread",
+  "png": "assets/Baguette bread/3D/baguette_bread_3d.png"
+ },
+ "1f957": {
+  "nom": "Green salad",
+  "png": "assets/Green salad/3D/green_salad_3d.png"
+ },
+ "1f958": {
+  "nom": "Shallow pan of food",
+  "png": "assets/Shallow pan of food/3D/shallow_pan_of_food_3d.png"
+ },
+ "1f959": {
+  "nom": "Stuffed flatbread",
+  "png": "assets/Stuffed flatbread/3D/stuffed_flatbread_3d.png"
+ },
+ "1f95a": {
+  "nom": "Egg",
+  "png": "assets/Egg/3D/egg_3d.png"
+ },
+ "1f95b": {
+  "nom": "Glass of milk",
+  "png": "assets/Glass of milk/3D/glass_of_milk_3d.png"
+ },
+ "1f95c": {
+  "nom": "Peanuts",
+  "png": "assets/Peanuts/3D/peanuts_3d.png"
+ },
+ "1f95d": {
+  "nom": "Kiwi fruit",
+  "png": "assets/Kiwi fruit/3D/kiwi_fruit_3d.png"
+ },
+ "1f95e": {
+  "nom": "Pancakes",
+  "png": "assets/Pancakes/3D/pancakes_3d.png"
+ },
+ "1f95f": {
+  "nom": "Dumpling",
+  "png": "assets/Dumpling/3D/dumpling_3d.png"
+ },
+ "1f960": {
+  "nom": "Fortune cookie",
+  "png": "assets/Fortune cookie/3D/fortune_cookie_3d.png"
+ },
+ "1f961": {
+  "nom": "Takeout box",
+  "png": "assets/Takeout box/3D/takeout_box_3d.png"
+ },
+ "1f962": {
+  "nom": "Chopsticks",
+  "png": "assets/Chopsticks/3D/chopsticks_3d.png"
+ },
+ "1f963": {
+  "nom": "Bowl with spoon",
+  "png": "assets/Bowl with spoon/3D/bowl_with_spoon_3d.png"
+ },
+ "1f964": {
+  "nom": "Cup with straw",
+  "png": "assets/Cup with straw/3D/cup_with_straw_3d.png"
+ },
+ "1f965": {
+  "nom": "Coconut",
+  "png": "assets/Coconut/3D/coconut_3d.png"
+ },
+ "1f966": {
+  "nom": "Broccoli",
+  "png": "assets/Broccoli/3D/broccoli_3d.png"
+ },
+ "1f967": {
+  "nom": "Pie",
+  "png": "assets/Pie/3D/pie_3d.png"
+ },
+ "1f968": {
+  "nom": "Pretzel",
+  "png": "assets/Pretzel/3D/pretzel_3d.png"
+ },
+ "1f969": {
+  "nom": "Cut of meat",
+  "png": "assets/Cut of meat/3D/cut_of_meat_3d.png"
+ },
+ "1f96a": {
+  "nom": "Sandwich",
+  "png": "assets/Sandwich/3D/sandwich_3d.png"
+ },
+ "1f96b": {
+  "nom": "Canned food",
+  "png": "assets/Canned food/3D/canned_food_3d.png"
+ },
+ "1f96c": {
+  "nom": "Leafy green",
+  "png": "assets/Leafy green/3D/leafy_green_3d.png"
+ },
+ "1f96d": {
+  "nom": "Mango",
+  "png": "assets/Mango/3D/mango_3d.png"
+ },
+ "1f96e": {
+  "nom": "Moon cake",
+  "png": "assets/Moon cake/3D/moon_cake_3d.png"
+ },
+ "1f96f": {
+  "nom": "Bagel",
+  "png": "assets/Bagel/3D/bagel_3d.png"
+ },
+ "1f970": {
+  "nom": "Smiling face with hearts",
+  "png": "assets/Smiling face with hearts/3D/smiling_face_with_hearts_3d.png"
+ },
+ "1f971": {
+  "nom": "Yawning face",
+  "png": "assets/Yawning face/3D/yawning_face_3d.png"
+ },
+ "1f972": {
+  "nom": "Smiling face with tear",
+  "png": "assets/Smiling face with tear/3D/smiling_face_with_tear_3d.png"
+ },
+ "1f973": {
+  "nom": "Partying face",
+  "png": "assets/Partying face/3D/partying_face_3d.png"
+ },
+ "1f974": {
+  "nom": "Woozy face",
+  "png": "assets/Woozy face/3D/woozy_face_3d.png"
+ },
+ "1f975": {
+  "nom": "Hot face",
+  "png": "assets/Hot face/3D/hot_face_3d.png"
+ },
+ "1f976": {
+  "nom": "Cold face",
+  "png": "assets/Cold face/3D/cold_face_3d.png"
+ },
+ "1f977": {
+  "nom": "Ninja",
+  "png": "assets/Ninja/Default/3D/ninja_3d_default.png"
+ },
+ "1f978": {
+  "nom": "Disguised face",
+  "png": "assets/Disguised face/3D/disguised_face_3d.png"
+ },
+ "1f979": {
+  "nom": "Face holding back tears",
+  "png": "assets/Face holding back tears/3D/face_holding_back_tears_3d.png"
+ },
+ "1f97a": {
+  "nom": "Pleading face",
+  "png": "assets/Pleading face/3D/pleading_face_3d.png"
+ },
+ "1f97b": {
+  "nom": "Sari",
+  "png": "assets/Sari/3D/sari_3d.png"
+ },
+ "1f97c": {
+  "nom": "Lab coat",
+  "png": "assets/Lab coat/3D/lab_coat_3d.png"
+ },
+ "1f97d": {
+  "nom": "Goggles",
+  "png": "assets/Goggles/3D/goggles_3d.png"
+ },
+ "1f97e": {
+  "nom": "Hiking boot",
+  "png": "assets/Hiking boot/3D/hiking_boot_3d.png"
+ },
+ "1f97f": {
+  "nom": "Flat shoe",
+  "png": "assets/Flat shoe/3D/flat_shoe_3d.png"
+ },
+ "1f980": {
+  "nom": "Crab",
+  "png": "assets/Crab/3D/crab_3d.png"
+ },
+ "1f981": {
+  "nom": "Lion",
+  "png": "assets/Lion/3D/lion_3d.png"
+ },
+ "1f982": {
+  "nom": "Scorpion",
+  "png": "assets/Scorpion/3D/scorpion_3d.png"
+ },
+ "1f983": {
+  "nom": "Turkey",
+  "png": "assets/Turkey/3D/turkey_3d.png"
+ },
+ "1f984": {
+  "nom": "Unicorn",
+  "png": "assets/Unicorn/3D/unicorn_3d.png"
+ },
+ "1f985": {
+  "nom": "Eagle",
+  "png": "assets/Eagle/3D/eagle_3d.png"
+ },
+ "1f986": {
+  "nom": "Duck",
+  "png": "assets/Duck/3D/duck_3d.png"
+ },
+ "1f987": {
+  "nom": "Bat",
+  "png": "assets/Bat/3D/bat_3d.png"
+ },
+ "1f988": {
+  "nom": "Shark",
+  "png": "assets/Shark/3D/shark_3d.png"
+ },
+ "1f989": {
+  "nom": "Owl",
+  "png": "assets/Owl/3D/owl_3d.png"
+ },
+ "1f98a": {
+  "nom": "Fox",
+  "png": "assets/Fox/3D/fox_3d.png"
+ },
+ "1f98b": {
+  "nom": "Butterfly",
+  "png": "assets/Butterfly/3D/butterfly_3d.png"
+ },
+ "1f98c": {
+  "nom": "Deer",
+  "png": "assets/Deer/3D/deer_3d.png"
+ },
+ "1f98d": {
+  "nom": "Gorilla",
+  "png": "assets/Gorilla/3D/gorilla_3d.png"
+ },
+ "1f98e": {
+  "nom": "Lizard",
+  "png": "assets/Lizard/3D/lizard_3d.png"
+ },
+ "1f98f": {
+  "nom": "Rhinoceros",
+  "png": "assets/Rhinoceros/3D/rhinoceros_3d.png"
+ },
+ "1f990": {
+  "nom": "Shrimp",
+  "png": "assets/Shrimp/3D/shrimp_3d.png"
+ },
+ "1f991": {
+  "nom": "Squid",
+  "png": "assets/Squid/3D/squid_3d.png"
+ },
+ "1f992": {
+  "nom": "Giraffe",
+  "png": "assets/Giraffe/3D/giraffe_3d.png"
+ },
+ "1f993": {
+  "nom": "Zebra",
+  "png": "assets/Zebra/3D/zebra_3d.png"
+ },
+ "1f994": {
+  "nom": "Hedgehog",
+  "png": "assets/Hedgehog/3D/hedgehog_3d.png"
+ },
+ "1f995": {
+  "nom": "Sauropod",
+  "png": "assets/Sauropod/3D/sauropod_3d.png"
+ },
+ "1f996": {
+  "nom": "T-rex",
+  "png": "assets/T-rex/3D/t-rex_3d.png"
+ },
+ "1f997": {
+  "nom": "Cricket",
+  "png": "assets/Cricket/3D/cricket_3d.png"
+ },
+ "1f998": {
+  "nom": "Kangaroo",
+  "png": "assets/Kangaroo/3D/kangaroo_3d.png"
+ },
+ "1f999": {
+  "nom": "Llama",
+  "png": "assets/Llama/3D/llama_3d.png"
+ },
+ "1f99a": {
+  "nom": "Peacock",
+  "png": "assets/Peacock/3D/peacock_3d.png"
+ },
+ "1f99b": {
+  "nom": "Hippopotamus",
+  "png": "assets/Hippopotamus/3D/hippopotamus_3d.png"
+ },
+ "1f99c": {
+  "nom": "Parrot",
+  "png": "assets/Parrot/3D/parrot_3d.png"
+ },
+ "1f99d": {
+  "nom": "Raccoon",
+  "png": "assets/Raccoon/3D/raccoon_3d.png"
+ },
+ "1f99e": {
+  "nom": "Lobster",
+  "png": "assets/Lobster/3D/lobster_3d.png"
+ },
+ "1f99f": {
+  "nom": "Mosquito",
+  "png": "assets/Mosquito/3D/mosquito_3d.png"
+ },
+ "1f9a0": {
+  "nom": "Microbe",
+  "png": "assets/Microbe/3D/microbe_3d.png"
+ },
+ "1f9a1": {
+  "nom": "Badger",
+  "png": "assets/Badger/3D/badger_3d.png"
+ },
+ "1f9a2": {
+  "nom": "Swan",
+  "png": "assets/Swan/3D/swan_3d.png"
+ },
+ "1f9a3": {
+  "nom": "Mammoth",
+  "png": "assets/Mammoth/3D/mammoth_3d.png"
+ },
+ "1f9a4": {
+  "nom": "Dodo",
+  "png": "assets/Dodo/3D/dodo_3d.png"
+ },
+ "1f9a5": {
+  "nom": "Sloth",
+  "png": "assets/Sloth/3D/sloth_3d.png"
+ },
+ "1f9a6": {
+  "nom": "Otter",
+  "png": "assets/Otter/3D/otter_3d.png"
+ },
+ "1f9a7": {
+  "nom": "Orangutan",
+  "png": "assets/Orangutan/3D/orangutan_3d.png"
+ },
+ "1f9a8": {
+  "nom": "Skunk",
+  "png": "assets/Skunk/3D/skunk_3d.png"
+ },
+ "1f9a9": {
+  "nom": "Flamingo",
+  "png": "assets/Flamingo/3D/flamingo_3d.png"
+ },
+ "1f9aa": {
+  "nom": "Oyster",
+  "png": "assets/Oyster/3D/oyster_3d.png"
+ },
+ "1f9ab": {
+  "nom": "Beaver",
+  "png": "assets/Beaver/3D/beaver_3d.png"
+ },
+ "1f9ac": {
+  "nom": "Bison",
+  "png": "assets/Bison/3D/bison_3d.png"
+ },
+ "1f9ad": {
+  "nom": "Seal",
+  "png": "assets/Seal/3D/seal_3d.png"
+ },
+ "1f9ae": {
+  "nom": "Guide dog",
+  "png": "assets/Guide dog/3D/guide_dog_3d.png"
+ },
+ "1f9af": {
+  "nom": "White cane",
+  "png": "assets/White cane/3D/white_cane_3d.png"
+ },
+ "1f9b4": {
+  "nom": "Bone",
+  "png": "assets/Bone/3D/bone_3d.png"
+ },
+ "1f9b5": {
+  "nom": "Leg",
+  "png": "assets/Leg/Default/3D/leg_3d_default.png"
+ },
+ "1f9b6": {
+  "nom": "Foot",
+  "png": "assets/Foot/Default/3D/foot_3d_default.png"
+ },
+ "1f9b7": {
+  "nom": "Tooth",
+  "png": "assets/Tooth/3D/tooth_3d.png"
+ },
+ "1f9b8": {
+  "nom": "Person superhero",
+  "png": "assets/Person superhero/Default/3D/person_superhero_3d_default.png"
+ },
+ "1f9b8-200d-2640": {
+  "nom": "Woman superhero",
+  "png": "assets/Woman superhero/Default/3D/woman_superhero_3d_default.png"
+ },
+ "1f9b8-200d-2642": {
+  "nom": "Man superhero",
+  "png": "assets/Man superhero/Default/3D/man_superhero_3d_default.png"
+ },
+ "1f9b9": {
+  "nom": "Person supervillain",
+  "png": "assets/Person supervillain/Default/3D/person_supervillain_3d_default.png"
+ },
+ "1f9b9-200d-2640": {
+  "nom": "Woman supervillain",
+  "png": "assets/Woman supervillain/Default/3D/woman_supervillain_3d_default.png"
+ },
+ "1f9b9-200d-2642": {
+  "nom": "Man supervillain",
+  "png": "assets/Man supervillain/Default/3D/man_supervillain_3d_default.png"
+ },
+ "1f9ba": {
+  "nom": "Safety vest",
+  "png": "assets/Safety vest/3D/safety_vest_3d.png"
+ },
+ "1f9bb": {
+  "nom": "Ear with hearing aid",
+  "png": "assets/Ear with hearing aid/Default/3D/ear_with_hearing_aid_3d_default.png"
+ },
+ "1f9bc": {
+  "nom": "Motorized wheelchair",
+  "png": "assets/Motorized wheelchair/3D/motorized_wheelchair_3d.png"
+ },
+ "1f9bd": {
+  "nom": "Manual wheelchair",
+  "png": "assets/Manual wheelchair/3D/manual_wheelchair_3d.png"
+ },
+ "1f9be": {
+  "nom": "Mechanical arm",
+  "png": "assets/Mechanical arm/3D/mechanical_arm_3d.png"
+ },
+ "1f9bf": {
+  "nom": "Mechanical leg",
+  "png": "assets/Mechanical leg/3D/mechanical_leg_3d.png"
+ },
+ "1f9c0": {
+  "nom": "Cheese wedge",
+  "png": "assets/Cheese wedge/3D/cheese_wedge_3d.png"
+ },
+ "1f9c1": {
+  "nom": "Cupcake",
+  "png": "assets/Cupcake/3D/cupcake_3d.png"
+ },
+ "1f9c2": {
+  "nom": "Salt",
+  "png": "assets/Salt/3D/salt_3d.png"
+ },
+ "1f9c3": {
+  "nom": "Beverage box",
+  "png": "assets/Beverage box/3D/beverage_box_3d.png"
+ },
+ "1f9c4": {
+  "nom": "Garlic",
+  "png": "assets/Garlic/3D/garlic_3d.png"
+ },
+ "1f9c5": {
+  "nom": "Onion",
+  "png": "assets/Onion/3D/onion_3d.png"
+ },
+ "1f9c6": {
+  "nom": "Falafel",
+  "png": "assets/Falafel/3D/falafel_3d.png"
+ },
+ "1f9c7": {
+  "nom": "Waffle",
+  "png": "assets/Waffle/3D/waffle_3d.png"
+ },
+ "1f9c8": {
+  "nom": "Butter",
+  "png": "assets/Butter/3D/butter_3d.png"
+ },
+ "1f9c9": {
+  "nom": "Mate",
+  "png": "assets/Mate/3D/mate_3d.png"
+ },
+ "1f9ca": {
+  "nom": "Ice",
+  "png": "assets/Ice/3D/ice_3d.png"
+ },
+ "1f9cb": {
+  "nom": "Bubble tea",
+  "png": "assets/Bubble tea/3D/bubble_tea_3d.png"
+ },
+ "1f9cc": {
+  "nom": "Troll",
+  "png": "assets/Troll/3D/troll_3d.png"
+ },
+ "1f9cd": {
+  "nom": "Person standing",
+  "png": "assets/Person standing/Default/3D/person_standing_3d_default.png"
+ },
+ "1f9cd-200d-2640": {
+  "nom": "Woman standing",
+  "png": "assets/Woman standing/Default/3D/woman_standing_3d_default.png"
+ },
+ "1f9cd-200d-2642": {
+  "nom": "Man standing",
+  "png": "assets/Man standing/Default/3D/man_standing_3d_default.png"
+ },
+ "1f9ce": {
+  "nom": "Person kneeling",
+  "png": "assets/Person kneeling/Default/3D/person_kneeling_3d_default.png"
+ },
+ "1f9ce-200d-2640": {
+  "nom": "Woman kneeling",
+  "png": "assets/Woman kneeling/Default/3D/woman_kneeling_3d_default.png"
+ },
+ "1f9ce-200d-2640-200d-27a1": {
+  "nom": "Woman kneeling facing right",
+  "png": "assets/Woman kneeling facing right/Default/3D/woman_kneeling_facing_right_3d_default.png"
+ },
+ "1f9ce-200d-2642": {
+  "nom": "Man kneeling",
+  "png": "assets/Man kneeling/Default/3D/man_kneeling_3d_default.png"
+ },
+ "1f9ce-200d-2642-200d-27a1": {
+  "nom": "Man kneeling facing right",
+  "png": "assets/Man kneeling facing right/Default/3D/man_kneeling_facing_right_3d_default.png"
+ },
+ "1f9ce-200d-27a1": {
+  "nom": "Person kneeling facing right",
+  "png": "assets/Person kneeling facing right/Default/3D/person_kneeling_facing_right_3d_default.png"
+ },
+ "1f9cf": {
+  "nom": "Person deaf",
+  "png": "assets/Person deaf/Default/3D/person_deaf_3d_default.png"
+ },
+ "1f9cf-200d-2640": {
+  "nom": "Woman deaf",
+  "png": "assets/Woman deaf/Default/3D/woman_deaf_3d_default.png"
+ },
+ "1f9cf-200d-2642": {
+  "nom": "Man deaf",
+  "png": "assets/Man deaf/Default/3D/man_deaf_3d_default.png"
+ },
+ "1f9d0": {
+  "nom": "Face with monocle",
+  "png": "assets/Face with monocle/3D/face_with_monocle_3d.png"
+ },
+ "1f9d1": {
+  "nom": "Person",
+  "png": "assets/Person/Default/3D/person_3d_default.png"
+ },
+ "1f9d1-200d-1f33e": {
+  "nom": "Farmer",
+  "png": "assets/Farmer/Default/3D/farmer_3d_default.png"
+ },
+ "1f9d1-200d-1f373": {
+  "nom": "Cook",
+  "png": "assets/Cook/Default/3D/cook_3d_default.png"
+ },
+ "1f9d1-200d-1f37c": {
+  "nom": "Person feeding baby",
+  "png": "assets/Person feeding baby/Default/3D/person_feeding_baby_3d_default.png"
+ },
+ "1f9d1-200d-1f384": {
+  "nom": "Mx claus",
+  "png": "assets/Mx claus/Default/3D/mx_claus_3d_default.png"
+ },
+ "1f9d1-200d-1f393": {
+  "nom": "Student",
+  "png": "assets/Student/Default/3D/student_3d_default.png"
+ },
+ "1f9d1-200d-1f3a4": {
+  "nom": "Singer",
+  "png": "assets/Singer/Default/3D/singer_3d_default.png"
+ },
+ "1f9d1-200d-1f3a8": {
+  "nom": "Artist",
+  "png": "assets/Artist/Default/3D/artist_3d_default.png"
+ },
+ "1f9d1-200d-1f3eb": {
+  "nom": "Teacher",
+  "png": "assets/Teacher/Default/3D/teacher_3d_default.png"
+ },
+ "1f9d1-200d-1f3ed": {
+  "nom": "Factory worker",
+  "png": "assets/Factory worker/Default/3D/factory_worker_3d_default.png"
+ },
+ "1f9d1-200d-1f4bb": {
+  "nom": "Technologist",
+  "png": "assets/Technologist/Default/3D/technologist_3d_default.png"
+ },
+ "1f9d1-200d-1f4bc": {
+  "nom": "Office worker",
+  "png": "assets/Office worker/Default/3D/office_worker_3d_default.png"
+ },
+ "1f9d1-200d-1f527": {
+  "nom": "Mechanic",
+  "png": "assets/Mechanic/Default/3D/mechanic_3d_default.png"
+ },
+ "1f9d1-200d-1f52c": {
+  "nom": "Scientist",
+  "png": "assets/Scientist/Default/3D/scientist_3d_default.png"
+ },
+ "1f9d1-200d-1f680": {
+  "nom": "Astronaut",
+  "png": "assets/Astronaut/Default/3D/astronaut_3d_default.png"
+ },
+ "1f9d1-200d-1f692": {
+  "nom": "Firefighter",
+  "png": "assets/Firefighter/Default/3D/firefighter_3d_default.png"
+ },
+ "1f9d1-200d-1f9af": {
+  "nom": "Person with white cane",
+  "png": "assets/Person with white cane/Default/3D/person_with_white_cane_3d_default.png"
+ },
+ "1f9d1-200d-1f9af-200d-27a1": {
+  "nom": "Person with white cane facing right",
+  "png": "assets/Person with white cane facing right/Default/3D/person_with_white_cane_facing_right_3d_default.png"
+ },
+ "1f9d1-200d-1f9b0": {
+  "nom": "Person red hair",
+  "png": "assets/Person red hair/Default/3D/person_red_hair_3d_default.png"
+ },
+ "1f9d1-200d-1f9b1": {
+  "nom": "Person curly hair",
+  "png": "assets/Person curly hair/Default/3D/person_curly_hair_3d_default.png"
+ },
+ "1f9d1-200d-1f9b2": {
+  "nom": "Person bald",
+  "png": "assets/Person bald/Default/3D/person_bald_3d_default.png"
+ },
+ "1f9d1-200d-1f9b3": {
+  "nom": "Person white hair",
+  "png": "assets/Person white hair/Default/3D/person_white_hair_3d_default.png"
+ },
+ "1f9d1-200d-1f9bc": {
+  "nom": "Person in motorized wheelchair",
+  "png": "assets/Person in motorized wheelchair/Default/3D/person_in_motorized_wheelchair_3d_default.png"
+ },
+ "1f9d1-200d-1f9bc-200d-27a1": {
+  "nom": "Person in motorized wheelchair facing right",
+  "png": "assets/Person in motorized wheelchair facing right/Default/3D/person_in_motorized_wheelchair_facing_right_3d_default.png"
+ },
+ "1f9d1-200d-1f9bd": {
+  "nom": "Person in manual wheelchair",
+  "png": "assets/Person in manual wheelchair/Default/3D/person_in_manual_wheelchair_3d_default.png"
+ },
+ "1f9d1-200d-1f9bd-200d-27a1": {
+  "nom": "Person in manual wheelchair facing right",
+  "png": "assets/Person in manual wheelchair facing right/Default/3D/person_in_manual_wheelchair_facing_right_3d_default.png"
+ },
+ "1f9d1-200d-2695": {
+  "nom": "Health worker",
+  "png": "assets/Health worker/Default/3D/health_worker_3d_default.png"
+ },
+ "1f9d1-200d-2696": {
+  "nom": "Judge",
+  "png": "assets/Judge/Default/3D/judge_3d_default.png"
+ },
+ "1f9d1-200d-2708": {
+  "nom": "Pilot",
+  "png": "assets/Pilot/Default/3D/pilot_3d_default.png"
+ },
+ "1f9d2": {
+  "nom": "Child",
+  "png": "assets/Child/Default/3D/child_3d_default.png"
+ },
+ "1f9d3": {
+  "nom": "Older person",
+  "png": "assets/Older person/Default/3D/older_person_3d_default.png"
+ },
+ "1f9d4": {
+  "nom": "Person beard",
+  "png": "assets/Person beard/Default/3D/person_beard_3d_default.png"
+ },
+ "1f9d4-200d-2640": {
+  "nom": "Woman beard",
+  "png": "assets/Woman beard/Default/3D/woman_beard_3d_default.png"
+ },
+ "1f9d4-200d-2642": {
+  "nom": "Man beard",
+  "png": "assets/Man beard/Default/3D/man_beard_3d_default.png"
+ },
+ "1f9d5": {
+  "nom": "Woman with headscarf",
+  "png": "assets/Woman with headscarf/Default/3D/woman_with_headscarf_3d_default.png"
+ },
+ "1f9d6": {
+  "nom": "Person in steamy room",
+  "png": "assets/Person in steamy room/Default/3D/person_in_steamy_room_3d_default.png"
+ },
+ "1f9d6-200d-2640": {
+  "nom": "Woman in steamy room",
+  "png": "assets/Woman in steamy room/Default/3D/woman_in_steamy_room_3d_default.png"
+ },
+ "1f9d6-200d-2642": {
+  "nom": "Man in steamy room",
+  "png": "assets/Man in steamy room/Default/3D/man_in_steamy_room_3d_default.png"
+ },
+ "1f9d7": {
+  "nom": "Person climbing",
+  "png": "assets/Person climbing/Default/3D/person_climbing_3d_default.png"
+ },
+ "1f9d7-200d-2640": {
+  "nom": "Woman climbing",
+  "png": "assets/Woman climbing/Default/3D/woman_climbing_3d_default.png"
+ },
+ "1f9d7-200d-2642": {
+  "nom": "Man climbing",
+  "png": "assets/Man climbing/Default/3D/man_climbing_3d_default.png"
+ },
+ "1f9d8": {
+  "nom": "Person in lotus position",
+  "png": "assets/Person in lotus position/Default/3D/person_in_lotus_position_3d_default.png"
+ },
+ "1f9d8-200d-2640": {
+  "nom": "Woman in lotus position",
+  "png": "assets/Woman in lotus position/Default/3D/woman_in_lotus_position_3d_default.png"
+ },
+ "1f9d8-200d-2642": {
+  "nom": "Man in lotus position",
+  "png": "assets/Man in lotus position/Default/3D/man_in_lotus_position_3d_default.png"
+ },
+ "1f9d9": {
+  "nom": "Person mage",
+  "png": "assets/Person mage/Default/3D/person_mage_3d_default.png"
+ },
+ "1f9d9-200d-2640": {
+  "nom": "Woman mage",
+  "png": "assets/Woman mage/Default/3D/woman_mage_3d_default.png"
+ },
+ "1f9d9-200d-2642": {
+  "nom": "Man mage",
+  "png": "assets/Man mage/Default/3D/man_mage_3d_default.png"
+ },
+ "1f9da": {
+  "nom": "Person fairy",
+  "png": "assets/Person fairy/Default/3D/person_fairy_3d_default.png"
+ },
+ "1f9da-200d-2640": {
+  "nom": "Woman fairy",
+  "png": "assets/Woman fairy/Default/3D/woman_fairy_3d_default.png"
+ },
+ "1f9da-200d-2642": {
+  "nom": "Man fairy",
+  "png": "assets/Man fairy/Default/3D/man_fairy_3d_default.png"
+ },
+ "1f9db": {
+  "nom": "Person vampire",
+  "png": "assets/Person vampire/Default/3D/person_vampire_3d_default.png"
+ },
+ "1f9db-200d-2640": {
+  "nom": "Woman vampire",
+  "png": "assets/Woman vampire/Default/3D/woman_vampire_3d_default.png"
+ },
+ "1f9db-200d-2642": {
+  "nom": "Man vampire",
+  "png": "assets/Man vampire/Default/3D/man_vampire_3d_default.png"
+ },
+ "1f9dc": {
+  "nom": "Person merpeople",
+  "png": "assets/Person merpeople/Default/3D/person_merpeople_3d_default.png"
+ },
+ "1f9dc-200d-2640": {
+  "nom": "Woman merpeople",
+  "png": "assets/Woman merpeople/Default/3D/woman_merpeople_3d_default.png"
+ },
+ "1f9dc-200d-2642": {
+  "nom": "Man merpeople",
+  "png": "assets/Man merpeople/Default/3D/man_merpeople_3d_default.png"
+ },
+ "1f9dd": {
+  "nom": "Person elf",
+  "png": "assets/Person elf/Default/3D/person_elf_3d_default.png"
+ },
+ "1f9dd-200d-2640": {
+  "nom": "Woman elf",
+  "png": "assets/Woman elf/Default/3D/woman_elf_3d_default.png"
+ },
+ "1f9dd-200d-2642": {
+  "nom": "Man elf",
+  "png": "assets/Man elf/Default/3D/man_elf_3d_default.png"
+ },
+ "1f9de": {
+  "nom": "Person genie",
+  "png": "assets/Person genie/3D/person_genie_3d.png"
+ },
+ "1f9de-200d-2640": {
+  "nom": "Woman genie",
+  "png": "assets/Woman genie/3D/woman_genie_3d.png"
+ },
+ "1f9de-200d-2642": {
+  "nom": "Man genie",
+  "png": "assets/Man genie/3D/man_genie_3d.png"
+ },
+ "1f9df": {
+  "nom": "Person zombie",
+  "png": "assets/Person zombie/3D/person_zombie_3d.png"
+ },
+ "1f9df-200d-2640": {
+  "nom": "Woman zombie",
+  "png": "assets/Woman zombie/3D/woman_zombie_3d.png"
+ },
+ "1f9df-200d-2642": {
+  "nom": "Man zombie",
+  "png": "assets/Man zombie/3D/man_zombie_3d.png"
+ },
+ "1f9e0": {
+  "nom": "Brain",
+  "png": "assets/Brain/3D/brain_3d.png"
+ },
+ "1f9e1": {
+  "nom": "Orange heart",
+  "png": "assets/Orange heart/3D/orange_heart_3d.png"
+ },
+ "1f9e2": {
+  "nom": "Billed cap",
+  "png": "assets/Billed cap/3D/billed_cap_3d.png"
+ },
+ "1f9e3": {
+  "nom": "Scarf",
+  "png": "assets/Scarf/3D/scarf_3d.png"
+ },
+ "1f9e4": {
+  "nom": "Gloves",
+  "png": "assets/Gloves/3D/gloves_3d.png"
+ },
+ "1f9e5": {
+  "nom": "Coat",
+  "png": "assets/Coat/3D/coat_3d.png"
+ },
+ "1f9e6": {
+  "nom": "Socks",
+  "png": "assets/Socks/3D/socks_3d.png"
+ },
+ "1f9e7": {
+  "nom": "Red envelope",
+  "png": "assets/Red envelope/3D/red_envelope_3d.png"
+ },
+ "1f9e8": {
+  "nom": "Firecracker",
+  "png": "assets/Firecracker/3D/firecracker_3d.png"
+ },
+ "1f9e9": {
+  "nom": "Puzzle piece",
+  "png": "assets/Puzzle piece/3D/puzzle_piece_3d.png"
+ },
+ "1f9ea": {
+  "nom": "Test tube",
+  "png": "assets/Test tube/3D/test_tube_3d.png"
+ },
+ "1f9eb": {
+  "nom": "Petri dish",
+  "png": "assets/Petri dish/3D/petri_dish_3d.png"
+ },
+ "1f9ec": {
+  "nom": "Dna",
+  "png": "assets/Dna/3D/dna_3d.png"
+ },
+ "1f9ed": {
+  "nom": "Compass",
+  "png": "assets/Compass/3D/compass_3d.png"
+ },
+ "1f9ee": {
+  "nom": "Abacus",
+  "png": "assets/Abacus/3D/abacus_3d.png"
+ },
+ "1f9ef": {
+  "nom": "Fire extinguisher",
+  "png": "assets/Fire extinguisher/3D/fire_extinguisher_3d.png"
+ },
+ "1f9f0": {
+  "nom": "Toolbox",
+  "png": "assets/Toolbox/3D/toolbox_3d.png"
+ },
+ "1f9f1": {
+  "nom": "Brick",
+  "png": "assets/Brick/3D/brick_3d.png"
+ },
+ "1f9f2": {
+  "nom": "Magnet",
+  "png": "assets/Magnet/3D/magnet_3d.png"
+ },
+ "1f9f3": {
+  "nom": "Luggage",
+  "png": "assets/Luggage/3D/luggage_3d.png"
+ },
+ "1f9f4": {
+  "nom": "Lotion bottle",
+  "png": "assets/Lotion bottle/3D/lotion_bottle_3d.png"
+ },
+ "1f9f5": {
+  "nom": "Thread",
+  "png": "assets/Thread/3D/thread_3d.png"
+ },
+ "1f9f6": {
+  "nom": "Yarn",
+  "png": "assets/Yarn/3D/yarn_3d.png"
+ },
+ "1f9f7": {
+  "nom": "Safety pin",
+  "png": "assets/Safety pin/3D/safety_pin_3d.png"
+ },
+ "1f9f8": {
+  "nom": "Teddy bear",
+  "png": "assets/Teddy bear/3D/teddy_bear_3d.png"
+ },
+ "1f9f9": {
+  "nom": "Broom",
+  "png": "assets/Broom/3D/broom_3d.png"
+ },
+ "1f9fa": {
+  "nom": "Basket",
+  "png": "assets/Basket/3D/basket_3d.png"
+ },
+ "1f9fb": {
+  "nom": "Roll of paper",
+  "png": "assets/Roll of paper/3D/roll_of_paper_3d.png"
+ },
+ "1f9fc": {
+  "nom": "Soap",
+  "png": "assets/Soap/3D/soap_3d.png"
+ },
+ "1f9fd": {
+  "nom": "Sponge",
+  "png": "assets/Sponge/3D/sponge_3d.png"
+ },
+ "1f9fe": {
+  "nom": "Receipt",
+  "png": "assets/Receipt/3D/receipt_3d.png"
+ },
+ "1f9ff": {
+  "nom": "Nazar amulet",
+  "png": "assets/Nazar amulet/3D/nazar_amulet_3d.png"
+ },
+ "1fa70": {
+  "nom": "Ballet shoes",
+  "png": "assets/Ballet shoes/3D/ballet_shoes_3d.png"
+ },
+ "1fa71": {
+  "nom": "One-piece swimsuit",
+  "png": "assets/One-piece swimsuit/3D/one-piece_swimsuit_3d.png"
+ },
+ "1fa72": {
+  "nom": "Briefs",
+  "png": "assets/Briefs/3D/briefs_3d.png"
+ },
+ "1fa73": {
+  "nom": "Shorts",
+  "png": "assets/Shorts/3D/shorts_3d.png"
+ },
+ "1fa74": {
+  "nom": "Thong sandal",
+  "png": "assets/Thong sandal/3D/thong_sandal_3d.png"
+ },
+ "1fa75": {
+  "nom": "Light blue heart",
+  "png": "assets/Light blue heart/3D/light_blue_heart_3d.png"
+ },
+ "1fa76": {
+  "nom": "Grey heart",
+  "png": "assets/Grey heart/3D/grey_heart_3d.png"
+ },
+ "1fa77": {
+  "nom": "Pink heart",
+  "png": "assets/Pink heart/3D/pink_heart_3d.png"
+ },
+ "1fa78": {
+  "nom": "Drop of blood",
+  "png": "assets/Drop of blood/3D/drop_of_blood_3d.png"
+ },
+ "1fa79": {
+  "nom": "Adhesive bandage",
+  "png": "assets/Adhesive bandage/3D/adhesive_bandage_3d.png"
+ },
+ "1fa7a": {
+  "nom": "Stethoscope",
+  "png": "assets/Stethoscope/3D/stethoscope_3d.png"
+ },
+ "1fa7b": {
+  "nom": "X-ray",
+  "png": "assets/X-ray/3D/x-ray_3d.png"
+ },
+ "1fa7c": {
+  "nom": "Crutch",
+  "png": "assets/Crutch/3D/crutch_3d.png"
+ },
+ "1fa80": {
+  "nom": "Yo-yo",
+  "png": "assets/Yo-yo/3D/yo-yo_3d.png"
+ },
+ "1fa81": {
+  "nom": "Kite",
+  "png": "assets/Kite/3D/kite_3d.png"
+ },
+ "1fa82": {
+  "nom": "Parachute",
+  "png": "assets/Parachute/3D/parachute_3d.png"
+ },
+ "1fa83": {
+  "nom": "Boomerang",
+  "png": "assets/Boomerang/3D/boomerang_3d.png"
+ },
+ "1fa84": {
+  "nom": "Magic wand",
+  "png": "assets/Magic wand/3D/magic_wand_3d.png"
+ },
+ "1fa85": {
+  "nom": "Piñata",
+  "png": "assets/Piñata/3D/piñata_3d.png"
+ },
+ "1fa86": {
+  "nom": "Nesting dolls",
+  "png": "assets/Nesting dolls/3D/nesting_dolls_3d.png"
+ },
+ "1fa87": {
+  "nom": "Maracas",
+  "png": "assets/Maracas/3D/maracas_3d.png"
+ },
+ "1fa88": {
+  "nom": "Flute",
+  "png": "assets/Flute/3D/flute_3d.png"
+ },
+ "1fa90": {
+  "nom": "Ringed planet",
+  "png": "assets/Ringed planet/3D/ringed_planet_3d.png"
+ },
+ "1fa91": {
+  "nom": "Chair",
+  "png": "assets/Chair/3D/chair_3d.png"
+ },
+ "1fa92": {
+  "nom": "Razor",
+  "png": "assets/Razor/3D/razor_3d.png"
+ },
+ "1fa93": {
+  "nom": "Axe",
+  "png": "assets/Axe/3D/axe_3d.png"
+ },
+ "1fa94": {
+  "nom": "Diya lamp",
+  "png": "assets/Diya lamp/3D/diya_lamp_3d.png"
+ },
+ "1fa95": {
+  "nom": "Banjo",
+  "png": "assets/Banjo/3D/banjo_3d.png"
+ },
+ "1fa96": {
+  "nom": "Military helmet",
+  "png": "assets/Military helmet/3D/military_helmet_3d.png"
+ },
+ "1fa97": {
+  "nom": "Accordion",
+  "png": "assets/Accordion/3D/accordion_3d.png"
+ },
+ "1fa98": {
+  "nom": "Long drum",
+  "png": "assets/Long drum/3D/long_drum_3d.png"
+ },
+ "1fa99": {
+  "nom": "Coin",
+  "png": "assets/Coin/3D/coin_3d.png"
+ },
+ "1fa9a": {
+  "nom": "Carpentry saw",
+  "png": "assets/Carpentry saw/3D/carpentry_saw_3d.png"
+ },
+ "1fa9b": {
+  "nom": "Screwdriver",
+  "png": "assets/Screwdriver/3D/screwdriver_3d.png"
+ },
+ "1fa9c": {
+  "nom": "Ladder",
+  "png": "assets/Ladder/3D/ladder_3d.png"
+ },
+ "1fa9d": {
+  "nom": "Hook",
+  "png": "assets/Hook/3D/hook_3d.png"
+ },
+ "1fa9e": {
+  "nom": "Mirror",
+  "png": "assets/Mirror/3D/mirror_3d.png"
+ },
+ "1fa9f": {
+  "nom": "Window",
+  "png": "assets/Window/3D/window_3d.png"
+ },
+ "1faa0": {
+  "nom": "Plunger",
+  "png": "assets/Plunger/3D/plunger_3d.png"
+ },
+ "1faa1": {
+  "nom": "Sewing needle",
+  "png": "assets/Sewing needle/3D/sewing_needle_3d.png"
+ },
+ "1faa2": {
+  "nom": "Knot",
+  "png": "assets/Knot/3D/knot_3d.png"
+ },
+ "1faa3": {
+  "nom": "Bucket",
+  "png": "assets/Bucket/3D/bucket_3d.png"
+ },
+ "1faa4": {
+  "nom": "Mouse trap",
+  "png": "assets/Mouse trap/3D/mouse_trap_3d.png"
+ },
+ "1faa5": {
+  "nom": "Toothbrush",
+  "png": "assets/Toothbrush/3D/toothbrush_3d.png"
+ },
+ "1faa6": {
+  "nom": "Headstone",
+  "png": "assets/Headstone/3D/headstone_3d.png"
+ },
+ "1faa7": {
+  "nom": "Placard",
+  "png": "assets/Placard/3D/placard_3d.png"
+ },
+ "1faa8": {
+  "nom": "Rock",
+  "png": "assets/Rock/3D/rock_3d.png"
+ },
+ "1faa9": {
+  "nom": "Mirror ball",
+  "png": "assets/Mirror ball/3D/mirror_ball_3d.png"
+ },
+ "1faaa": {
+  "nom": "Identification card",
+  "png": "assets/Identification card/3D/identification_card_3d.png"
+ },
+ "1faab": {
+  "nom": "Low battery",
+  "png": "assets/Low battery/3D/low_battery_3d.png"
+ },
+ "1faac": {
+  "nom": "Hamsa",
+  "png": "assets/Hamsa/3D/hamsa_3d.png"
+ },
+ "1faad": {
+  "nom": "Folding hand fan",
+  "png": "assets/Folding hand fan/3D/folding_hand_fan_3d.png"
+ },
+ "1faae": {
+  "nom": "Hair pick",
+  "png": "assets/Hair pick/3D/hair_pick_3d.png"
+ },
+ "1faaf": {
+  "nom": "Khanda",
+  "png": "assets/Khanda/3D/khanda_3d.png"
+ },
+ "1fab0": {
+  "nom": "Fly",
+  "png": "assets/Fly/3D/fly_3d.png"
+ },
+ "1fab1": {
+  "nom": "Worm",
+  "png": "assets/Worm/3D/worm_3d.png"
+ },
+ "1fab2": {
+  "nom": "Beetle",
+  "png": "assets/Beetle/3D/beetle_3d.png"
+ },
+ "1fab3": {
+  "nom": "Cockroach",
+  "png": "assets/Cockroach/3D/cockroach_3d.png"
+ },
+ "1fab4": {
+  "nom": "Potted plant",
+  "png": "assets/Potted plant/3D/potted_plant_3d.png"
+ },
+ "1fab5": {
+  "nom": "Wood",
+  "png": "assets/Wood/3D/wood_3d.png"
+ },
+ "1fab6": {
+  "nom": "Feather",
+  "png": "assets/Feather/3D/feather_3d.png"
+ },
+ "1fab7": {
+  "nom": "Lotus",
+  "png": "assets/Lotus/3D/lotus_3d.png"
+ },
+ "1fab8": {
+  "nom": "Coral",
+  "png": "assets/Coral/3D/coral_3d.png"
+ },
+ "1fab9": {
+  "nom": "Empty nest",
+  "png": "assets/Empty nest/3D/empty_nest_3d.png"
+ },
+ "1faba": {
+  "nom": "Nest with eggs",
+  "png": "assets/Nest with eggs/3D/nest_with_eggs_3d.png"
+ },
+ "1fabb": {
+  "nom": "Hyacinth",
+  "png": "assets/Hyacinth/3D/hyacinth_3d.png"
+ },
+ "1fabc": {
+  "nom": "Jellyfish",
+  "png": "assets/Jellyfish/3D/jellyfish_3d.png"
+ },
+ "1fabd": {
+  "nom": "Wing",
+  "png": "assets/Wing/3D/wing_3d.png"
+ },
+ "1fabf": {
+  "nom": "Goose",
+  "png": "assets/Goose/3D/goose_3d.png"
+ },
+ "1fac0": {
+  "nom": "Anatomical heart",
+  "png": "assets/Anatomical heart/3D/anatomical_heart_3d.png"
+ },
+ "1fac1": {
+  "nom": "Lungs",
+  "png": "assets/Lungs/3D/lungs_3d.png"
+ },
+ "1fac2": {
+  "nom": "People hugging",
+  "png": "assets/People hugging/3D/people_hugging_3d.png"
+ },
+ "1fac3": {
+  "nom": "Pregnant man",
+  "png": "assets/Pregnant man/Default/3D/pregnant_man_3d_default.png"
+ },
+ "1fac4": {
+  "nom": "Pregnant person",
+  "png": "assets/Pregnant person/Default/3D/pregnant_person_3d_default.png"
+ },
+ "1fac5": {
+  "nom": "Person with crown",
+  "png": "assets/Person with crown/Default/3D/person_with_crown_3d_default.png"
+ },
+ "1face": {
+  "nom": "Moose",
+  "png": "assets/Moose/3D/moose_3d.png"
+ },
+ "1facf": {
+  "nom": "Donkey",
+  "png": "assets/Donkey/3D/donkey_3d.png"
+ },
+ "1fad0": {
+  "nom": "Blueberries",
+  "png": "assets/Blueberries/3D/blueberries_3d.png"
+ },
+ "1fad1": {
+  "nom": "Bell pepper",
+  "png": "assets/Bell pepper/3D/bell_pepper_3d.png"
+ },
+ "1fad2": {
+  "nom": "Olive",
+  "png": "assets/Olive/3D/olive_3d.png"
+ },
+ "1fad3": {
+  "nom": "Flatbread",
+  "png": "assets/Flatbread/3D/flatbread_3d.png"
+ },
+ "1fad4": {
+  "nom": "Tamale",
+  "png": "assets/Tamale/3D/tamale_3d.png"
+ },
+ "1fad5": {
+  "nom": "Fondue",
+  "png": "assets/Fondue/3D/fondue_3d.png"
+ },
+ "1fad6": {
+  "nom": "Teapot",
+  "png": "assets/Teapot/3D/teapot_3d.png"
+ },
+ "1fad7": {
+  "nom": "Pouring liquid",
+  "png": "assets/Pouring liquid/3D/pouring_liquid_3d.png"
+ },
+ "1fad8": {
+  "nom": "Beans",
+  "png": "assets/Beans/3D/beans_3d.png"
+ },
+ "1fad9": {
+  "nom": "Jar",
+  "png": "assets/Jar/3D/jar_3d.png"
+ },
+ "1fada": {
+  "nom": "Ginger root",
+  "png": "assets/Ginger root/3D/ginger_root_3d.png"
+ },
+ "1fadb": {
+  "nom": "Pea pod",
+  "png": "assets/Pea pod/3D/pea_pod_3d.png"
+ },
+ "1fae0": {
+  "nom": "Melting face",
+  "png": "assets/Melting face/3D/melting_face_3d.png"
+ },
+ "1fae1": {
+  "nom": "Saluting face",
+  "png": "assets/Saluting face/3D/saluting_face_3d.png"
+ },
+ "1fae2": {
+  "nom": "Face with open eyes and hand over mouth",
+  "png": "assets/Face with open eyes and hand over mouth/3D/face_with_open_eyes_and_hand_over_mouth_3d.png"
+ },
+ "1fae3": {
+  "nom": "Face with peeking eye",
+  "png": "assets/Face with peeking eye/3D/face_with_peeking_eye_3d.png"
+ },
+ "1fae4": {
+  "nom": "Face with diagonal mouth",
+  "png": "assets/Face with diagonal mouth/3D/face_with_diagonal_mouth_3d.png"
+ },
+ "1fae5": {
+  "nom": "Dotted line face",
+  "png": "assets/Dotted line face/3D/dotted_line_face_3d.png"
+ },
+ "1fae6": {
+  "nom": "Biting lip",
+  "png": "assets/Biting lip/3D/biting_lip_3d.png"
+ },
+ "1fae7": {
+  "nom": "Bubbles",
+  "png": "assets/Bubbles/3D/bubbles_3d.png"
+ },
+ "1fae8": {
+  "nom": "Shaking face",
+  "png": "assets/Shaking face/3D/shaking_face_3d.png"
+ },
+ "1faf0": {
+  "nom": "Hand with index finger and thumb crossed",
+  "png": "assets/Hand with index finger and thumb crossed/Default/3D/hand_with_index_finger_and_thumb_crossed_3d_default.png"
+ },
+ "1faf1": {
+  "nom": "Rightwards hand",
+  "png": "assets/Rightwards hand/Default/3D/rightwards_hand_3d_default.png"
+ },
+ "1faf2": {
+  "nom": "Leftwards hand",
+  "png": "assets/Leftwards hand/Default/3D/leftwards_hand_3d_default.png"
+ },
+ "1faf3": {
+  "nom": "Palm down hand",
+  "png": "assets/Palm down hand/Default/3D/palm_down_hand_3d_default.png"
+ },
+ "1faf4": {
+  "nom": "Palm up hand",
+  "png": "assets/Palm up hand/Default/3D/palm_up_hand_3d_default.png"
+ },
+ "1faf5": {
+  "nom": "Index pointing at the viewer",
+  "png": "assets/Index pointing at the viewer/Default/3D/index_pointing_at_the_viewer_3d_default.png"
+ },
+ "1faf6": {
+  "nom": "Heart hands",
+  "png": "assets/Heart hands/Default/3D/heart_hands_3d_default.png"
+ },
+ "1faf7": {
+  "nom": "Leftwards pushing hand",
+  "png": "assets/Leftwards pushing hand/Default/3D/leftwards_pushing_hand_3d_default.png"
+ },
+ "1faf8": {
+  "nom": "Rightwards pushing hand",
+  "png": "assets/Rightwards pushing hand/Default/3D/rightwards_pushing_hand_3d_default.png"
+ },
+ "203c": {
+  "nom": "Double exclamation mark",
+  "png": "assets/Double exclamation mark/3D/double_exclamation_mark_3d.png"
+ },
+ "21a9": {
+  "nom": "Right arrow curving left",
+  "png": "assets/Right arrow curving left/3D/right_arrow_curving_left_3d.png"
+ },
+ "21aa": {
+  "nom": "Left arrow curving right",
+  "png": "assets/Left arrow curving right/3D/left_arrow_curving_right_3d.png"
+ },
+ "23-20e3": {
+  "nom": "Keycap hashtag",
+  "png": "assets/Keycap hashtag/3D/keycap_hashtag_3d.png"
+ },
+ "231a": {
+  "nom": "Watch",
+  "png": "assets/Watch/3D/watch_3d.png"
+ },
+ "231b": {
+  "nom": "Hourglass done",
+  "png": "assets/Hourglass done/3D/hourglass_done_3d.png"
+ },
+ "23cf": {
+  "nom": "Eject button",
+  "png": "assets/Eject button/3D/eject_button_3d.png"
+ },
+ "23e9": {
+  "nom": "Fast-forward button",
+  "png": "assets/Fast-forward button/3D/fast-forward_button_3d.png"
+ },
+ "23ea": {
+  "nom": "Fast reverse button",
+  "png": "assets/Fast reverse button/3D/fast_reverse_button_3d.png"
+ },
+ "23eb": {
+  "nom": "Fast up button",
+  "png": "assets/Fast up button/3D/fast_up_button_3d.png"
+ },
+ "23ec": {
+  "nom": "Fast down button",
+  "png": "assets/Fast down button/3D/fast_down_button_3d.png"
+ },
+ "23ed": {
+  "nom": "Next track button",
+  "png": "assets/Next track button/3D/next_track_button_3d.png"
+ },
+ "23ee": {
+  "nom": "Last track button",
+  "png": "assets/Last track button/3D/last_track_button_3d.png"
+ },
+ "23ef": {
+  "nom": "Play or pause button",
+  "png": "assets/Play or pause button/3D/play_or_pause_button_3d.png"
+ },
+ "23f0": {
+  "nom": "Alarm clock",
+  "png": "assets/Alarm clock/3D/alarm_clock_3d.png"
+ },
+ "23f1": {
+  "nom": "Stopwatch",
+  "png": "assets/Stopwatch/3D/stopwatch_3d.png"
+ },
+ "23f2": {
+  "nom": "Timer clock",
+  "png": "assets/Timer clock/3D/timer_clock_3d.png"
+ },
+ "23f3": {
+  "nom": "Hourglass not done",
+  "png": "assets/Hourglass not done/3D/hourglass_not_done_3d.png"
+ },
+ "23f8": {
+  "nom": "Pause button",
+  "png": "assets/Pause button/3D/pause_button_3d.png"
+ },
+ "23f9": {
+  "nom": "Stop button",
+  "png": "assets/Stop button/3D/stop_button_3d.png"
+ },
+ "23fa": {
+  "nom": "Record button",
+  "png": "assets/Record button/3D/record_button_3d.png"
+ },
+ "24c2": {
+  "nom": "Circled m",
+  "png": "assets/Circled m/3D/circled_m_3d.png"
+ },
+ "25aa": {
+  "nom": "Black small square",
+  "png": "assets/Black small square/3D/black_small_square_3d.png"
+ },
+ "25ab": {
+  "nom": "White small square",
+  "png": "assets/White small square/3D/white_small_square_3d.png"
+ },
+ "25b6": {
+  "nom": "Play button",
+  "png": "assets/Play button/3D/play_button_3d.png"
+ },
+ "25c0": {
+  "nom": "Reverse button",
+  "png": "assets/Reverse button/3D/reverse_button_3d.png"
+ },
+ "25fb": {
+  "nom": "White medium square",
+  "png": "assets/White medium square/3D/white_medium_square_3d.png"
+ },
+ "25fc": {
+  "nom": "Black medium square",
+  "png": "assets/Black medium square/3D/black_medium_square_3d.png"
+ },
+ "25fd": {
+  "nom": "White medium-small square",
+  "png": "assets/White medium-small square/3D/white_medium-small_square_3d.png"
+ },
+ "25fe": {
+  "nom": "Black medium-small square",
+  "png": "assets/Black medium-small square/3D/black_medium-small_square_3d.png"
+ },
+ "260e": {
+  "nom": "Telephone",
+  "png": "assets/Telephone/3D/telephone_3d.png"
+ },
+ "261d": {
+  "nom": "Index pointing up",
+  "png": "assets/Index pointing up/Default/3D/index_pointing_up_3d_default.png"
+ },
+ "262a": {
+  "nom": "Star and crescent",
+  "png": "assets/Star and crescent/3D/star_and_crescent_3d.png"
+ },
+ "262e": {
+  "nom": "Peace symbol",
+  "png": "assets/Peace symbol/3D/peace_symbol_3d.png"
+ },
+ "262f": {
+  "nom": "Yin yang",
+  "png": "assets/Yin yang/3D/yin_yang_3d.png"
+ },
+ "263a": {
+  "nom": "Smiling face",
+  "png": "assets/Smiling face/3D/smiling_face_3d.png"
+ },
+ "264a": {
+  "nom": "Gemini",
+  "png": "assets/Gemini/3D/gemini_3d.png"
+ },
+ "264b": {
+  "nom": "Cancer",
+  "png": "assets/Cancer/3D/cancer_3d.png"
+ },
+ "264c": {
+  "nom": "Leo",
+  "png": "assets/Leo/3D/leo_3d.png"
+ },
+ "264d": {
+  "nom": "Virgo",
+  "png": "assets/Virgo/3D/virgo_3d.png"
+ },
+ "264e": {
+  "nom": "Libra",
+  "png": "assets/Libra/3D/libra_3d.png"
+ },
+ "264f": {
+  "nom": "Scorpio",
+  "png": "assets/Scorpio/3D/scorpio_3d.png"
+ },
+ "265f": {
+  "nom": "Chess pawn",
+  "png": "assets/Chess pawn/3D/chess_pawn_3d.png"
+ },
+ "267b": {
+  "nom": "Recycling symbol",
+  "png": "assets/Recycling symbol/3D/recycling_symbol_3d.png"
+ },
+ "267e": {
+  "nom": "Infinity",
+  "png": "assets/Infinity/3D/infinity_3d.png"
+ },
+ "267f": {
+  "nom": "Wheelchair symbol",
+  "png": "assets/Wheelchair symbol/3D/wheelchair_symbol_3d.png"
+ },
+ "269b": {
+  "nom": "Atom symbol",
+  "png": "assets/Atom symbol/3D/atom_symbol_3d.png"
+ },
+ "269c": {
+  "nom": "Fleur-de-lis",
+  "png": "assets/Fleur-de-lis/3D/fleur-de-lis_3d.png"
+ },
+ "26a0": {
+  "nom": "Warning",
+  "png": "assets/Warning/3D/warning_3d.png"
+ },
+ "26a1": {
+  "nom": "High voltage",
+  "png": "assets/High voltage/3D/high_voltage_3d.png"
+ },
+ "26a7": {
+  "nom": "Transgender symbol",
+  "png": "assets/Transgender symbol/3D/transgender_symbol_3d.png"
+ },
+ "26aa": {
+  "nom": "White circle",
+  "png": "assets/White circle/3D/white_circle_3d.png"
+ },
+ "26ab": {
+  "nom": "Black circle",
+  "png": "assets/Black circle/3D/black_circle_3d.png"
+ },
+ "26b0": {
+  "nom": "Coffin",
+  "png": "assets/Coffin/3D/coffin_3d.png"
+ },
+ "26b1": {
+  "nom": "Funeral urn",
+  "png": "assets/Funeral urn/3D/funeral_urn_3d.png"
+ },
+ "26bd": {
+  "nom": "Soccer ball",
+  "png": "assets/Soccer ball/3D/soccer_ball_3d.png"
+ },
+ "26be": {
+  "nom": "Baseball",
+  "png": "assets/Baseball/3D/baseball_3d.png"
+ },
+ "26c4": {
+  "nom": "Snowman without snow",
+  "png": "assets/Snowman without snow/3D/snowman_without_snow_3d.png"
+ },
+ "26c5": {
+  "nom": "Sun behind cloud",
+  "png": "assets/Sun behind cloud/3D/sun_behind_cloud_3d.png"
+ },
+ "26c8": {
+  "nom": "Cloud with lightning and rain",
+  "png": "assets/Cloud with lightning and rain/3D/cloud_with_lightning_and_rain_3d.png"
+ },
+ "26ce": {
+  "nom": "Ophiuchus",
+  "png": "assets/Ophiuchus/3D/ophiuchus_3d.png"
+ },
+ "26cf": {
+  "nom": "Pick",
+  "png": "assets/Pick/3D/pick_3d.png"
+ },
+ "26d1": {
+  "nom": "Rescue workers helmet",
+  "png": "assets/Rescue workers helmet/3D/rescue_workers_helmet_3d.png"
+ },
+ "26d3": {
+  "nom": "Chains",
+  "png": "assets/Chains/3D/chains_3d.png"
+ },
+ "26d3-200d-1f4a5": {
+  "nom": "Broken chain",
+  "png": "assets/Broken chain/3D/broken_chain_3d.png"
+ },
+ "26d4": {
+  "nom": "No entry",
+  "png": "assets/No entry/3D/no_entry_3d.png"
+ },
+ "26e9": {
+  "nom": "Shinto shrine",
+  "png": "assets/Shinto shrine/3D/shinto_shrine_3d.png"
+ },
+ "26ea": {
+  "nom": "Church",
+  "png": "assets/Church/3D/church_3d.png"
+ },
+ "26f0": {
+  "nom": "Mountain",
+  "png": "assets/Mountain/3D/mountain_3d.png"
+ },
+ "26f1": {
+  "nom": "Umbrella on ground",
+  "png": "assets/Umbrella on ground/3D/umbrella_on_ground_3d.png"
+ },
+ "26f2": {
+  "nom": "Fountain",
+  "png": "assets/Fountain/3D/fountain_3d.png"
+ },
+ "26f3": {
+  "nom": "Flag in hole",
+  "png": "assets/Flag in hole/3D/flag_in_hole_3d.png"
+ },
+ "26f4": {
+  "nom": "Ferry",
+  "png": "assets/Ferry/3D/ferry_3d.png"
+ },
+ "26f5": {
+  "nom": "Sailboat",
+  "png": "assets/Sailboat/3D/sailboat_3d.png"
+ },
+ "26f7": {
+  "nom": "Skier",
+  "png": "assets/Skier/3D/skier_3d.png"
+ },
+ "26f8": {
+  "nom": "Ice skate",
+  "png": "assets/Ice skate/3D/ice_skate_3d.png"
+ },
+ "26f9": {
+  "nom": "Person bouncing ball",
+  "png": "assets/Person bouncing ball/Default/3D/person_bouncing_ball_3d_default.png"
+ },
+ "26f9-200d-2640": {
+  "nom": "Woman bouncing ball",
+  "png": "assets/Woman bouncing ball/Default/3D/woman_bouncing_ball_3d_default.png"
+ },
+ "26f9-200d-2642": {
+  "nom": "Man bouncing ball",
+  "png": "assets/Man bouncing ball/Default/3D/man_bouncing_ball_3d_default.png"
+ },
+ "26fa": {
+  "nom": "Tent",
+  "png": "assets/Tent/3D/tent_3d.png"
+ },
+ "26fd": {
+  "nom": "Fuel pump",
+  "png": "assets/Fuel pump/3D/fuel_pump_3d.png"
+ },
+ "270a": {
+  "nom": "Raised fist",
+  "png": "assets/Raised fist/Default/3D/raised_fist_3d_default.png"
+ },
+ "270b": {
+  "nom": "Raised hand",
+  "png": "assets/Raised hand/Default/3D/raised_hand_3d_default.png"
+ },
+ "270c": {
+  "nom": "Victory hand",
+  "png": "assets/Victory hand/Default/3D/victory_hand_3d_default.png"
+ },
+ "270d": {
+  "nom": "Writing hand",
+  "png": "assets/Writing hand/Default/3D/writing_hand_3d_default.png"
+ },
+ "270f": {
+  "nom": "Pencil",
+  "png": "assets/Pencil/3D/pencil_3d.png"
+ },
+ "271d": {
+  "nom": "Latin cross",
+  "png": "assets/Latin cross/3D/latin_cross_3d.png"
+ },
+ "274c": {
+  "nom": "Cross mark",
+  "png": "assets/Cross mark/3D/cross_mark_3d.png"
+ },
+ "274e": {
+  "nom": "Cross mark button",
+  "png": "assets/Cross mark button/3D/cross_mark_button_3d.png"
+ },
+ "2764-200d-1f525": {
+  "nom": "Heart on fire",
+  "png": "assets/Heart on fire/3D/heart_on_fire_3d.png"
+ },
+ "2764-200d-1fa79": {
+  "nom": "Mending heart",
+  "png": "assets/Mending heart/3D/mending_heart_3d.png"
+ },
+ "27a1": {
+  "nom": "Right arrow",
+  "png": "assets/Right arrow/3D/right_arrow_3d.png"
+ },
+ "27b0": {
+  "nom": "Curly loop",
+  "png": "assets/Curly loop/3D/curly_loop_3d.png"
+ },
+ "27bf": {
+  "nom": "Double curly loop",
+  "png": "assets/Double curly loop/3D/double_curly_loop_3d.png"
+ },
+ "2a-20e3": {
+  "nom": "Keycap asterisk",
+  "png": "assets/Keycap asterisk/3D/keycap_asterisk_3d.png"
+ },
+ "2b05": {
+  "nom": "Left arrow",
+  "png": "assets/Left arrow/3D/left_arrow_3d.png"
+ },
+ "2b06": {
+  "nom": "Up arrow",
+  "png": "assets/Up arrow/3D/up_arrow_3d.png"
+ },
+ "2b07": {
+  "nom": "Down arrow",
+  "png": "assets/Down arrow/3D/down_arrow_3d.png"
+ },
+ "2b1b": {
+  "nom": "Black large square",
+  "png": "assets/Black large square/3D/black_large_square_3d.png"
+ },
+ "2b1c": {
+  "nom": "White large square",
+  "png": "assets/White large square/3D/white_large_square_3d.png"
+ },
+ "2b50": {
+  "nom": "Star",
+  "png": "assets/Star/3D/star_3d.png"
+ },
+ "2b55": {
+  "nom": "Hollow red circle",
+  "png": "assets/Hollow red circle/3D/hollow_red_circle_3d.png"
+ },
+ "30-20e3": {
+  "nom": "Keycap 0",
+  "png": "assets/Keycap 0/3D/keycap_0_3d.png"
+ },
+ "303d": {
+  "nom": "Part alternation mark",
+  "png": "assets/Part alternation mark/3D/part_alternation_mark_3d.png"
+ },
+ "31-20e3": {
+  "nom": "Keycap 1",
+  "png": "assets/Keycap 1/3D/keycap_1_3d.png"
+ },
+ "32-20e3": {
+  "nom": "Keycap 2",
+  "png": "assets/Keycap 2/3D/keycap_2_3d.png"
+ },
+ "33-20e3": {
+  "nom": "Keycap 3",
+  "png": "assets/Keycap 3/3D/keycap_3_3d.png"
+ },
+ "34-20e3": {
+  "nom": "Keycap 4",
+  "png": "assets/Keycap 4/3D/keycap_4_3d.png"
+ },
+ "35-20e3": {
+  "nom": "Keycap 5",
+  "png": "assets/Keycap 5/3D/keycap_5_3d.png"
+ },
+ "36-20e3": {
+  "nom": "Keycap 6",
+  "png": "assets/Keycap 6/3D/keycap_6_3d.png"
+ },
+ "37-20e3": {
+  "nom": "Keycap 7",
+  "png": "assets/Keycap 7/3D/keycap_7_3d.png"
+ },
+ "38-20e3": {
+  "nom": "Keycap 8",
+  "png": "assets/Keycap 8/3D/keycap_8_3d.png"
+ },
+ "39-20e3": {
+  "nom": "Keycap 9",
+  "png": "assets/Keycap 9/3D/keycap_9_3d.png"
+ },
+ "a9": {
+  "nom": "Copyright",
+  "png": "assets/Copyright/3D/copyright_3d.png"
+ },
+ "ae": {
+  "nom": "Registered",
+  "png": "assets/Registered/3D/registered_3d.png"
+ }
+}

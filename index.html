@@ -1,0 +1,199 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jolis mots</title>
+  <meta name="description" content="Apprendre à reconnaître les lettres et à les taper au clavier.">
+  <meta name="theme-color" content="#e6e2f3">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/images/lapin.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preload" href="assets/fonts/Andika-Bold.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<!-- Les attributs data-theme, data-casse et data-muet sont posés par reglages.js -->
+<body>
+
+  <!-- ===================== Écran d'accueil : choix du thème =====================
+       Les cartes sont créées par app.js à partir de js/words.js.
+       Le clic sur une carte sert aussi à autoriser le son dans le navigateur. -->
+  <section id="ecran-accueil" class="ecran ecran-accueil">
+    <h1 class="titre">Jolis mots</h1>
+    <div id="cartes-themes" class="cartes-themes"></div>
+  </section>
+
+  <!-- ===================== Écran de jeu ===================== -->
+  <main id="ecran-jeu" class="ecran ecran-jeu" hidden>
+
+    <!-- Progression de la série : une étoile par mot -->
+    <div id="etoiles" class="etoiles" aria-label="Progression"></div>
+
+    <!-- Illustration du mot (image Fluent Emoji, ou emoji système en secours) -->
+    <div id="illustration" class="illustration" aria-hidden="true"></div>
+
+    <!-- Les deux rangées de cases, alignées colonne par colonne -->
+    <div id="lignes" class="lignes">
+      <div id="ligne-modele" class="ligne"></div>
+      <div id="ligne-reponse" class="ligne" aria-live="polite"></div>
+    </div>
+
+    <!-- « Mot suivant » : la place est toujours réservée (rien ne bouge
+         quand il apparaît). L'anneau se remplit avant le passage automatique.
+         Entrée ou Espace marchent aussi. -->
+    <div id="zone-suivant" class="zone-suivant">
+      <button id="btn-suivant" class="bouton-gros bouton-suivant" type="button" aria-label="Mot suivant" tabindex="-1">
+        <svg class="anneau" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="22"/></svg>
+        <svg class="fleche" viewBox="0 0 24 24" aria-hidden="true"><path class="trait" d="M5 12h13M12.5 6l6 6-6 6"/></svg>
+      </button>
+    </div>
+  </main>
+
+  <!-- ===================== Le lapin qui félicite ===================== -->
+  <div id="lapin" class="lapin-zone" hidden aria-hidden="true">
+    <div class="bulle">Bravo&nbsp;!</div>
+    <svg class="lapin" viewBox="0 0 200 230">
+      <!-- Oreilles (derrière la tête) -->
+      <g class="oreille oreille-g">
+        <ellipse cx="70" cy="58" rx="21" ry="52" fill="#f7f2fc" transform="rotate(-12 70 58)"/>
+        <ellipse cx="70" cy="64" rx="10" ry="37" fill="#ffc6d6" transform="rotate(-12 70 64)"/>
+      </g>
+      <g class="oreille oreille-d">
+        <ellipse cx="130" cy="58" rx="21" ry="52" fill="#f7f2fc" transform="rotate(12 130 58)"/>
+        <ellipse cx="130" cy="64" rx="10" ry="37" fill="#ffc6d6" transform="rotate(12 130 64)"/>
+      </g>
+      <!-- Corps et ventre (coupés par le bas : le lapin sort du bord) -->
+      <ellipse cx="100" cy="222" rx="64" ry="46" fill="#ece3f6"/>
+      <ellipse cx="100" cy="230" rx="36" ry="32" fill="#ffffff"/>
+      <!-- Tête -->
+      <ellipse cx="100" cy="134" rx="70" ry="59" fill="#f7f2fc"/>
+      <!-- Joues -->
+      <ellipse cx="60" cy="153" rx="13" ry="8" fill="#ffb3c7" opacity="0.75"/>
+      <ellipse cx="140" cy="153" rx="13" ry="8" fill="#ffb3c7" opacity="0.75"/>
+      <!-- Yeux (clignent) -->
+      <g class="yeux">
+        <ellipse cx="76" cy="128" rx="8.5" ry="10.5" fill="#3d3a4b"/>
+        <ellipse cx="124" cy="128" rx="8.5" ry="10.5" fill="#3d3a4b"/>
+        <circle cx="79" cy="124" r="3.2" fill="#ffffff"/>
+        <circle cx="127" cy="124" r="3.2" fill="#ffffff"/>
+      </g>
+      <!-- Nez -->
+      <ellipse cx="100" cy="144" rx="6.5" ry="4.5" fill="#ff8fab"/>
+      <!-- Bouche fermée, puis grand sourire -->
+      <path class="bouche-fermee" d="M100 149v4M90 154q5 6 10 0q5 6 10 0" fill="none" stroke="#3d3a4b" stroke-width="3" stroke-linecap="round"/>
+      <g class="bouche-ouverte">
+        <path d="M85 152q15 26 30 0z" fill="#7a3a55" stroke="#3d3a4b" stroke-width="3" stroke-linejoin="round"/>
+        <ellipse cx="100" cy="163" rx="7.5" ry="4.5" fill="#ff8fab"/>
+      </g>
+      <!-- Pattes -->
+      <ellipse cx="70" cy="196" rx="15" ry="11" fill="#ffffff"/>
+      <ellipse cx="130" cy="196" rx="15" ry="11" fill="#ffffff"/>
+    </svg>
+  </div>
+
+  <!-- Confettis (créés par app.js à chaque victoire) -->
+  <div id="confettis" class="confettis" aria-hidden="true"></div>
+
+  <!-- ===================== Écran de fin de série ===================== -->
+  <section id="ecran-fin" class="ecran ecran-fin" hidden>
+    <div class="fin-etoiles" aria-hidden="true">
+      <svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg>
+      <svg viewBox="0 0 24 24"><path d="M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z"/></svg>
+    </div>
+    <h2 class="fin-titre">Bravo&nbsp;!</h2>
+
+    <!-- Les images des mots écrits pendant la série -->
+    <div id="recap" class="recap"></div>
+
+    <div class="fin-boutons">
+      <!-- Nouvelle série dans le même thème (touche Entrée aussi) -->
+      <button id="btn-encore" class="bouton-gros bouton-encore" type="button" aria-label="Encore une série">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path class="trait" d="M4 12a8 8 0 1 0 2.5-5.8M4 4v4.5h4.5"/></svg>
+      </button>
+      <!-- Retour aux thèmes -->
+      <button id="btn-themes" class="bouton-gros bouton-themes" type="button" aria-label="Choisir un autre thème">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="7" height="7" rx="2"/><rect x="13" y="4" width="7" height="7" rx="2"/><rect x="4" y="13" width="7" height="7" rx="2"/><rect x="13" y="13" width="7" height="7" rx="2"/></svg>
+      </button>
+    </div>
+  </section>
+
+  <!-- ===================== Boutons toujours visibles ===================== -->
+
+  <!-- Retour à l'accueil (masqué sur l'accueil) -->
+  <button id="btn-accueil" class="bouton-rond petit bouton-accueil" type="button" aria-label="Retour aux thèmes" hidden>
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 11.2 12 4l8.5 7.2a1 1 0 0 1-.6 1.8H18v6a1 1 0 0 1-1 1h-3v-5h-4v5H7a1 1 0 0 1-1-1v-6H4.1a1 1 0 0 1-.6-1.8z"/></svg>
+  </button>
+
+  <div class="outils">
+    <!-- Couper / remettre le son -->
+    <button id="btn-muet" class="bouton-rond petit" type="button" aria-label="Couper le son" aria-pressed="false">
+      <svg class="icone-son" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5a1 1 0 0 0 1 1h3l4.3 3.6a1 1 0 0 0 1.7-.8V5.7a1 1 0 0 0-1.7-.8L8 8.5H5a1 1 0 0 0-1 1z"/><path class="trait" d="M16.5 8.5a5 5 0 0 1 0 7M19 6a8.5 8.5 0 0 1 0 12"/></svg>
+      <svg class="icone-muet" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5a1 1 0 0 0 1 1h3l4.3 3.6a1 1 0 0 0 1.7-.8V5.7a1 1 0 0 0-1.7-.8L8 8.5H5a1 1 0 0 0-1 1z"/><path class="trait" d="M17 9.5l5 5M22 9.5l-5 5"/></svg>
+    </button>
+    <!-- Plein écran -->
+    <button id="btn-plein-ecran" class="bouton-rond petit" type="button" aria-label="Plein écran">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path class="trait" d="M4 9V5a1 1 0 0 1 1-1h4M15 4h4a1 1 0 0 1 1 1v4M20 15v4a1 1 0 0 1-1 1h-4M9 20H5a1 1 0 0 1-1-1v-4"/></svg>
+    </button>
+  </div>
+
+  <!-- Engrenage des réglages parent : APPUI LONG de 2 s pour ouvrir.
+       L'anneau se remplit pendant l'appui. -->
+  <button id="btn-reglages" class="bouton-reglages" type="button" aria-label="Réglages (maintenir appuyé 2 secondes)">
+    <svg class="anneau" viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="21"/></svg>
+    <svg class="engrenage" viewBox="0 0 24 24" aria-hidden="true"><path d="M19.4 13a7.6 7.6 0 0 0 0-2l2-1.6a.5.5 0 0 0 .1-.6l-1.9-3.3a.5.5 0 0 0-.6-.2l-2.4 1a7.3 7.3 0 0 0-1.7-1l-.4-2.5a.5.5 0 0 0-.5-.4h-3.8a.5.5 0 0 0-.5.4L9.3 5.3a7.3 7.3 0 0 0-1.7 1l-2.4-1a.5.5 0 0 0-.6.2L2.7 8.8a.5.5 0 0 0 .1.6l2 1.6a7.6 7.6 0 0 0 0 2l-2 1.6a.5.5 0 0 0-.1.6l1.9 3.3c.1.2.4.3.6.2l2.4-1c.5.4 1.1.7 1.7 1l.4 2.5c0 .2.2.4.5.4h3.8c.3 0 .5-.2.5-.4l.4-2.5c.6-.3 1.2-.6 1.7-1l2.4 1c.2.1.5 0 .6-.2l1.9-3.3a.5.5 0 0 0-.1-.6zM12 15.5a3.5 3.5 0 1 1 0-7 3.5 3.5 0 0 1 0 7z"/></svg>
+  </button>
+
+  <!-- ===================== Panneau des réglages ===================== -->
+  <dialog id="reglages" class="panneau-reglages">
+    <form method="dialog">
+      <h2>Réglages</h2>
+
+      <fieldset>
+        <legend>Fond</legend>
+        <div class="choix">
+          <label><input type="radio" name="theme" value="clair"><span>Clair</span></label>
+          <label><input type="radio" name="theme" value="doux"><span>Doux</span></label>
+          <label><input type="radio" name="theme" value="nuit"><span>Nuit</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Lettres</legend>
+        <div class="choix">
+          <label><input type="radio" name="casse" value="majuscules"><span>ABC</span></label>
+          <label><input type="radio" name="casse" value="minuscules"><span>abc</span></label>
+        </div>
+      </fieldset>
+
+      <fieldset>
+        <legend>Son</legend>
+        <label class="interrupteur"><input type="checkbox" name="son"><span>Effets sonores</span></label>
+      </fieldset>
+
+      <fieldset>
+        <legend>Mots par série</legend>
+        <div class="choix">
+          <label><input type="radio" name="motsParSerie" value="3" data-type="nombre"><span>3</span></label>
+          <label><input type="radio" name="motsParSerie" value="5" data-type="nombre"><span>5</span></label>
+          <label><input type="radio" name="motsParSerie" value="8" data-type="nombre"><span>8</span></label>
+          <label><input type="radio" name="motsParSerie" value="10" data-type="nombre"><span>10</span></label>
+        </div>
+      </fieldset>
+
+      <button class="bouton-fermer" value="fermer">Fermer</button>
+    </form>
+  </dialog>
+
+  <!-- Panneau de débogage, visible seulement avec ?debug dans l'adresse -->
+  <div id="debug" class="debug" hidden></div>
+
+  <!-- Scripts classiques (pas de modules) : le site marche aussi en
+       ouvrant index.html directement, sans serveur. L'ordre compte. -->
+  <script src="js/words.js"></script>
+  <script src="js/reglages.js"></script>
+  <script src="js/clavier.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

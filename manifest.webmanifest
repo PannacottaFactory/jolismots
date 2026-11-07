@@ -1,0 +1,15 @@
+{
+  "name": "Jolis mots",
+  "short_name": "Jolis mots",
+  "description": "Apprendre à reconnaître les lettres et à les taper au clavier.",
+  "lang": "fr",
+  "start_url": "./",
+  "scope": "./",
+  "display": "fullscreen",
+  "background_color": "#e6e2f3",
+  "theme_color": "#e6e2f3",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/images/lapin.png", "sizes": "256x256", "type": "image/png" }
+  ]
+}

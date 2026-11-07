@@ -587,7 +587,20 @@ body[data-casse="minuscules"] .case {
   border-style: solid;
   border-color: var(--rose);
   background: var(--case);
-  animation: pulsation 1.3s ease-in-out infinite;
+}
+
+/* Halo rose qui apparaît et disparaît autour de la case à remplir.
+   Seule l'opacité est animée (la case elle-même ne bouge pas) :
+   c'est fluide et sans scintillement des coins. */
+.case-reponse.active::before {
+  content: "";
+  position: absolute;
+  inset: calc(var(--c) * -0.13);
+  border-radius: calc(var(--c) * 0.32);
+  border: max(3px, calc(var(--c) * 0.035)) solid var(--rose);
+  opacity: 0;
+  pointer-events: none;
+  animation: halo 1.4s ease-in-out infinite;
 }
 
 .case-reponse.remplie {
@@ -666,29 +679,6 @@ body[data-casse="minuscules"] .case {
 
 .bouton-suivant .fleche .trait {
   stroke-width: 3;
-}
-
-/* Anneau blanc qui se remplit jusqu'au passage automatique */
-.bouton-suivant .anneau {
-  position: absolute;
-  inset: -7px;
-  width: calc(100% + 14px);
-  transform: rotate(-90deg);
-  fill: none;
-}
-
-.bouton-suivant .anneau circle {
-  fill: none;
-  stroke: var(--menthe);
-  stroke-width: 2.5;
-  stroke-linecap: round;
-  stroke-dasharray: 139;     /* ≈ circonférence (2 × π × 22) */
-  stroke-dashoffset: 139;
-  opacity: 0.8;
-}
-
-.zone-suivant.visible .anneau circle {
-  animation: anneau-remplissage var(--auto, 6s) linear forwards;
 }
 
 /* ---------- Le lapin ---------- */
@@ -940,8 +930,9 @@ body[data-casse="minuscules"] .case {
 }
 
 /* ---------- Animations ---------- */
-@keyframes anneau-remplissage {
-  to { stroke-dashoffset: 0; }
+@keyframes halo {
+  0%, 100% { opacity: 0; }
+  50%      { opacity: 0.7; }
 }
 
 @keyframes lapin-entree {
@@ -979,11 +970,6 @@ body[data-casse="minuscules"] .case {
   85%  { opacity: 1; }
   100% { transform: translate(var(--derive), 108vh) rotate(var(--tour)); opacity: 0; }
 }
-@keyframes pulsation {
-  0%, 100% { transform: scale(1);    box-shadow: 0 0 0 0 rgba(255, 143, 171, 0.45); }
-  50%      { transform: scale(1.05); box-shadow: 0 0 0 calc(var(--c) * 0.08) rgba(255, 143, 171, 0); }
-}
-
 @keyframes pulsation-douce {
   0%, 100% { transform: scale(1); }
   50%      { transform: scale(1.06); }
@@ -1034,12 +1020,8 @@ body[data-casse="minuscules"] .case {
     transition-duration: 1ms !important;
   }
 
-  /* Les anneaux indiquent une durée : on les garde. */
+  /* L'anneau de l'engrenage indique une durée : on le garde. */
   .bouton-reglages.appui .anneau circle {
     transition-duration: 2s !important;
-  }
-
-  .zone-suivant.visible .anneau circle {
-    animation-duration: var(--auto, 6s) !important;
   }
 }

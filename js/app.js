@@ -9,14 +9,8 @@
 (function () {
   'use strict';
 
-  // Passage automatique au mot suivant après la célébration (ms).
-  const AUTO_SUIVANT_MS = 6000;
   // Le lapin surgit un peu après la dernière lettre (ms).
   const DELAI_LAPIN_MS = 400;
-  // Entrée / Espace ne sont acceptés qu'après ce délai, pour qu'un enfant
-  // qui tape encore ne passe pas la célébration sans la voir (ms).
-  const DELAI_AVANT_TOUCHE_SUIVANT_MS = 1000;
-  const DELAI_AVANT_ENTREE_FIN_MS = 2000;
 
   // Couleurs des cartes de thèmes, dans l'ordre.
   const COULEURS_CARTES = ['#ffc2d1', '#bdeedb', '#c7e1ff', '#ffe6a6', '#dccfff', '#ffd3b5'];
@@ -68,10 +62,8 @@
     caseReponse: [],     // éléments des cases à remplir
     attendLettre: false, // le jeu attend-il une lettre ?
     enCelebration: false, // mot terminé, on attend « Mot suivant »
-    celebrationDepuis: 0, // heure du début de la célébration
     enPause: false,      // panneau des réglages ouvert
-    minuteries: [],      // enchaînements programmés (annulables)
-    finDepuis: 0,        // heure d'affichage de l'écran de fin
+    minuteries: [],      // effets programmés (annulables)
     pioches: {},         // par thème : mots pas encore tirés (évite les redites)
   };
 
@@ -462,15 +454,12 @@
     plusTard(confettis, 250);
     plusTard(montrerLapin, DELAI_LAPIN_MS);
 
-    // Le bouton « Mot suivant » apparaît ; son anneau se remplit jusqu'au
-    // passage automatique.
+    // Le bouton « Mot suivant » apparaît. Pas de passage automatique :
+    // on attend le clic de l'adulte.
     etat.enCelebration = true;
-    etat.celebrationDepuis = performance.now();
-    el.zoneSuivant.style.setProperty('--auto', AUTO_SUIVANT_MS + 'ms');
     el.zoneSuivant.classList.remove('visible');
     void el.zoneSuivant.offsetWidth;
     el.zoneSuivant.classList.add('visible');
-    plusTard(motSuivant, AUTO_SUIVANT_MS);
   }
 
   function motSuivant() {
@@ -501,7 +490,6 @@
     });
 
     montrerEcran(el.ecranFin);
-    etat.finDepuis = performance.now();
 
     Sons.victoire();
     confettis();
@@ -540,18 +528,12 @@
     }
     surClic(el.boutonPleinEcran, basculerPleinEcran);
 
-    // Entrée / Espace : « Mot suivant » pendant la célébration,
-    // « Encore » sur l'écran de fin (après un petit délai à chaque fois).
+    // Pas de raccourci clavier pour enchaîner : l'enfant qui tape au hasard
+    // ne doit pas sauter la célébration ni relancer une série. Mais on
+    // empêche Espace / Entrée de déclencher le navigateur entre deux mots.
     window.addEventListener('keydown', function (e) {
-      if (etat.enPause || e.repeat || (e.key !== 'Enter' && e.key !== ' ')) return;
-      const maintenant = performance.now();
-
-      if (etat.enCelebration) {
-        e.preventDefault();
-        if (maintenant - etat.celebrationDepuis > DELAI_AVANT_TOUCHE_SUIVANT_MS) motSuivant();
-      } else if (!el.ecranFin.hidden) {
-        e.preventDefault();
-        if (maintenant - etat.finDepuis > DELAI_AVANT_ENTREE_FIN_MS) commencerSerie(etat.theme);
+      if (etat.enCelebration || !el.ecranFin.hidden) {
+        if (e.key === ' ' || e.key === 'Enter' || e.key === 'Backspace') e.preventDefault();
       }
     });
   }

@@ -22,10 +22,11 @@ mot un petit lapin vient le féliciter.
    - Une **touche maintenue** ne compte qu'une fois (pas de « sssssss »).
    - Une **mauvaise lettre** fait juste trembler la case : aucune pénalité.
    - Majuscules, minuscules et accents n'ont pas d'importance.
-3. Mot terminé : confettis et lapin. On passe au mot suivant avec la flèche verte,
-   la touche **Entrée** ou **Espace**, ou automatiquement après 6 secondes.
+3. Mot terminé : confettis et lapin. L'adulte clique sur la **flèche verte** pour
+   passer au mot suivant (pas de passage automatique, et pas de touche clavier :
+   l'enfant ne peut pas sauter la fête en tapant au hasard).
 4. Après une série (5 mots par défaut) : écran de félicitations, puis
-   **↻ nouvelle série** (ou Entrée) ou **▦ retour aux thèmes**.
+   **↻ nouvelle série** ou **▦ retour aux thèmes**.
 
 Boutons en haut à droite : couper le son, plein écran.
 

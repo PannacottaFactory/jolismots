@@ -1,5 +1,5 @@
 /* =========================================================================
-   style.css — Jolis mots
+   style.css — Jolis mots et Jolis chiffres
    -------------------------------------------------------------------------
    Toutes les couleurs sont des variables définies une seule fois ci-dessous,
    avec trois fonds au choix (réglage « Fond ») : clair, doux, nuit.
@@ -132,8 +132,8 @@ button {
   padding: 16px;
 }
 
-/* ---------- Accueil : cartes de thèmes ---------- */
-.ecran-accueil {
+/* ---------- Menus (accueil, choix du jeu, choix du thème) ---------- */
+.ecran-menu {
   justify-content: safe center;
   overflow-y: auto;            /* petits écrans : on peut faire défiler */
   padding: 72px 24px 32px;
@@ -141,18 +141,117 @@ button {
 
 .titre {
   margin: 0;
-  font-size: clamp(2.2rem, 7vh, 4.5rem);
+  text-align: center;
+  font-size: clamp(2rem, min(7vh, 9vw), 4.5rem);
   letter-spacing: 0.02em;
   color: var(--rose-fonce);
   text-shadow: 0 4px 0 rgba(0, 0, 0, 0.06);
 }
 
+.titre-chiffres {
+  color: #4a8fd8;
+}
+
+body[data-theme="nuit"] .titre-chiffres {
+  color: var(--ciel);
+}
+
+/* ---------- Accueil : les deux grandes cartes ---------- */
+.cartes-univers {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: clamp(16px, 4vw, 48px);
+}
+
+.carte-univers {
+  width: clamp(220px, 34vw, 380px);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 18px 16px 16px;
+  border: none;
+  border-radius: 32px;
+  background: var(--case);
+  box-shadow: var(--ombre);
+  transition: transform 180ms cubic-bezier(0.3, 1.6, 0.5, 1);
+  animation: apparition 450ms cubic-bezier(0.3, 1.5, 0.5, 1) backwards;
+  animation-delay: calc(var(--i) * 80ms);
+}
+
+.carte-univers:hover {
+  transform: translateY(-6px) rotate(-1deg);
+}
+
+.carte-univers:active {
+  transform: scale(0.96);
+}
+
+.carte-univers:focus-visible {
+  outline: 4px solid var(--ciel);
+  outline-offset: 4px;
+}
+
+/* La mascotte (copiée par app.js) sort du bas de la pastille */
+.carte-univers-image {
+  width: 100%;
+  aspect-ratio: 1.3;
+  max-height: 36vh;
+  border-radius: 26px;
+  background: var(--teinte);
+  display: flex;
+  justify-content: center;
+  align-items: flex-end;
+  overflow: hidden;
+}
+
+.carte-univers-image .mascotte {
+  height: 90%;
+  width: auto;
+}
+
+/* Trois petites tuiles posées à cheval sur la pastille */
+.carte-univers-tuiles {
+  display: flex;
+  gap: 8px;
+  margin-top: -36px;
+}
+
+.carte-univers-tuiles span {
+  width: clamp(40px, 6vh, 54px);
+  height: clamp(46px, 7vh, 62px);
+  border-radius: 12px;
+  background: var(--case);
+  box-shadow: var(--ombre);
+  display: grid;
+  place-items: center;
+  font-size: clamp(1.5rem, 4.4vh, 2.2rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.carte-univers-tuiles span:nth-child(1) { color: var(--rose-fonce); rotate: -6deg; }
+.carte-univers-tuiles span:nth-child(2) { color: #2f9e74; translate: 0 -6px; }
+.carte-univers-tuiles span:nth-child(3) { color: #4a8fd8; rotate: 6deg; }
+
+.carte-univers .carte-nom {
+  font-size: clamp(1.4rem, 3.6vh, 2rem);
+}
+
+/* ---------- Cartes de jeux et de thèmes ---------- */
 .cartes-themes {
   width: 100%;
   max-width: 1100px;
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(clamp(130px, 19vw, 210px), 1fr));
   gap: clamp(12px, 2.2vw, 24px);
+}
+
+/* Les jeux : moins de cartes, un peu plus grandes */
+.cartes-jeux {
+  max-width: 820px;
+  grid-template-columns: repeat(auto-fit, minmax(clamp(160px, 24vw, 240px), 1fr));
 }
 
 .carte-theme {
@@ -185,6 +284,7 @@ button {
 
 /* Pastille de couleur derrière l'image */
 .carte-image {
+  position: relative;
   width: 100%;
   aspect-ratio: 1.25;
   max-height: 22vh;
@@ -210,10 +310,16 @@ button {
 
 /* « Au hasard » : mosaïque 2 × 2 */
 .carte-hasard .carte-image {
+  background: linear-gradient(135deg, #ffc2d1, #ffe6a6 35%, #bdeedb 65%, #c7e1ff);
+}
+
+.mosaique {
+  position: absolute;
+  inset: 0;
+  display: grid;
   grid-template: repeat(2, minmax(0, 1fr)) / repeat(2, minmax(0, 1fr));
   padding: 6% 16%;
   gap: 4% 8%;
-  background: linear-gradient(135deg, #ffc2d1, #ffe6a6 35%, #bdeedb 65%, #c7e1ff);
 }
 
 .carte-mini {
@@ -556,8 +662,14 @@ body[data-muet="oui"] #btn-muet { color: var(--rose-fonce); }
 
 /* Minuscules : les mots restent en majuscules dans words.js,
    c'est l'affichage qui change. */
-body[data-casse="minuscules"] .case {
+body[data-casse="minuscules"] .case,
+body[data-casse="minuscules"] .casse {
   text-transform: lowercase;
+}
+
+/* Les nombres ne changent pas, eux */
+body[data-casse="minuscules"] .tuile-nombre {
+  text-transform: none;
 }
 
 /* Rangée du haut : le mot à recopier */
@@ -636,17 +748,381 @@ body[data-casse="minuscules"] .case {
   animation: etincelle 650ms ease-out forwards;
 }
 
-/* Mot terminé : les lettres sautent en vague */
-.lignes.gagne .case-reponse {
+/* Manche réussie : les cases sautent en vague */
+.plateau.gagne .case-reponse {
   animation: saut 600ms ease-in-out;
 }
-.lignes.gagne .case-reponse:nth-child(2) { animation-delay: 60ms; }
-.lignes.gagne .case-reponse:nth-child(3) { animation-delay: 120ms; }
-.lignes.gagne .case-reponse:nth-child(4) { animation-delay: 180ms; }
-.lignes.gagne .case-reponse:nth-child(5) { animation-delay: 240ms; }
-.lignes.gagne .case-reponse:nth-child(6) { animation-delay: 300ms; }
-.lignes.gagne .case-reponse:nth-child(7) { animation-delay: 360ms; }
-.lignes.gagne .case-reponse:nth-child(8) { animation-delay: 420ms; }
+.plateau.gagne .case-reponse:nth-child(2)  { animation-delay: 60ms; }
+.plateau.gagne .case-reponse:nth-child(3)  { animation-delay: 120ms; }
+.plateau.gagne .case-reponse:nth-child(4)  { animation-delay: 180ms; }
+.plateau.gagne .case-reponse:nth-child(5)  { animation-delay: 240ms; }
+.plateau.gagne .case-reponse:nth-child(6)  { animation-delay: 300ms; }
+.plateau.gagne .case-reponse:nth-child(7)  { animation-delay: 360ms; }
+.plateau.gagne .case-reponse:nth-child(8)  { animation-delay: 420ms; }
+.plateau.gagne .case-reponse:nth-child(9)  { animation-delay: 480ms; }
+.plateau.gagne .case-reponse:nth-child(10) { animation-delay: 540ms; }
+
+/* ---------- Le plateau : chaque jeu y construit sa manche ---------- */
+.plateau {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(12px, 3vh, 32px);
+}
+
+/* ---------- Glisser-déposer (Déplacer les lettres, Dans l'ordre) ---------- */
+
+/* Trois rangées (modèle, cases, tuiles) : tout est un peu plus petit */
+.lignes.trois-rangees {
+  --c: min(calc((94vw - (var(--n) - 1) * var(--gap)) / var(--n)), 11.5vh, 7.5rem);
+}
+
+.ecran-jeu[data-jeu="glisser"] .illustration {
+  height: min(20vh, 180px);
+}
+
+.lignes.rangees-nombres {
+  --c: min(calc((92vw - (var(--n) - 1) * var(--gap)) / var(--n)), 14vh, 8rem);
+}
+
+/* Le « plateau » où attendent les tuiles */
+.ligne.reserve {
+  margin-top: calc(var(--gap) * 0.6);
+  padding: calc(var(--gap) * 0.8);
+  border-radius: calc(var(--c) * 0.3);
+  background: var(--case-vide);
+}
+
+.tuile {
+  background: var(--case);
+  box-shadow: var(--ombre);
+  cursor: grab;
+  touch-action: none;         /* au doigt : on déplace la tuile, pas la page */
+  transition: box-shadow 150ms;
+}
+
+.tuile:hover {
+  box-shadow: 0 8px 0 rgba(54, 51, 74, 0.12), 0 14px 28px rgba(54, 51, 74, 0.16);
+}
+
+/* Pendant le déplacement : au-dessus de tout, et un peu plus grande */
+.tuile.saisie {
+  z-index: 6;
+  cursor: grabbing;
+  box-shadow: 0 16px 34px rgba(54, 51, 74, 0.28);
+}
+
+/* Une tuile posée laisse sa place vide (rien ne bouge autour) */
+.tuile.utilisee {
+  visibility: hidden;
+}
+
+/* La case visée pendant le déplacement s'illumine */
+.case-reponse.a-deposer.survol {
+  border-style: solid;
+  border-color: var(--rose);
+  background: var(--cible);
+  transform: scale(1.06);
+}
+
+.case-reponse.a-deposer {
+  transition: border-color 150ms, background-color 150ms, transform 150ms;
+}
+
+/* Nombres : chaque nombre a sa couleur (tuile et case remplie) */
+.tuile-nombre,
+.case-reponse.remplie-nombre {
+  background: var(--teinte);
+  color: #36334a;
+}
+
+.case-reponse.remplie-nombre {
+  border-color: rgba(54, 51, 74, 0.18);
+}
+
+/* La flèche du sens de lecture, sous les cases */
+.fleche-ordre {
+  width: calc(var(--n) * var(--c) + (var(--n) - 1) * var(--gap));
+  height: calc(var(--c) * 0.22);
+  color: var(--texte-doux);
+  opacity: 0.55;
+}
+
+.fleche-ordre svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+
+.fleche-ordre .trait {
+  stroke-width: 3;
+  stroke-linejoin: round;
+  vector-effect: non-scaling-stroke;
+}
+
+/* ---------- Saisie d'un nombre (Le dé, Compter) ---------- */
+.zone-reponse {
+  --c: min(16vh, 8.5rem);
+}
+
+.reponse-nombre {
+  width: calc(var(--c) * 1.4);
+}
+
+/* ---------- Le dé ---------- */
+.des {
+  display: flex;
+  gap: clamp(20px, 5vw, 56px);
+}
+
+.de {
+  --t: min(32vh, 40vw, 260px);
+  width: var(--t);
+  height: var(--t);
+  padding: 11%;
+  border-radius: 20%;
+  background: #ffffff;
+  box-shadow: inset 0 calc(var(--t) * -0.04) 0 rgba(54, 51, 74, 0.08), var(--ombre);
+  display: grid;
+  grid-template: repeat(3, 1fr) / repeat(3, 1fr);
+  animation: lancer 650ms cubic-bezier(0.3, 1.3, 0.5, 1) backwards;
+  animation-delay: calc(var(--i) * 140ms);
+}
+
+.des.deux .de {
+  --t: min(27vh, 38vw, 220px);
+}
+
+.de-place {
+  display: grid;
+  place-items: center;
+}
+
+/* Un point : on peut le toucher pour le compter, il devient rose */
+.point {
+  width: 76%;
+  aspect-ratio: 1;
+  border-radius: 50%;
+  background: #3d3a4b;
+  box-shadow: inset 0 calc(var(--t) * -0.012) 0 rgba(0, 0, 0, 0.35);
+  cursor: pointer;
+  transition: background-color 200ms;
+}
+
+.point.compte {
+  background: var(--rose-fonce);
+}
+
+.point.rebond {
+  animation: rebond 450ms cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+
+.plateau.gagne .de {
+  animation: saut 600ms ease-in-out;
+  animation-delay: calc(var(--i) * 120ms);
+}
+
+/* ---------- Compter ---------- */
+.objets {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: clamp(8px, 2vh, 20px);
+}
+
+.rangee-objets {
+  display: flex;
+  gap: clamp(6px, 1.6vw, 20px);
+}
+
+.objet {
+  --t: min(16vh, 16vw, 140px);
+  position: relative;
+  width: var(--t);
+  height: var(--t);
+  display: grid;
+  place-items: center;
+  cursor: pointer;
+  touch-action: manipulation;
+}
+
+.objet-img {
+  width: 90%;
+  height: 90%;
+  object-fit: contain;
+  filter: drop-shadow(0 6px 8px rgba(0, 0, 0, 0.15));
+  animation: apparition 400ms cubic-bezier(0.3, 1.5, 0.5, 1) backwards;
+  animation-delay: calc(var(--i) * 70ms);
+}
+
+.objet-emoji {
+  font-size: calc(var(--t) * 0.72);
+  line-height: 1;
+  text-align: center;
+}
+
+.objet.rebond {
+  animation: rebond 450ms cubic-bezier(0.3, 1.6, 0.5, 1);
+}
+
+/* Le numéro qui apparaît sur un objet compté */
+.numero {
+  position: absolute;
+  top: -4%;
+  right: -4%;
+  width: calc(var(--t) * 0.36);
+  height: calc(var(--t) * 0.36);
+  border-radius: 50%;
+  background: var(--rose-fonce);
+  color: #fff;
+  box-shadow: 0 3px 0 rgba(0, 0, 0, 0.12);
+  display: grid;
+  place-items: center;
+  font-size: calc(var(--t) * 0.22);
+  font-weight: 700;
+  line-height: 1;
+}
+
+.plateau.gagne .objet-img {
+  animation: saut 600ms ease-in-out;
+  animation-delay: calc(var(--i) * 80ms);
+}
+
+/* ---------- Illustrations des cartes de jeux ---------- */
+.illu-touches,
+.illu-tuiles,
+.illu-escalier {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 0.3em;
+  font-size: clamp(1.3rem, 3.6vh, 2.3rem);
+  font-weight: 700;
+  line-height: 1;
+}
+
+/* Touches de clavier */
+.touche {
+  width: 1.9em;
+  height: 1.9em;
+  border-radius: 0.35em;
+  background: var(--case);
+  color: var(--texte);
+  box-shadow: 0 0.18em 0 rgba(54, 51, 74, 0.25), 0 0.3em 0.6em rgba(0, 0, 0, 0.12);
+  display: grid;
+  place-items: center;
+}
+
+.touche:nth-child(2) {
+  translate: 0 0.15em;           /* la touche « enfoncée » */
+  box-shadow: 0 0.05em 0 rgba(54, 51, 74, 0.25);
+}
+
+/* Petites tuiles en vrac */
+.tuile-mini {
+  width: 1.55em;
+  height: 1.75em;
+  border-radius: 0.3em;
+  background: var(--case);
+  color: var(--texte);
+  box-shadow: 0 0.12em 0 rgba(54, 51, 74, 0.15), 0 0.25em 0.5em rgba(0, 0, 0, 0.1);
+  display: grid;
+  place-items: center;
+}
+
+.illu-tuiles .tuile-mini:nth-child(1) { rotate: -10deg; }
+.illu-tuiles .tuile-mini:nth-child(2) { rotate: 6deg; translate: 0 -0.5em; }
+.illu-tuiles .tuile-mini:nth-child(3) { rotate: -4deg; translate: 0 0.2em; }
+
+.illu-main {
+  position: absolute;
+  right: 0.9em;
+  bottom: -1.2em;
+  width: 1.5em;
+  fill: #ffffff;
+  stroke: #36334a;
+  stroke-width: 1.4;
+  stroke-linejoin: round;
+}
+
+/* Escalier 1, 2, 3 */
+.illu-escalier {
+  align-items: flex-end;
+}
+
+.illu-escalier .tuile-mini {
+  background: var(--teinte);
+  color: #36334a;
+}
+
+.illu-escalier .tuile-mini:nth-child(2) { translate: 0 -0.45em; }
+.illu-escalier .tuile-mini:nth-child(3) { translate: 0 -0.9em; }
+
+/* Le dé de la carte (sans l'animation de lancer) */
+.illu-de .de {
+  --t: min(15vh, 120px);
+  animation: none;
+  rotate: -8deg;
+}
+
+.illu-de .point {
+  cursor: inherit;
+}
+
+/* Trois pommes */
+.illu-compter {
+  display: flex;
+  align-items: center;
+  gap: 4%;
+  width: 86%;
+  justify-content: center;
+}
+
+.illu-objet {
+  width: 30%;
+  height: auto;
+  filter: drop-shadow(0 4px 6px rgba(0, 0, 0, 0.15));
+}
+
+.illu-objet:nth-child(2) { translate: 0 -12%; }
+
+/* ---------- Vignettes de fin de série : les nombres ---------- */
+.vignette-nombre {
+  width: 100%;
+  height: 100%;
+  border-radius: 14px;
+  background: var(--teinte);
+  color: #36334a;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2px;
+  font-size: clamp(1.5rem, 4.6vh, 2.8rem);
+  font-weight: 700;
+  line-height: 1;
+  white-space: nowrap;
+}
+
+.vignette-nombre.long {
+  font-size: clamp(0.9rem, 2.4vh, 1.4rem);
+}
+
+/* « Compter » : l'objet au-dessus du nombre */
+.vignette-nombre.avec-image {
+  flex-direction: column;
+  gap: 0;
+  font-size: clamp(1rem, 2.8vh, 1.7rem);
+}
+
+.vignette-mini {
+  width: 52%;
+  height: 52%;
+  object-fit: contain;
+}
+
+.vignette-nombre .vignette-emoji {
+  font-size: clamp(16px, 3vh, 30px);
+}
 
 /* ---------- Bouton « Mot suivant » ---------- */
 /* La zone garde toujours sa place : rien ne bouge quand le bouton apparaît. */
@@ -681,8 +1157,8 @@ body[data-casse="minuscules"] .case {
   stroke-width: 3;
 }
 
-/* ---------- Le lapin ---------- */
-.lapin-zone {
+/* ---------- La mascotte : le lapin (mots) ou le chat (chiffres) ---------- */
+.mascotte-zone {
   position: fixed;
   right: clamp(8px, 3vw, 48px);
   bottom: 0;
@@ -691,34 +1167,59 @@ body[data-casse="minuscules"] .case {
   z-index: 4;
 }
 
-.lapin {
+.mascotte {
   display: block;
   width: 100%;
   overflow: visible;
 }
 
-/* Apparition en rebond depuis le bas de l'écran, puis le lapin reste
-   immobile (seuls les oreilles, les yeux et la bouche bougent). */
-.lapin-zone.visible .lapin {
-  animation: lapin-entree 700ms cubic-bezier(0.3, 1.5, 0.5, 1) both;
+/* Une seule mascotte à la fois */
+.mascotte-zone[data-animal="lapin"] .chat,
+.mascotte-zone[data-animal="chat"] .lapin {
+  display: none;
 }
 
-/* Oreilles qui basculent doucement (pivot à la base de chaque oreille) */
-.oreille-g { transform-origin: 82px 104px; }
-.oreille-d { transform-origin: 118px 104px; }
+/* Apparition en rebond depuis le bas de l'écran, puis la mascotte reste
+   immobile (seuls les oreilles, les yeux, la bouche et la queue bougent). */
+.mascotte-zone.visible .mascotte {
+  animation: mascotte-entree 700ms cubic-bezier(0.3, 1.5, 0.5, 1) both;
+}
 
-.lapin-zone.visible .oreille-g {
+/* Oreilles du lapin qui basculent doucement (pivot à leur base) */
+.lapin .oreille-g { transform-origin: 82px 104px; }
+.lapin .oreille-d { transform-origin: 118px 104px; }
+
+.mascotte-zone.visible .lapin .oreille-g {
   animation: oreille-g 3s ease-in-out 700ms infinite;
 }
 
-.lapin-zone.visible .oreille-d {
+.mascotte-zone.visible .lapin .oreille-d {
   animation: oreille-d 3s ease-in-out 900ms infinite;
+}
+
+/* Oreilles du chat : un petit frémissement de temps en temps */
+.chat .oreille-g { transform-origin: 70px 100px; }
+.chat .oreille-d { transform-origin: 130px 100px; }
+
+.mascotte-zone.visible .chat .oreille-g {
+  animation: oreille-chat-g 2.6s ease-in-out 800ms infinite;
+}
+
+.mascotte-zone.visible .chat .oreille-d {
+  animation: oreille-chat-d 2.6s ease-in-out 1.9s infinite;
+}
+
+/* Queue du chat qui se balance */
+.chat .queue { transform-origin: 146px 214px; }
+
+.mascotte-zone.visible .chat .queue {
+  animation: queue 2.4s ease-in-out 700ms infinite;
 }
 
 /* Clignement des yeux */
 .yeux { transform-origin: 100px 128px; }
 
-.lapin-zone.visible .yeux {
+.mascotte-zone.visible .yeux {
   animation: clignement 3.2s ease-in-out 1.2s infinite;
 }
 
@@ -728,11 +1229,11 @@ body[data-casse="minuscules"] .case {
   transform: scale(0);
 }
 
-.lapin-zone.visible .bouche-ouverte {
+.mascotte-zone.visible .bouche-ouverte {
   animation: sourire 450ms cubic-bezier(0.3, 1.6, 0.5, 1) 500ms forwards;
 }
 
-.lapin-zone.visible .bouche-fermee {
+.mascotte-zone.visible .bouche-fermee {
   animation: disparait 150ms linear 500ms forwards;
 }
 
@@ -752,7 +1253,7 @@ body[data-casse="minuscules"] .case {
   transform-origin: 50% 130%;
 }
 
-/* La petite pointe de la bulle, vers le lapin */
+/* La petite pointe de la bulle, vers la mascotte */
 .bulle::after {
   content: "";
   position: absolute;
@@ -764,7 +1265,7 @@ body[data-casse="minuscules"] .case {
   border-bottom: 0;
 }
 
-.lapin-zone.visible .bulle {
+.mascotte-zone.visible .bulle {
   animation: apparition 400ms cubic-bezier(0.3, 1.6, 0.5, 1) 450ms backwards;
 }
 
@@ -918,8 +1419,8 @@ body[data-casse="minuscules"] .case {
     top: 74px;
   }
 
-  /* Lapin plus petit, bulle plus discrète */
-  .lapin-zone {
+  /* Mascotte plus petite, bulle plus discrète */
+  .mascotte-zone {
     right: 4px;
     width: 30vw;
   }
@@ -935,7 +1436,7 @@ body[data-casse="minuscules"] .case {
   50%      { opacity: 0.7; }
 }
 
-@keyframes lapin-entree {
+@keyframes mascotte-entree {
   0%   { transform: translateY(105%); }
   100% { transform: translateY(0); }
 }
@@ -949,6 +1450,29 @@ body[data-casse="minuscules"] .case {
 @keyframes oreille-d {
   0%, 55%, 100% { transform: rotate(0); }
   25%           { transform: rotate(14deg); }
+}
+
+@keyframes oreille-chat-g {
+  0%, 20%, 100% { transform: rotate(0); }
+  6%            { transform: rotate(-10deg); }
+  12%           { transform: rotate(3deg); }
+}
+
+@keyframes oreille-chat-d {
+  0%, 20%, 100% { transform: rotate(0); }
+  6%            { transform: rotate(10deg); }
+  12%           { transform: rotate(-3deg); }
+}
+
+@keyframes queue {
+  0%, 100% { transform: rotate(0); }
+  50%      { transform: rotate(-12deg); }
+}
+
+@keyframes lancer {
+  0%   { transform: translateY(-40%) rotate(-220deg) scale(0.4); opacity: 0; }
+  60%  { transform: translateY(4%) rotate(12deg) scale(1.05); opacity: 1; }
+  100% { transform: translateY(0) rotate(0) scale(1); }
 }
 
 @keyframes clignement {

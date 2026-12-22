@@ -5,7 +5,7 @@
    oscillateurs, ce qui marche hors ligne et ne pèse rien.
 
    Utilisation (voir app.js) :
-     Sons.bonneLettre(position)   Sons.erreur()   Sons.victoire()   Sons.boing()
+     Sons.bonneLettre(position)   Sons.erreur()   Sons.victoire()   Sons.boing()   Sons.miaou()
 
    Note : les navigateurs n'autorisent le son qu'après une première
    interaction (clic ou touche). Le clic sur une carte de thème suffit.
@@ -116,6 +116,28 @@
     note(c, 720, t + 0.2, 0.12, { type: 'sine', volume: 0.06, glisseVers: 640 });
   }
 
+  /** Le chat surgit : petit « miaou » (monte puis redescend). */
+  function miaou() {
+    const c = pret();
+    if (!c) return;
+    const t = c.currentTime;
+    [[1, 0.13], [2, 0.05], [3, 0.025]].forEach(function (h) {
+      const oscillateur = c.createOscillator();
+      const gain = c.createGain();
+      oscillateur.type = 'sine';
+      oscillateur.frequency.setValueAtTime(520 * h[0], t);
+      oscillateur.frequency.exponentialRampToValueAtTime(820 * h[0], t + 0.16);
+      oscillateur.frequency.exponentialRampToValueAtTime(560 * h[0], t + 0.5);
+      gain.gain.setValueAtTime(0.0001, t);
+      gain.gain.exponentialRampToValueAtTime(h[1], t + 0.05);
+      gain.gain.setValueAtTime(h[1], t + 0.3);
+      gain.gain.exponentialRampToValueAtTime(0.0001, t + 0.55);
+      oscillateur.connect(gain).connect(sortie);
+      oscillateur.start(t);
+      oscillateur.stop(t + 0.6);
+    });
+  }
+
   window.Sons = {
     /** À appeler lors d'un clic ou d'une touche, pour autoriser le son. */
     debloquer: function () {
@@ -125,5 +147,6 @@
     erreur: erreur,
     victoire: victoire,
     boing: boing,
+    miaou: miaou,
   };
 })();

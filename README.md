@@ -1,10 +1,11 @@
-# Jolis mots
+# Jolis mots et Jolis chiffres
 
-Un petit jeu pour les jeunes enfants : **reconnaître les lettres et les taper au clavier**.
+De petits jeux pour les jeunes enfants :
 
-Une image s'affiche avec son mot en très grandes lettres. L'enfant tape les lettres
-une par une, chaque bonne lettre remplit sa case avec un son joyeux, et à la fin du
-mot un petit lapin vient le féliciter.
+- **Jolis mots** : reconnaître les lettres, les taper au clavier ou les déplacer
+  pour reconstituer un mot. Un petit lapin vient féliciter l'enfant.
+- **Jolis chiffres** : apprendre les nombres de 1 à 10 avec un dé, des nombres à
+  ranger et des objets à compter. Cette fois, c'est un petit chat qui dit « Bravo ! ».
 
 - 100 % statique (HTML, CSS, JavaScript), sans framework ni étape de compilation.
 - Aucune dépendance externe : tout est dans le dépôt (images, police, sons fabriqués
@@ -16,17 +17,44 @@ mot un petit lapin vient le féliciter.
 
 ## Jouer
 
-1. Choisir un thème (Animaux, Jouets, Aliments, Véhicules, Maison, Nature) ou
-   « Au hasard ».
-2. Taper les lettres du mot. La case à remplir clignote en rose.
-   - Une **touche maintenue** ne compte qu'une fois (pas de « sssssss »).
-   - Une **mauvaise lettre** fait juste trembler la case : aucune pénalité.
-   - Majuscules, minuscules et accents n'ont pas d'importance.
-3. Mot terminé : confettis et lapin. L'adulte clique sur la **flèche verte** pour
-   passer au mot suivant (pas de passage automatique, et pas de touche clavier :
-   l'enfant ne peut pas sauter la fête en tapant au hasard).
-4. Après une série (5 mots par défaut) : écran de félicitations, puis
-   **↻ nouvelle série** ou **▦ retour aux thèmes**.
+Sur l'écran d'accueil, choisir **Jolis mots** (le lapin) ou **Jolis chiffres** (le chat).
+
+### Jolis mots
+
+Choisir un jeu, puis un thème (Animaux, Jouets, Aliments, Véhicules, Maison,
+Nature) ou « Au hasard ».
+
+- **Taper les lettres** : recopier le mot au clavier. La case à remplir clignote en rose.
+  - Une **touche maintenue** ne compte qu'une fois (pas de « sssssss »).
+  - Une **mauvaise lettre** fait juste trembler la case : aucune pénalité.
+  - Majuscules, minuscules et accents n'ont pas d'importance.
+- **Déplacer les lettres** : les lettres du mot sont mélangées en bas de l'écran.
+  On les fait glisser (souris ou doigt) dans les cases pour reconstituer le mot
+  affiché au-dessus. Pas besoin de viser juste : la tuile va dans la case la plus
+  proche. Une lettre posée dans la mauvaise case revient doucement à sa place.
+
+### Jolis chiffres (de 1 à 10)
+
+- **Le dé** : compter les points et taper le nombre. Les points sont placés comme
+  sur un vrai dé ; de 7 à 10, il y a deux dés.
+- **Dans l'ordre** : faire glisser les nombres mélangés dans les cases, du plus petit
+  au plus grand. Les suites s'allongent au fil de la série (3 nombres, puis 4, 5…).
+- **Compter** : compter des fruits, des jouets ou des animaux et taper combien il y
+  en a. Ils sont rangés par 5 pour qu'on les compte plus facilement.
+
+Dans « Le dé » et « Compter », on peut **toucher les points ou les objets pour les
+compter** : chacun s'allume (et les objets prennent leur numéro). Les chiffres se
+tapent avec la rangée du haut (**sans Maj**, même en AZERTY) ou le pavé numérique.
+Pour 10, on tape 1 puis 0.
+
+### Pour tous les jeux
+
+- Manche réussie : confettis, puis le lapin ou le chat. L'adulte clique sur la
+  **flèche verte** pour passer à la suite (pas de passage automatique, et pas de
+  touche clavier : l'enfant ne peut pas sauter la fête en tapant au hasard).
+- Après une série (5 manches par défaut) : écran de félicitations, puis
+  **↻ nouvelle série** ou **▦ choisir un autre thème ou jeu**.
+- Le bouton **maison** (en haut à gauche) remonte d'un écran.
 
 Boutons en haut à droite : couper le son, plein écran.
 
@@ -39,7 +67,7 @@ Maintenir **2 secondes** l'engrenage discret en bas à gauche (un anneau se remp
 | Fond           | Clair, Doux (par défaut), Nuit          |
 | Lettres        | MAJUSCULES (par défaut) ou minuscules   |
 | Son            | Effets sonores activés ou non           |
-| Mots par série | 3, 5 (par défaut), 8 ou 10              |
+| Manches par série | 3, 5 (par défaut), 8 ou 10           |
 
 Les réglages sont mémorisés dans le navigateur.
 
@@ -125,7 +153,18 @@ Copier un bloc de thème dans `js/words.js` et l'adapter :
 ```
 
 Puis lancer `node outils/telecharger-emojis.mjs`. La carte apparaît automatiquement
-sur l'écran d'accueil, et ses mots rejoignent le mode « Au hasard ».
+sur l'écran des thèmes, et ses mots rejoignent le mode « Au hasard ».
+
+## Ajouter des choses à compter
+
+Le jeu « Compter » pioche dans **`js/objets.js`**, une ligne par objet :
+
+```js
+{ image: 'pomme.png', emoji: '🍎' },
+```
+
+Même principe que pour les mots : lancer ensuite `node outils/telecharger-emojis.mjs`
+pour télécharger les images manquantes.
 
 ---
 
@@ -150,20 +189,26 @@ fichiers tels quels, sans les transformer.
 
 > Sur une tablette ou un téléphone, ouvrir le site puis « Ajouter à l'écran
 > d'accueil » : le jeu s'ouvre alors comme une application, en plein écran.
-> Attention : il faut un clavier physique pour taper les lettres.
+> Attention : il faut un clavier physique pour taper les lettres et les chiffres
+> (les jeux « Déplacer les lettres » et « Dans l'ordre » se jouent au doigt).
 
 ---
 
 ## Organisation des fichiers
 
 ```
-index.html              la page (accueil, jeu, fin de série, lapin SVG, réglages)
+index.html              la page (menus, jeu, fin de série, lapin et chat SVG, réglages)
 css/style.css           les styles, couleurs des 3 fonds et animations
 js/words.js             ★ les thèmes et les mots (à modifier)
-js/clavier.js           le clavier anti-répétition (verrou + anti-rebond)
+js/objets.js            ★ les choses à compter (à modifier)
+js/clavier.js           le clavier anti-répétition (lettres et chiffres)
 js/audio.js             les sons, fabriqués avec la Web Audio API
 js/reglages.js          les réglages parent (localStorage)
-js/app.js               le déroulement du jeu
+js/commun.js            petits outils partagés (images, confettis, tirages…)
+js/glisser.js           le glisser-déposer (souris et doigt)
+js/jeux-mots.js         les jeux de Jolis mots
+js/jeux-chiffres.js     les jeux de Jolis chiffres
+js/app.js               le déroulement général (menus, séries, célébration)
 sw.js                   le mode hors ligne (service worker)
 manifest.webmanifest    l'installation comme application
 assets/images/          les illustrations Fluent Emoji 3D

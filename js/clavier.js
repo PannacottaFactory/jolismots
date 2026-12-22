@@ -13,6 +13,7 @@
    Utilisation (voir app.js) :
      Clavier.installer();              // une seule fois au démarrage
      Clavier.surLettre(function (lettre) { ... });  // lettre en MAJUSCULE A-Z
+     Clavier.surChiffre(function (chiffre) { ... }); // chiffre de '0' à '9'
      Clavier.activer();  /  Clavier.desactiver();
    ========================================================================= */
 
@@ -35,6 +36,7 @@
   let dernierEssai = -Infinity;       // horodatage de la dernière lettre acceptée
   let minuterieSecurite = null;
   let rappelLettre = function () {};
+  let rappelChiffre = function () {};
   let rappelChangement = function () {}; // pour le panneau de débogage (?debug)
 
   /** Identifiant stable d'une touche physique (code), ou à défaut la touche. */
@@ -52,6 +54,19 @@
    */
   function estLettre(touche) {
     return typeof touche === 'string' && /^[a-zA-Z]$/.test(touche);
+  }
+
+  /**
+   * Chiffre tapé (de '0' à '9'), ou null.
+   * On lit event.code (la touche physique) : en AZERTY, la rangée du haut
+   * donne « & é " ' ( … » sans Maj, mais un enfant ne pense pas à Maj.
+   * Toute touche de la rangée des chiffres ou du pavé numérique compte donc
+   * comme son chiffre, avec ou sans Maj (et même pavé verrouillé).
+   */
+  function chiffreDe(e) {
+    const code = /^(?:Digit|Numpad)(\d)$/.exec(e.code || '');
+    if (code) return code[1];
+    return /^\d$/.test(e.key) ? e.key : null;
   }
 
   /**
@@ -105,7 +120,9 @@
     // Combinaisons avec Ctrl / Alt / Cmd : ce ne sont pas des lettres tapées.
     // (Maj est autorisée : elle donne simplement une majuscule.)
     if (e.ctrlKey || e.altKey || e.metaKey) return;
-    if (!estLettre(e.key)) return; // chiffres, flèches, Maj seule… ignorés
+    const chiffre = chiffreDe(e);
+    const lettre = !chiffre && estLettre(e.key) ? e.key.toUpperCase() : null;
+    if (!chiffre && !lettre) return; // flèches, Maj seule, ponctuation… ignorées
 
     // 3. Anti-rebond.
     const maintenant = performance.now();
@@ -117,7 +134,8 @@
     //  déclencher une rafale de tremblements.)
     verrouille = true;
 
-    rappelLettre(e.key.toUpperCase());
+    if (chiffre) rappelChiffre(chiffre);
+    else rappelLettre(lettre);
   }
 
   function surKeyUp(e) {
@@ -159,6 +177,11 @@
     /** Fonction appelée à chaque lettre acceptée, avec la lettre en MAJUSCULE. */
     surLettre: function (fonction) {
       rappelLettre = fonction;
+    },
+
+    /** Fonction appelée à chaque chiffre accepté ('0' à '9'). */
+    surChiffre: function (fonction) {
+      rappelChiffre = fonction;
     },
 
     /**

@@ -1,7 +1,7 @@
 {
-  "name": "Jolis mots",
+  "name": "Jolis mots et Jolis chiffres",
   "short_name": "Jolis mots",
-  "description": "Apprendre à reconnaître les lettres et à les taper au clavier.",
+  "description": "Apprendre les lettres et les chiffres de 1 à 10 en jouant.",
   "lang": "fr",
   "start_url": "./",
   "scope": "./",

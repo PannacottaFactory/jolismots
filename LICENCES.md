@@ -34,4 +34,4 @@ Fichiers : sous-ensemble « latin » distribué par Google Fonts.
 
 ## Code du site
 
-Le code (HTML, CSS, JavaScript) et le lapin dessiné en SVG ont été écrits pour ce projet.
+Le code (HTML, CSS, JavaScript), le lapin et le chat dessinés en SVG ont été écrits pour ce projet.

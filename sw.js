@@ -3,7 +3,7 @@
    -------------------------------------------------------------------------
    À la première visite, il met en mémoire tous les fichiers du jeu
    (pages, styles, scripts, police, et TOUTES les images listées dans
-   js/words.js). Ensuite, le jeu se charge depuis cette mémoire, même
+   js/words.js et js/objets.js). Ensuite, le jeu se charge depuis cette mémoire, même
    sans connexion.
 
    Stratégie « réseau d'abord » : avec une connexion, on charge toujours la
@@ -17,9 +17,10 @@
 
 const CACHE = 'jolis-mots';
 
-// words.js écrit dans « window.THEMES » : on lui fait croire que window existe.
+// words.js et objets.js écrivent dans « window » : on leur fait croire
+// que window existe.
 self.window = self;
-importScripts('js/words.js');
+importScripts('js/words.js', 'js/objets.js');
 
 const FICHIERS = [
   './',
@@ -27,16 +28,21 @@ const FICHIERS = [
   'manifest.webmanifest',
   'css/style.css',
   'js/words.js',
+  'js/objets.js',
   'js/reglages.js',
   'js/clavier.js',
   'js/audio.js',
+  'js/commun.js',
+  'js/glisser.js',
+  'js/jeux-mots.js',
+  'js/jeux-chiffres.js',
   'js/app.js',
   'assets/favicon.svg',
   'assets/fonts/Andika-Regular.woff2',
   'assets/fonts/Andika-Bold.woff2',
 ];
 
-/** Toutes les images citées dans words.js (thèmes et mots), sans doublons. */
+/** Toutes les images citées dans words.js (thèmes et mots) et objets.js, sans doublons. */
 function listeImages() {
   const images = new Set();
   (self.THEMES || []).forEach(function (theme) {
@@ -44,6 +50,9 @@ function listeImages() {
     (theme.mots || []).forEach(function (mot) {
       if (mot.image) images.add('assets/images/' + mot.image);
     });
+  });
+  (self.OBJETS || []).forEach(function (objet) {
+    if (objet.image) images.add('assets/images/' + objet.image);
   });
   return Array.from(images);
 }

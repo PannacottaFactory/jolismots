@@ -9,8 +9,8 @@
        node outils/telecharger-emojis.mjs --index    reconstruit l'index Fluent
 
    Fonctionnement :
-   1. Lit js/words.js et, pour chaque mot (et chaque thème), son emoji et
-      son nom de fichier image.
+   1. Lit js/words.js et js/objets.js et, pour chaque mot, thème ou objet,
+      son emoji et son nom de fichier image.
    2. Retrouve cet emoji dans le dépôt Microsoft Fluent Emoji
       (https://github.com/microsoft/fluentui-emoji, licence MIT) grâce à un
       index « emoji → dossier » stocké dans outils/index-fluent.json.
@@ -25,6 +25,7 @@ import vm from 'node:vm';
 
 const RACINE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const FICHIER_MOTS = path.join(RACINE, 'js', 'words.js');
+const FICHIER_OBJETS = path.join(RACINE, 'js', 'objets.js');
 const FICHIER_INDEX = path.join(RACINE, 'outils', 'index-fluent.json');
 const DOSSIER_IMAGES = path.join(RACINE, 'assets', 'images');
 
@@ -121,11 +122,13 @@ async function construireIndex() {
   return trie;
 }
 
-/** Lit js/words.js (fichier de navigateur) dans un bac à sable. */
+/** Lit js/words.js et js/objets.js (fichiers de navigateur) dans un bac à sable. */
 async function lireMots() {
-  const code = await readFile(FICHIER_MOTS, 'utf8');
   const bac = { window: {} };
-  vm.runInNewContext(code, bac);
+  vm.runInNewContext(await readFile(FICHIER_MOTS, 'utf8'), bac);
+  if (await existe(FICHIER_OBJETS)) {
+    vm.runInNewContext(await readFile(FICHIER_OBJETS, 'utf8'), bac);
+  }
   const themes = bac.window.THEMES || [];
   const aTelecharger = new Map(); // image → emoji (sans doublons)
   for (const theme of themes) {
@@ -133,6 +136,9 @@ async function lireMots() {
     for (const mot of theme.mots || []) {
       if (mot.image && mot.emoji) aTelecharger.set(mot.image, mot.emoji);
     }
+  }
+  for (const objet of bac.window.OBJETS || []) {
+    if (objet.image && objet.emoji) aTelecharger.set(objet.image, objet.emoji);
   }
   return aTelecharger;
 }

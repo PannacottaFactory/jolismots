@@ -1,24 +1,32 @@
 /* =========================================================================
-   app.js — Le déroulement du jeu
+   app.js — Le déroulement général
    -------------------------------------------------------------------------
-   Accueil (choix du thème) → série de N mots → fin de série.
-   Pour chaque mot : saisie lettre par lettre, retours visuels et sonores,
-   puis célébration (confettis, lapin, bouton « Mot suivant »).
+   Accueil (Jolis mots / Jolis chiffres) → choix du jeu (→ choix du thème
+   pour les mots) → série de N manches → fin de série.
+
+   Les jeux eux-mêmes sont dans js/jeux-mots.js et js/jeux-chiffres.js.
+   Chacun s'inscrit dans window.JEUX avec :
+     id, univers ('mots' ou 'chiffres'), nom
+     illustration()          → élément affiché sur sa carte
+     avecTheme               → true s'il faut d'abord choisir un thème de mots
+     clavier                 → true si le jeu se joue au clavier
+     tirer(n, theme)         → les n manches de la série
+     afficher(manche, plateau, api) → construit la manche dans le plateau ;
+                               appelle api.gagne() quand elle est réussie
+     surLettre(l) / surChiffre(c)   → touches tapées (jeux au clavier)
+     vignette(manche)        → élément du récapitulatif de fin de série
    ========================================================================= */
 
 (function () {
   'use strict';
 
-  // Le lapin surgit un peu après la dernière lettre (ms).
-  const DELAI_LAPIN_MS = 400;
+  const O = window.Outils;
 
-  // Couleurs des cartes de thèmes, dans l'ordre.
+  // La mascotte surgit un peu après la réussite (ms).
+  const DELAI_MASCOTTE_MS = 400;
+
+  // Couleurs des cartes, dans l'ordre.
   const COULEURS_CARTES = ['#ffc2d1', '#bdeedb', '#c7e1ff', '#ffe6a6', '#dccfff', '#ffd3b5'];
-  // Couleurs des étincelles et des confettis.
-  const COULEURS_FETE = ['#ffd166', '#ff8fab', '#7ed6b4', '#8ec5ff', '#b8a1ff', '#ffa970'];
-
-  // Respecte le réglage système « réduire les animations ».
-  const animationsReduites = window.matchMedia('(prefers-reduced-motion: reduce)');
 
   // Le thème spécial « Au hasard » : tous les mots de tous les thèmes.
   const THEME_HASARD = {
@@ -31,17 +39,20 @@
   function $(id) { return document.getElementById(id); }
   const el = {
     ecranAccueil: $('ecran-accueil'),
+    ecranJeuxMots: $('ecran-jeux-mots'),
+    ecranThemes: $('ecran-themes'),
+    ecranJeuxChiffres: $('ecran-jeux-chiffres'),
     ecranJeu: $('ecran-jeu'),
     ecranFin: $('ecran-fin'),
+    carteMots: $('carte-mots'),
+    carteChiffres: $('carte-chiffres'),
+    cartesJeuxMots: $('cartes-jeux-mots'),
     cartesThemes: $('cartes-themes'),
+    cartesJeuxChiffres: $('cartes-jeux-chiffres'),
     etoiles: $('etoiles'),
-    illustration: $('illustration'),
-    lignes: $('lignes'),
-    modele: $('ligne-modele'),
-    reponse: $('ligne-reponse'),
+    plateau: $('plateau'),
     zoneSuivant: $('zone-suivant'),
-    lapin: $('lapin'),
-    confettis: $('confettis'),
+    mascotte: $('mascotte'),
     recap: $('recap'),
     boutonSuivant: $('btn-suivant'),
     boutonAccueil: $('btn-accueil'),
@@ -52,57 +63,29 @@
     debug: $('debug'),
   };
 
-  // --- État du jeu ---------------------------------------------------------
+  const ECRANS = [el.ecranAccueil, el.ecranJeuxMots, el.ecranThemes, el.ecranJeuxChiffres, el.ecranJeu, el.ecranFin];
+
+  // --- État ------------------------------------------------------------------
   const etat = {
-    theme: null,         // thème en cours (ou THEME_HASARD)
-    serie: [],           // mots de la série en cours
-    indexMot: 0,         // mot en cours dans la série
-    indexLettre: 0,      // case à remplir
-    caseModele: [],      // éléments des cases du mot
-    caseReponse: [],     // éléments des cases à remplir
-    attendLettre: false, // le jeu attend-il une lettre ?
-    enCelebration: false, // mot terminé, on attend « Mot suivant »
+    ecran: el.ecranAccueil,
+    jeu: null,           // jeu en cours (ou choisi, en attente du thème)
+    theme: null,         // thème de mots en cours (jeux avec thème)
+    serie: [],           // manches de la série en cours
+    index: 0,            // manche en cours dans la série
+    enJeu: false,        // une manche attend-elle l'enfant ?
+    enCelebration: false, // manche réussie, on attend « Suivant »
     enPause: false,      // panneau des réglages ouvert
     minuteries: [],      // effets programmés (annulables)
-    pioches: {},         // par thème : mots pas encore tirés (évite les redites)
   };
 
+  function jeuxDe(univers) {
+    return window.JEUX.filter(function (j) { return j.univers === univers; });
+  }
+
   // ---------------------------------------------------------------------------
-  // Outils
+  // Minuteries (annulées dès qu'on change de manche ou d'écran)
   // ---------------------------------------------------------------------------
 
-  /** Retire les accents et passe en majuscule : « é » → « E ». */
-  function normaliser(caractere) {
-    return caractere
-      .normalize('NFD')
-      .replace(/[̀-ͯ]/g, '')
-      .toUpperCase();
-  }
-
-  /** Mélange un tableau (algorithme de Fisher-Yates), sans le modifier. */
-  function melanger(liste) {
-    const copie = liste.slice();
-    for (let i = copie.length - 1; i > 0; i--) {
-      const j = Math.floor(Math.random() * (i + 1));
-      [copie[i], copie[j]] = [copie[j], copie[i]];
-    }
-    return copie;
-  }
-
-  /** Nombre au hasard entre min et max. */
-  function hasard(min, max) {
-    return min + Math.random() * (max - min);
-  }
-
-  /** Crée un élément avec une classe CSS (et un texte facultatif). */
-  function creer(balise, classe, texte) {
-    const element = document.createElement(balise);
-    if (classe) element.className = classe;
-    if (texte !== undefined) element.textContent = texte;
-    return element;
-  }
-
-  /** Programme une action, annulable par annulerMinuteries(). */
   function plusTard(action, delai) {
     etat.minuteries.push(setTimeout(action, delai));
   }
@@ -112,77 +95,29 @@
     etat.minuteries = [];
   }
 
-  /**
-   * Image d'un mot ou d'un thème, remplacée par l'emoji système si le
-   * fichier est absent.
-   */
-  function creerImage(objet, classeImage, classeEmoji) {
-    const secours = creer('span', classeEmoji, objet.emoji || '❓');
-    if (!objet.image) return secours;
-
-    const image = new Image();
-    image.className = classeImage;
-    image.alt = '';
-    image.draggable = false;
-    image.onerror = function () {
-      image.replaceWith(secours);
-    };
-    image.src = 'assets/images/' + objet.image;
-    return image;
-  }
-
-  /**
-   * (Re)lance une animation CSS portée par une classe, même si elle est
-   * déjà présente (ex. deux erreurs de suite → deux tremblements).
-   */
-  function rejouerAnimation(element, classe) {
-    element.classList.remove(classe);
-    void element.offsetWidth; // force le navigateur à « oublier » l'animation
-    element.classList.add(classe);
-    element.addEventListener('animationend', function fin(e) {
-      if (e.target !== element) return; // animation d'un enfant : ignorer
-      element.classList.remove(classe);
-      element.removeEventListener('animationend', fin);
-    });
-  }
-
-  /** Dessin d'une étoile (SVG). */
-  function creerEtoile(classe) {
-    const ns = 'http://www.w3.org/2000/svg';
-    const svg = document.createElementNS(ns, 'svg');
-    svg.setAttribute('viewBox', '0 0 24 24');
-    svg.setAttribute('class', classe);
-    const chemin = document.createElementNS(ns, 'path');
-    chemin.setAttribute('d', 'M12 2.5l2.9 5.9 6.5.9-4.7 4.6 1.1 6.5L12 17.3l-5.8 3.1 1.1-6.5-4.7-4.6 6.5-.9z');
-    svg.append(chemin);
-    return svg;
-  }
-
-  /** Le mot en cours. */
-  function motCourant() {
-    return etat.serie[etat.indexMot];
-  }
-
   // ---------------------------------------------------------------------------
-  // Écrans
+  // Écrans et navigation
   // ---------------------------------------------------------------------------
 
   function montrerEcran(ecran) {
-    [el.ecranAccueil, el.ecranJeu, el.ecranFin].forEach(function (e) {
+    etat.ecran = ecran;
+    ECRANS.forEach(function (e) {
       e.hidden = e !== ecran;
     });
     el.boutonAccueil.hidden = ecran === el.ecranAccueil;
+    el.ecranJeu.dataset.jeu = etat.jeu ? etat.jeu.id : '';
   }
 
   /** Arrête tout ce qui est en cours (saisie, célébration, minuteries). */
   function arreterJeu() {
-    etat.attendLettre = false;
+    etat.enJeu = false;
     etat.enCelebration = false;
     Clavier.desactiver();
+    Glisser.annuler();
     annulerMinuteries();
-    cacherLapin();
+    cacherMascotte();
     el.zoneSuivant.classList.remove('visible');
-    el.confettis.replaceChildren();
+    O.effacerConfettis();
   }
 
   function allerAccueil() {
@@ -190,36 +125,106 @@
     montrerEcran(el.ecranAccueil);
   }
 
+  function allerJeuxMots() {
+    arreterJeu();
+    montrerEcran(el.ecranJeuxMots);
+  }
+
+  function allerThemes(jeu) {
+    arreterJeu();
+    etat.jeu = jeu;
+    montrerEcran(el.ecranThemes);
+  }
+
+  function allerJeuxChiffres() {
+    arreterJeu();
+    montrerEcran(el.ecranJeuxChiffres);
+  }
+
+  /** Le menu d'où l'on vient pour le jeu en cours. */
+  function allerChoix() {
+    if (etat.jeu && etat.jeu.univers === 'mots') allerThemes(etat.jeu);
+    else allerJeuxChiffres();
+  }
+
+  /** Bouton « maison » : remonte d'un cran. */
+  function retour() {
+    switch (etat.ecran) {
+      case el.ecranJeu:
+      case el.ecranFin: allerChoix(); break;
+      case el.ecranThemes: allerJeuxMots(); break;
+      default: allerAccueil();
+    }
+  }
+
   // ---------------------------------------------------------------------------
-  // Accueil : les cartes de thèmes
+  // Les cartes des menus
   // ---------------------------------------------------------------------------
 
-  function construireAccueil() {
-    const themes = window.THEMES.concat([THEME_HASARD]);
+  /** Une carte : une pastille colorée avec une illustration, et un nom. */
+  function creerCarte(nom, illustration, i, action) {
+    const carte = O.creer('button', 'carte-theme');
+    carte.type = 'button';
+    carte.style.setProperty('--teinte', COULEURS_CARTES[i % COULEURS_CARTES.length]);
+    carte.style.setProperty('--i', i); // décalage de l'animation d'apparition
 
-    themes.forEach(function (theme, i) {
-      const carte = creer('button', 'carte-theme');
-      carte.type = 'button';
-      carte.style.setProperty('--teinte', COULEURS_CARTES[i % COULEURS_CARTES.length]);
-      carte.style.setProperty('--i', i); // décalage de l'animation d'apparition
+    const zoneImage = O.creer('span', 'carte-image');
+    zoneImage.append(illustration);
+    carte.append(zoneImage, O.creer('span', 'carte-nom', nom));
+    carte.addEventListener('click', function () {
+      carte.blur();
+      Sons.debloquer(); // le navigateur autorise le son après ce clic
+      action();
+    });
+    return carte;
+  }
 
-      const zoneImage = creer('span', 'carte-image');
-      if (theme === THEME_HASARD) {
-        // « Au hasard » : une mosaïque des images des autres thèmes.
-        carte.classList.add('carte-hasard');
-        window.THEMES.slice(0, 4).forEach(function (t) {
-          zoneImage.append(creerImage(t, 'carte-mini', 'carte-mini carte-emoji'));
-        });
-      } else {
-        zoneImage.append(creerImage(theme, 'carte-img', 'carte-img carte-emoji'));
-      }
-
-      carte.append(zoneImage, creer('span', 'carte-nom', theme.nom));
+  function construireMenus() {
+    // Accueil : le lapin et le chat sont copiés sur leurs cartes.
+    el.carteMots.querySelector('.carte-univers-image')
+      .append(el.mascotte.querySelector('.lapin').cloneNode(true));
+    el.carteChiffres.querySelector('.carte-univers-image')
+      .append(el.mascotte.querySelector('.chat').cloneNode(true));
+    [el.carteMots, el.carteChiffres].forEach(function (carte) {
       carte.addEventListener('click', function () {
         carte.blur();
-        commencerSerie(theme);
+        Sons.debloquer();
+        if (carte === el.carteMots) allerJeuxMots();
+        else allerJeuxChiffres();
       });
+    });
+
+    // Jeux de mots → puis choix du thème.
+    jeuxDe('mots').forEach(function (jeu, i) {
+      el.cartesJeuxMots.append(creerCarte(jeu.nom, jeu.illustration(), i, function () {
+        allerThemes(jeu);
+      }));
+    });
+
+    // Thèmes (pour le jeu de mots choisi).
+    window.THEMES.concat([THEME_HASARD]).forEach(function (theme, i) {
+      let illustration;
+      if (theme === THEME_HASARD) {
+        // « Au hasard » : une mosaïque des images des autres thèmes.
+        illustration = O.creer('span', 'mosaique');
+        window.THEMES.slice(0, 4).forEach(function (t) {
+          illustration.append(O.creerImage(t, 'carte-mini', 'carte-mini carte-emoji'));
+        });
+      } else {
+        illustration = O.creerImage(theme, 'carte-img', 'carte-img carte-emoji');
+      }
+      const carte = creerCarte(theme.nom, illustration, i, function () {
+        commencerSerie(etat.jeu, theme);
+      });
+      if (theme === THEME_HASARD) carte.classList.add('carte-hasard');
       el.cartesThemes.append(carte);
+    });
+
+    // Jeux de chiffres : on joue tout de suite.
+    jeuxDe('chiffres').forEach(function (jeu, i) {
+      el.cartesJeuxChiffres.append(creerCarte(jeu.nom, jeu.illustration(), i + 2, function () {
+        commencerSerie(jeu, null);
+      }));
     });
   }
 
@@ -227,234 +232,91 @@
   // Séries
   // ---------------------------------------------------------------------------
 
-  /**
-   * Tire N mots du thème, sans répétition dans la série.
-   * Les mots déjà vus sont mis de côté : on fait le tour de tous les mots
-   * du thème avant de les revoir (série après série).
-   */
-  function tirerSerie(theme, n) {
-    let pioche = etat.pioches[theme.id] || [];
-    const serie = [];
-    while (serie.length < n) {
-      if (pioche.length === 0) {
-        pioche = melanger(theme.mots).filter(function (m) {
-          return serie.indexOf(m) === -1;
-        });
-        if (pioche.length === 0) break; // thème plus petit que la série
-      }
-      serie.push(pioche.shift());
-    }
-    etat.pioches[theme.id] = pioche;
-    return serie;
-  }
-
-  function commencerSerie(theme) {
-    Sons.debloquer(); // le navigateur autorise le son après ce clic
+  function commencerSerie(jeu, theme) {
+    Sons.debloquer();
     arreterJeu();
+    etat.jeu = jeu;
     etat.theme = theme;
-    etat.serie = tirerSerie(theme, Reglages.valeurs.motsParSerie);
-    etat.indexMot = 0;
+    etat.serie = jeu.tirer(Reglages.valeurs.motsParSerie, theme);
+    etat.index = 0;
+    el.mascotte.dataset.animal = jeu.univers === 'chiffres' ? 'chat' : 'lapin';
     construireEtoiles();
     montrerEcran(el.ecranJeu);
-    afficherMot(motCourant());
+    afficherManche();
   }
 
-  /** Une étoile par mot de la série. */
+  /** Une étoile par manche de la série. */
   function construireEtoiles() {
     el.etoiles.replaceChildren();
     etat.serie.forEach(function () {
-      el.etoiles.append(creerEtoile('etoile-progres'));
+      el.etoiles.append(O.creerEtoile('etoile-progres'));
     });
   }
 
   function actualiserEtoiles() {
     Array.from(el.etoiles.children).forEach(function (etoile, i) {
-      etoile.classList.toggle('faite', i < etat.indexMot);
-      etoile.classList.toggle('en-cours', i === etat.indexMot);
+      etoile.classList.toggle('faite', i < etat.index);
+      etoile.classList.toggle('en-cours', i === etat.index);
     });
   }
 
-  // ---------------------------------------------------------------------------
-  // Affichage d'un mot
-  // ---------------------------------------------------------------------------
+  // Ce que l'app offre au jeu pendant une manche.
+  const api = {
+    gagne: mancheReussie,
+    plusTard: plusTard,
+  };
 
-  /** Construit l'image et les deux rangées de cases (le mot, puis les vides). */
-  function afficherMot(mot) {
-    const lettres = Array.from(mot.mot);
-
-    el.illustration.replaceChildren(creerImage(mot, 'illustration-image', 'illustration-emoji'));
-    rejouerAnimation(el.illustration, 'apparait');
-
-    el.modele.replaceChildren();
-    el.reponse.replaceChildren();
-    etat.caseModele = [];
-    etat.caseReponse = [];
-
-    lettres.forEach(function (lettre) {
-      const caseModele = creer('div', 'case case-modele', lettre);
-      const caseReponse = creer('div', 'case case-reponse');
-      el.modele.append(caseModele);
-      el.reponse.append(caseReponse);
-      etat.caseModele.push(caseModele);
-      etat.caseReponse.push(caseReponse);
-    });
-
-    // Le CSS calcule la taille des cases à partir du nombre de lettres,
-    // pour que le mot tienne toujours sur une ligne.
-    el.lignes.style.setProperty('--n', lettres.length);
-    el.lignes.classList.remove('gagne');
-
-    etat.indexLettre = 0;
-    marquerCaseActive();
+  function afficherManche() {
+    el.plateau.replaceChildren();
+    el.plateau.classList.remove('gagne');
+    etat.jeu.afficher(etat.serie[etat.index], el.plateau, api);
     actualiserEtoiles();
-
-    etat.attendLettre = true;
-    if (!etat.enPause) Clavier.activer();
-  }
-
-  /** Met en évidence la case à remplir et la lettre à taper. */
-  function marquerCaseActive() {
-    etat.caseReponse.forEach(function (c, i) {
-      c.classList.toggle('active', i === etat.indexLettre);
-    });
-    etat.caseModele.forEach(function (c, i) {
-      c.classList.toggle('cible', i === etat.indexLettre);
-    });
+    etat.enJeu = true;
+    if (etat.jeu.clavier && !etat.enPause) Clavier.activer();
   }
 
   // ---------------------------------------------------------------------------
-  // Saisie
+  // La mascotte (lapin ou chat)
   // ---------------------------------------------------------------------------
 
-  /** Appelée par clavier.js à chaque lettre acceptée. */
-  function surLettre(lettre) {
-    if (!etat.attendLettre) return;
-    const attendue = motCourant().mot[etat.indexLettre];
-    if (attendue === undefined) return;
-
-    if (normaliser(lettre) === normaliser(attendue)) {
-      bonneLettre(attendue);
-    } else {
-      mauvaiseLettre();
-    }
-  }
-
-  function bonneLettre(lettre) {
-    const position = etat.indexLettre;
-    const caseReponse = etat.caseReponse[position];
-    const caseModele = etat.caseModele[position];
-
-    // On écrit la lettre du mot (avec son éventuel accent).
-    caseReponse.textContent = lettre;
-    caseReponse.classList.add('remplie');
-    caseModele.classList.add('trouvee');
-    rejouerAnimation(caseReponse, 'rebond');
-    etincelles(caseReponse);
-    Sons.bonneLettre(position);
-
-    etat.indexLettre++;
-    if (etat.indexLettre >= etat.caseReponse.length) {
-      motTermine();
-    } else {
-      marquerCaseActive();
-    }
-  }
-
-  function mauvaiseLettre() {
-    // Aucune pénalité : un petit tremblement doux, un son gentil,
-    // et la lettre ne s'écrit pas.
-    rejouerAnimation(etat.caseReponse[etat.indexLettre], 'secoue');
-    Sons.erreur();
-  }
-
-  // ---------------------------------------------------------------------------
-  // Effets visuels
-  // ---------------------------------------------------------------------------
-
-  /** Petites étincelles qui jaillissent d'une case. */
-  function etincelles(caseCible) {
-    if (animationsReduites.matches) return;
-
-    const nombre = 10;
-    for (let i = 0; i < nombre; i++) {
-      const point = creer('span', 'etincelle');
-      const angle = (Math.PI * 2 * i) / nombre + Math.random() * 0.5;
-      const distance = hasard(50, 90);
-      point.style.setProperty('--dx', Math.cos(angle) * distance + '%');
-      point.style.setProperty('--dy', Math.sin(angle) * distance + '%');
-      point.style.setProperty('--couleur', COULEURS_FETE[i % COULEURS_FETE.length]);
-      point.addEventListener('animationend', function () {
-        point.remove();
-      });
-      caseCible.append(point);
-    }
-  }
-
-  /** Pluie de confettis (et de quelques étoiles) sur tout l'écran. */
-  function confettis() {
-    if (animationsReduites.matches) return;
-
-    const nombre = window.innerWidth < 640 ? 45 : 80;
-    for (let i = 0; i < nombre; i++) {
-      const estEtoile = i % 6 === 0;
-      const morceau = creer('span', estEtoile ? 'confetti confetti-etoile' : 'confetti', estEtoile ? '★' : undefined);
-      const s = morceau.style;
-      s.setProperty('--x', hasard(0, 100) + 'vw');
-      s.setProperty('--taille', hasard(8, 15) + 'px');
-      s.setProperty('--couleur', COULEURS_FETE[i % COULEURS_FETE.length]);
-      s.setProperty('--rayon', Math.random() < 0.4 ? '50%' : '3px');
-      s.setProperty('--derive', hasard(-15, 15) + 'vw');
-      s.setProperty('--tour', hasard(-720, 720) + 'deg');
-      s.setProperty('--duree', hasard(1.8, 3.2) + 's');
-      s.setProperty('--delai', hasard(0, 0.5) + 's');
-      morceau.addEventListener('animationend', function () {
-        morceau.remove();
-      });
-      el.confettis.append(morceau);
-    }
-  }
-
-  // ---------------------------------------------------------------------------
-  // Le lapin
-  // ---------------------------------------------------------------------------
-
-  function montrerLapin() {
-    el.lapin.hidden = false;
+  function montrerMascotte() {
+    el.mascotte.hidden = false;
     // On relance toutes ses animations (apparition, sourire, oreilles…).
-    el.lapin.classList.remove('visible');
-    void el.lapin.offsetWidth;
-    el.lapin.classList.add('visible');
-    Sons.boing();
+    el.mascotte.classList.remove('visible');
+    void el.mascotte.offsetWidth;
+    el.mascotte.classList.add('visible');
+    if (el.mascotte.dataset.animal === 'chat') Sons.miaou();
+    else Sons.boing();
   }
 
-  function cacherLapin() {
-    el.lapin.classList.remove('visible');
-    el.lapin.hidden = true;
+  function cacherMascotte() {
+    el.mascotte.classList.remove('visible');
+    el.mascotte.hidden = true;
   }
 
   // ---------------------------------------------------------------------------
-  // Fin de mot : célébration, puis mot suivant
+  // Fin de manche : célébration, puis manche suivante
   // ---------------------------------------------------------------------------
 
-  function motTermine() {
-    etat.attendLettre = false;
+  function mancheReussie() {
+    if (!etat.enJeu) return;
+    etat.enJeu = false;
     Clavier.desactiver();
-    marquerCaseActive(); // plus aucune case active
-    el.lignes.classList.add('gagne');
+    el.plateau.classList.add('gagne');
 
-    // L'étoile du mot se remplit.
-    const etoile = el.etoiles.children[etat.indexMot];
+    // L'étoile de la manche se remplit.
+    const etoile = el.etoiles.children[etat.index];
     if (etoile) {
       etoile.classList.remove('en-cours');
       etoile.classList.add('faite');
-      rejouerAnimation(etoile, 'gagnee');
+      O.rejouerAnimation(etoile, 'gagnee');
     }
 
     plusTard(Sons.victoire, 250);
-    plusTard(confettis, 250);
-    plusTard(montrerLapin, DELAI_LAPIN_MS);
+    plusTard(O.confettis, 250);
+    plusTard(montrerMascotte, DELAI_MASCOTTE_MS);
 
-    // Le bouton « Mot suivant » apparaît. Pas de passage automatique :
+    // Le bouton « Suivant » apparaît. Pas de passage automatique :
     // on attend le clic de l'adulte.
     etat.enCelebration = true;
     el.zoneSuivant.classList.remove('visible');
@@ -462,42 +324,54 @@
     el.zoneSuivant.classList.add('visible');
   }
 
-  function motSuivant() {
+  function mancheSuivante() {
     if (!etat.enCelebration) return;
     etat.enCelebration = false;
     annulerMinuteries();
-    cacherLapin();
+    cacherMascotte();
     el.zoneSuivant.classList.remove('visible');
 
-    etat.indexMot++;
-    if (etat.indexMot >= etat.serie.length) {
+    etat.index++;
+    if (etat.index >= etat.serie.length) {
       finDeSerie();
     } else {
-      afficherMot(motCourant());
+      afficherManche();
     }
   }
 
   function finDeSerie() {
     arreterJeu();
 
-    // Récapitulatif : les images des mots écrits, qui apparaissent une à une.
+    // Récapitulatif : ce qui a été réussi, qui apparaît une vignette à la fois.
     el.recap.replaceChildren();
-    etat.serie.forEach(function (mot, i) {
-      const vignette = creer('span', 'vignette');
+    etat.serie.forEach(function (manche, i) {
+      const vignette = O.creer('span', 'vignette');
       vignette.style.setProperty('--i', i);
-      vignette.append(creerImage(mot, 'vignette-img', 'vignette-img vignette-emoji'));
+      vignette.append(etat.jeu.vignette(manche));
       el.recap.append(vignette);
     });
 
     montrerEcran(el.ecranFin);
 
     Sons.victoire();
-    confettis();
-    plusTard(montrerLapin, 500);
+    O.confettis();
+    plusTard(montrerMascotte, 500);
   }
 
   // ---------------------------------------------------------------------------
-  // Boutons et touches
+  // Clavier
+  // ---------------------------------------------------------------------------
+
+  function surLettre(lettre) {
+    if (etat.enJeu && etat.jeu.surLettre) etat.jeu.surLettre(lettre);
+  }
+
+  function surChiffre(chiffre) {
+    if (etat.enJeu && etat.jeu.surChiffre) etat.jeu.surChiffre(chiffre);
+  }
+
+  // ---------------------------------------------------------------------------
+  // Boutons
   // ---------------------------------------------------------------------------
 
   /** Branche un clic et retire le focus ensuite (sinon Espace/Entrée le
@@ -510,11 +384,11 @@
   }
 
   function installerBoutons() {
-    surClic(el.boutonSuivant, motSuivant);
-    surClic(el.boutonAccueil, allerAccueil);
-    surClic(el.boutonThemes, allerAccueil);
+    surClic(el.boutonSuivant, mancheSuivante);
+    surClic(el.boutonAccueil, retour);
+    surClic(el.boutonThemes, allerChoix);
     surClic(el.boutonEncore, function () {
-      commencerSerie(etat.theme);
+      commencerSerie(etat.jeu, etat.theme);
     });
 
     surClic(el.boutonMuet, function () {
@@ -530,9 +404,9 @@
 
     // Pas de raccourci clavier pour enchaîner : l'enfant qui tape au hasard
     // ne doit pas sauter la célébration ni relancer une série. Mais on
-    // empêche Espace / Entrée de déclencher le navigateur entre deux mots.
+    // empêche Espace / Entrée de déclencher le navigateur pendant le jeu.
     window.addEventListener('keydown', function (e) {
-      if (etat.enCelebration || !el.ecranFin.hidden) {
+      if (etat.ecran === el.ecranJeu || etat.ecran === el.ecranFin) {
         if (e.key === ' ' || e.key === 'Enter' || e.key === 'Backspace') e.preventDefault();
       }
     });
@@ -568,10 +442,11 @@
       surOuverture: function () {
         etat.enPause = true;
         Clavier.desactiver();
+        Glisser.annuler();
       },
       surFermeture: function () {
         etat.enPause = false;
-        if (etat.attendLettre) Clavier.activer();
+        if (etat.enJeu && etat.jeu.clavier) Clavier.activer();
       },
     });
     Reglages.surChangement(function (cle) {
@@ -603,7 +478,8 @@
 
   Clavier.installer();
   Clavier.surLettre(surLettre);
-  construireAccueil();
+  Clavier.surChiffre(surChiffre);
+  construireMenus();
   installerBoutons();
   installerReglages();
   installerDebug();
